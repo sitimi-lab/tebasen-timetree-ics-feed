@@ -2,367 +2,381 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:#メルクマールメルマール 主催\n「MERUMARU IDOL PARTY #メルパ in OSAKA」\n\n・日時 : 6/13(土) OP12:00 /ST12:20\n・会場 : 寺田町Fireloop\n・チケット : 前方 2\,500円/一般 1\,000円 / 当日 1\,500円（各+1D）\n\n✧出演 13:10〜13:35\n✧並行特典会 14:00〜15:00\n\n※並行特典会は別会場となります。\n\n📍並行特典会別会場 \n大阪市天王寺区大道4-10-4 たつみビル4F 405\nhttps://timetr.ee/p/setsunafloat/2964795898818009720
-DTEND:20260613T060000Z
-DTSTART:20260613T041000Z
-SUMMARY:#メルクマールメルマール 主催「MERUMARU IDOL PARTY #メルパ in OSAKA」
-UID:b329f34c-36be-47c3-8a2b-3693bd28e8b8@b329.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⟡ 11/8(日) OPEN 10:30 / START 11:00\n⟡ 大塚Hearts Next\n\n⟡ 出演 12:30~13:00  ※物販時間は後日解禁\n⟡ 前売 ¥4\,000 / 当日 ¥5\,000（+1D）\nhttps://timetr.ee/p/setsunafloat/3075491602648865788
-DTEND:20261108T040000Z
-DTSTART:20261108T033000Z
-SUMMARY:秋のYOIMACHI
-UID:c3105fed-73a4-4fd9-80f1-a9f1a4603992@c310.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:躍動は聴こえないvol.3 presented by 京都I博\n\n・日時 : 8/1(土) OP12:10 /ST12:30\n・会場 : CLUB METRO(京都)\n・チケット : 優先3400円/前売2900円（各+1D）\n\n✧出演 13:00〜13:30\n✧物販 15:45〜17:15\nhttps://timetr.ee/p/setsunafloat/2974745214718384555
-DTEND:20260801T081500Z
-DTSTART:20260801T040000Z
-SUMMARY:躍動は聴こえないvol.3 presented by 京都I博
-UID:03ee6c97-652b-454a-b526-2957ab555cef@03ee.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:コドモメンタルINC. × #ﾆｷﾌﾟﾚ pre. “en-kai.03 オオサカッ!!編”\n\n・日時 : 7/10(金)OP17:50/ST18:10\n・会場 : アメリカ村 DROP\n・チケット : 前売2800円/当日3300円（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2985069603452164162
-DTEND:20260710T132000Z
-DTSTART:20260710T103500Z
-SUMMARY:コドモメンタルINC. × #ﾆｷﾌﾟﾚ pre. “en-kai.03 オオサカッ!!編”
-UID:c033c4a5-7842-4239-9eff-ce2a5610aafb@c033.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:『HUG!BUG!FAT!』\n\n🗓️ 12/21(月) OP18:30/ST19:00\n📍 難波Mele\n🎟️ 前売¥2\,500/当日¥3\,000 (+1D)\n\n✧出演 19:30〜20:00\n✧物販 21:20〜22:20\n\n🔗チケット\nhttps://livepocket.jp/e/6q8xh\nhttps://timetr.ee/p/setsunafloat/3111516929661409604
-DTEND:20261221T132000Z
-DTSTART:20261221T100000Z
-SUMMARY:HUG!BUG!FAT!
-UID:75708ca1-af12-46c7-8839-5601989c101f@7570.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:『少女博覧会 -不老不死公演-』\n\n🗓️ 12/9(水) OP18:00/ST18:30\n📍 難波Mele\n🎟️ 前売¥2\,000/当日¥2\,500 (+1D)\n\n✧出演 21:30〜21:55\n✧物販 22:00〜23:00\nhttps://timetr.ee/p/setsunafloat/3098017287242062578
-DTEND:20261209T140000Z
-DTSTART:20261209T123000Z
-SUMMARY:少女博覧会 -不老不死公演-
-UID:70b640cd-0149-452f-be4b-c6e8ea230cd3@70b6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:「メガハロアワード2026 ～ FINAL BRAVO ～」\n\n🗓️ 12/27(日) OP15:30/ST16:30\n📍横浜人形の家「あかいくつ劇場」 (神奈川県)\n🎟️ 一般¥4\,500/ 最前¥6\,000 ※全席指定席\n\n✧出演 17:05~17:35\n✧物販 16:10~16:55\n\n🔗チケット\nhttps://livepocket.jp/e/kuy5w?utm_campaign=1115492&utm_content=evt&utm_medium=social&utm_source=COPY\nhttps://timetr.ee/p/setsunafloat/3047449655871084729
-DTEND:20261227T083500Z
-DTSTART:20261227T071000Z
-SUMMARY:メガハロアワード2026 ～ FINAL BRAVO ～
-UID:689654b2-6754-4301-a01a-e58ba057c53c@6896.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:🗓️7/30(木)OP19:00/ST19:30\n📍ロフトプラスワンWEST\n🎟️前売¥2\,000/当日¥2\,500(＋1D)配信¥1\,500\n\nGuest：SUPERSTARJULIE、汐沢怜華\n\n🎟️チケットlivepocket.jp/e/px6_u\n\n📺配信チケットpremier.twitcasting.tv/plusonewest/sh…\nhttps://timetr.ee/p/setsunafloat/3005784472690170341
-DTEND:20260730T103000Z
-DTSTART:20260730T103000Z
-SUMMARY:「元アイドルが語るぶっちゃけトーク」
-UID:061fd795-ccea-4a49-b63d-218e412e975a@061f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 18:50〜19:15\n✧物販 20:40〜21:40\n\n"NEXUS" -4MAN LIVE-\n\n・日時 : 6/13(土) OP18:30 /ST18:50\n・会場 : 大阪福島2nd LINE\n・チケット : ペア割3\,000円 / 前売2\,000円 / 当日2\,500円（各+1D）\n\n🔥ペア割3\,000円あり🔥\n※1枚のチケットで2名様まで入場可能‼︎\nhttps://timetr.ee/p/setsunafloat/2981773723261278215
-DTEND:20260613T124000Z
-DTSTART:20260613T095000Z
-SUMMARY:"NEXUS" -4MAN LIVE-
-UID:afc442b0-badf-4c50-9a47-d18cd6f26456@afc4.org
+DESCRIPTION:🗓️8/9(日) OP16:10/ST16:30\n📍京都ROKA\n🎟️前売¥2\,500/当日¥3\,100（各+1D）\n\n✧出演 17:50〜18:15\n✧物販 18:25〜19:25\nhttps://timetr.ee/p/setsunafloat/2991421106895001758
+DTEND:20260809T102500Z
+DTSTART:20260809T085000Z
+SUMMARY:日ノ目企画presents"Fill In Your Blanks"
+UID:c35c7305-4b2a-4563-bcd4-e5ff85475e30@c35c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:T.M.P ×京都I博　presents\n『VS STORAGE in Kyoto』\n\n・日時 : 7/4(土) OP17:00 /ST17:30\n・会場 :  京都nano\n・チケット : 優先 3\,000円/通常 2\,500円/当日 3\,000円（+1D）\nhttps://timetr.ee/p/setsunafloat/2934078631415454504
 DTEND:20260704T110000Z
 DTSTART:20260704T083000Z
 SUMMARY:T.M.P ×京都I博　presents『VS STORAGE in Kyoto』
-UID:726beae5-f16a-4d4b-a11a-ec125a3a8243@726b.org
+UID:1911ffe5-f588-42c3-abdd-7c643734ab0a@1911.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✧出演 18:55~19:20\n✧物販 20:50~21:50\n\n日ノ目企画presents\n“SUNDAYRIGHT/WRONG×2”\n\n🗓️ 10/11(日) OP10:15/ST10:45\n📍 大塚Hearts+/Hearts Next\n🎟️一般前売¥3\,300/優先入場前売¥3\,800/当日¥3\,900（各+1D）\nhttps://timetr.ee/p/setsunafloat/3027638746856364361
-DTEND:20261011T125000Z
-DTSTART:20261011T095500Z
-SUMMARY:日ノ目企画presents“SUNDAYRIGHT/WRONG×2”
-UID:5674b362-3e9f-452f-b0d0-4c565566b533@5674.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 11:20~11:45\n✧物販 13:10~14:10\n\n🗓️ 10/12(月) OP10:40/ST10:55\n📍 東京・大塚Hearts Next\n🎟️前売¥3\,000/当日¥3\,500（各+1D）\nhttps://timetr.ee/p/setsunafloat/3027638972551862682
-DTEND:20261012T051000Z
-DTSTART:20261012T022000Z
-SUMMARY:Tribu presents sonance
-UID:a52917c4-2af7-4485-acee-d44d862da18b@a529.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:・日時 : 6/28(日) OP10:10 /ST10:30\n・会場 : 新宿SAMURAI\n・チケット : 前売 3\,000円/当日 3\,500円（+1D）\n\n✧出演 10:55〜11:20\n✧物販 12:10〜13:10\nhttps://timetr.ee/p/setsunafloat/2929972505879058668
-DTEND:20260628T041000Z
-DTSTART:20260628T015500Z
-SUMMARY:Tribu 10th Anniversary SAMURAI TRIBU DAY 4
-UID:5d2bc476-f764-4e13-a526-a0581efe1263@5d2b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:写メ券プレゼント！\n\nVIBES ENCOUNTER-緊急開催SP-\n\n・日時 : 6/13(土) OP13:30 /ST13:50\n・会場 : 大阪 福島LIVE SQUARE 2nd LINE\n・チケット : 前売2500円/当日3000円（各+1D）\n\n✧出演 16:00〜16:25\n✧物販 16:55〜17:45\nhttps://timetr.ee/p/setsunafloat/2986410162469017789
-DTEND:20260613T084500Z
-DTSTART:20260613T070000Z
-SUMMARY:VIBES ENCOUNTER-緊急開催SP-
-UID:3f47d8f8-8547-426d-b870-0bcbb66c3c29@3f47.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【東京オフ会開催 🎄】\n\nFLOAT FEVER Home Party\n- 1日遅れのクリスマス編 -\n\n主催ライブの後は、クリスマスパーティー🎅🏻\n\n🎁 私物やプレゼントが当たるビンゴ大会\n🥂 軽食付き・飲食持込OK\n\n✧ 日時｜12/26(土) 16:00〜18:00\n✧ 場所｜池袋某所\n✧ 参加費｜¥7\,000\n✧ 予約｜https://tiget.net/events/542423\nhttps://timetr.ee/p/setsunafloat/3118183801395943802
-DTEND:20261226T090000Z
-DTSTART:20261226T070000Z
-SUMMARY:東京オフ会@池袋
-UID:c192b068-681c-4a80-acf9-ee96eea43018@c192.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:日ノ目企画presents "SATURDAYRIGHT"\n\n・日時 : 7/11(土) OP10:30 /ST10:50\n・会場 : 京都ROKA\n・チケット : 前売2600円/当日3200円（各+1D）\n\n✧出演 12:35〜13:00\n✧物販 14:55〜15:55\nhttps://timetr.ee/p/setsunafloat/2980476785702279956
-DTEND:20260711T065500Z
-DTSTART:20260711T033500Z
-SUMMARY:日ノ目企画presents "SATURDAYRIGHT"
-UID:8a8924fb-9895-4fb6-9645-b692ab8ae5da@8a89.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:‎「FERMATA」\n\n‎🗓️ 11/10(火) OP18:00/ST18:20\n‎📍難波NUMBER GATE\n‎🎟️ 前売¥2\,200/当日¥2\,900 (各+1D)\n\n‎✧出演 20:05~20:25\n‎✧物販 21:35~22:35\nhttps://timetr.ee/p/setsunafloat/3085768810831354059
-DTEND:20261110T133500Z
-DTSTART:20261110T110500Z
-SUMMARY:FERMATA
-UID:2359452f-5bd4-4007-9df2-e56c234a346a@2359.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 12:40〜13:05\n✧物販 14:00〜15:00\n\nセツナフロート×ピューパ!! pre. \n「京都大暴走計画」\n\n・日時 : 7/4(土) OP11:30 /ST12:00\n・会場 : 京都TRUST\n・チケット : 予約 2\,500円/当日 3\,000円 / U-23割予約 2\,000円（各+1D）\nhttps://timetr.ee/p/setsunafloat/2978524236803807790
-DTEND:20260704T060000Z
-DTSTART:20260704T034000Z
-SUMMARY:セツナフロート×ピューパ!! pre. 「京都大暴走計画」
-UID:2b92adab-e9b5-46e3-8c01-fd53975915b1@2b92.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://timetr.ee/p/setsunafloat/2880032586713077985
-DTEND:20261024T043000Z
-DTSTART:20261024T024500Z
-SUMMARY:セツナフロート1周年 新体制お披露目ワンマン
-UID:26faa7b0-0451-458a-82d8-f4540308448b@26fa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:LADYBABY Presents「GRIND HOUSE」 \n\n・日時 : 6/30(火) OP18:00 /ST18:30\n・会場 : 渋谷MILKY WAY\n・チケット : 優先2500円/一般500円（※当日+500）（各+1D）\nhttps://timetr.ee/p/setsunafloat/2983264094084470846
-DTEND:20260630T130000Z
-DTSTART:20260630T090000Z
-SUMMARY:LADYBABY Presents「GRIND HOUSE」
-UID:3f266a4b-2fb4-44f5-981d-5954a607d45b@3f26.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:"IDOORLOVES" \n-2026終わらせへんでぇ祭-\n\n🗓️ 12/29(火) OP14:30/ST14:50\n📍 心斎橋Music Club JANUS\n🎟️ 前売¥390/当日¥2\,000 (+1D)\n\n✧出演⌇19:45〜20:05\n✧物販⌇20:20〜21:30\n\n🔗チケット\nhttps://livepocket.jp/e/261229id\nhttps://timetr.ee/p/setsunafloat/3111770764157982723
-DTEND:20261229T123000Z
-DTSTART:20261229T104500Z
-SUMMARY:"IDOORLOVES"  -2026終わらせへんでぇ祭-
-UID:e471e1db-31d7-47a8-a889-b0fcb83b38fa@e471.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 20:00〜20:30\n✧物販 21:00〜22:00\n\nLΩPARA & ESAKA MUSE pre.\n「CITYROCK」Vol9\n\n🗓️ 8/21(金) OP18:30 /ST19:00\n📍 ESAKA MUSE\n🎟️入場無料/当日¥500（各+2D）\n\nセツナフロートは衣装交換ライブ＆特典会👗 ⋆˙⟡\nhttps://timetr.ee/p/setsunafloat/2974246525520386235
-DTEND:20260821T130000Z
-DTSTART:20260821T110000Z
-SUMMARY:LΩPARA & ESAKA MUSE pre.「CITYROCK」Vol9
-UID:d36879ed-b5b3-41a2-a364-582ce9b656e2@d368.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://timetr.ee/p/setsunafloat/3071837172246321547
-DTEND:20270102T053000Z
-DTSTART:20270101T150000Z
-SUMMARY:- 2nd EP『Dreaming』Release Party - float code 0004 -dreaming-
-UID:a58edc38-259a-449e-acd2-0ef10e98bb30@a58e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:INFINITY LIVE presents\n『ASTROFES 2027 -OSAKA-』\n\n🗓️ 1/31(日) OP11:30\n📍 心斎橋ライブハウス4会場\n🎟️ 前売¥4\,500/当日¥5\,500 (+1D)\n\n ⟡リストバンド交換は11時〜@ミューズ389ビル 1F \n\n🔗チケット\nhttps://ticketdive.com/event/20270131_astrofes\nhttps://timetr.ee/p/setsunafloat/3123590769757460613
-DTEND:20270131T130000Z
-DTSTART:20270131T023000Z
-SUMMARY:INFINITY LIVE presents 『ASTROFES 2027 -OSAKA-』
-UID:43082c86-e9b3-4e66-aa4f-d901fb7ee9ea@4308.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:日ノ目企画presents\n"HOLIDAYRIGHT/MIDDLE"\n\n🗓️ 1/11(月祝) OP14:30/ST14:50\n📍 京都ROKA\n🎟️ 前売¥2\,700/当日¥3\,300 (+1D)\n\n✧出演 16:10〜16:35\n✧物販 16:45〜17:45\n\n🔗チケット\nhttps://ticketdive.com/event/hnm0111mdl\nhttps://timetr.ee/p/setsunafloat/3111517169491712971
-DTEND:20270111T053000Z
-DTSTART:20270111T053000Z
-SUMMARY:日ノ目企画presents "HOLIDAYRIGHT/MIDDLE"
-UID:a6321f98-90d3-47b8-8e14-988c2c0a9c7b@a632.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✦ FLOAT FEVER ✦\n- 2nd EP『Dreaming』Release Party -\n\n新EPのリリースを記念して、\n東京で主催ライブを開催✩.ᐟ\n\n🗓️ 12/26(土) OP11:10/ST11:40\n📍 大塚Hearts+\n🎟️ 前売¥2\,700/当日¥3\,200 (+1D)\n\n🔗チケット\n※11/28(土) 22時〜販売\nhttps://t-dv.com/FLOATFEVER\nhttps://timetr.ee/p/setsunafloat/3047450017369757821
-DTEND:20261226T053000Z
-DTSTART:20261226T024000Z
-SUMMARY:FLOAT FEVER
-UID:3a1ef15b-0d5a-4e9b-afb2-6fabd3c583ca@3a1e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 12:25〜12:45\n✧物販 12:55〜13:55\n\n"IDOORLOVES" -DON'T TRUST OVER 30!!-\n\n🗓️ 8/11(火祝) OP10:40 /ST11:00\n📍 心斎橋SUNHALL\n🎟️ U-30割前売 1\,500円 / 一般前売 2\,800円 / 一般当日 3\,800円(各+1D)\nhttps://timetr.ee/p/setsunafloat/2993683612552207153
-DTEND:20260811T045500Z
-DTSTART:20260811T032500Z
-SUMMARY:"IDOORLOVES" -DON'T TRUST OVER 30!!-
-UID:2ba4abaa-77ce-4683-9055-74971dbdcb14@2ba4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 14:25〜14:50\n✧物販 15:45〜16:45\n\n・日時 : 9/5(土) OP11:00 /ST11:30\n・会場 : 堺FANDANGO/Pineapple Express\n・チケット : 事前購入(8/15迄)4\,000円/前売(8/15以降)4\,400円/当日4\,900円（各+1D）\nhttps://timetr.ee/p/setsunafloat/2971972429222844985
-DTEND:20260905T074500Z
-DTSTART:20260905T052500Z
-SUMMARY:SBF
-UID:a9aa9073-39b7-4b34-ac05-28215a43dc15@a9aa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:🗓️8/9(日) OP16:10/ST16:30\n📍京都ROKA\n🎟️前売¥2\,500/当日¥3\,100（各+1D）\n\n✧出演 17:50〜18:15\n✧物販 18:25〜19:25\nhttps://timetr.ee/p/setsunafloat/2991421106895001758
-DTEND:20260809T102500Z
-DTSTART:20260809T085000Z
-SUMMARY:日ノ目企画presents"Fill In Your Blanks"
-UID:7429cf38-8ba6-4ad6-bb31-ff06d8506987@7429.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:🎁セツナフロートお目当てで写メ券1枚‼︎\n\n"VIBES ENCOUNTER"\n\n✧出演 17:05〜17:30\n✧物販 17:35〜18:35\n\n🗓️ 7/18(土) OP15:00/ST15:20\n📍 滋賀 石山U★STONE\n🎟️前売¥2\,300/当日¥2\,800（各+1D）\nhttps://timetr.ee/p/setsunafloat/2974246137840867782
-DTEND:20260718T093500Z
-DTSTART:20260718T080500Z
-SUMMARY:VIBES ENCOUNTER
-UID:2316de22-c073-432c-bf88-9c1d007c49e4@2316.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 19:10〜19:33\n✧物販 20:35〜21:35\n\nこぐまカリー主催「Spice it Up」\n\n🗓️ 8/23(日) OP11:00/ST11:30\n📍 大阪•心斎橋VARON\n🎟️ 2日通し¥5\,500/各日前売¥3\,000/当日¥3\,500（各+1D）\nhttps://timetr.ee/p/setsunafloat/3021063304917621641
-DTEND:20260823T123500Z
-DTSTART:20260823T101000Z
-SUMMARY:こぐまカリー主催「Spice it Up」
-UID:5fd0c5f7-8915-4e6a-9d50-7d1ef41a4b06@5fd0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:👘京都オフ会開催👘\n\nセツナフロート浴衣オフ会Home Party -推しの浴衣1回は見ときたい編-\n\n❑日時\n7/5(日) 14:30~16:30\n\n❑参加費\n¥5\,000\n\n❑内容\n2時間ホームパーティー\n\n❑場所\n京都某所\nhttps://timetr.ee/p/setsunafloat/2992270552675457621
-DTEND:20260705T073000Z
-DTSTART:20260705T053000Z
-SUMMARY:セツナフロート浴衣オフ会Home Party -推しの浴衣1回は見ときたい編-
-UID:d70169bd-1189-468b-8f30-9d9468bc130d@d701.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:「フロートゲート Vol.2」\n・日時：7/7(火) OP18:30/ST19:00\n・会場：大阪Yogibo HOLY MOUNTAIN\n・チケット：前売り¥2\,500 / 当日 ¥3\,000 (各+1D)\nhttps://timetr.ee/p/setsunafloat/2880032404537678557
-DTEND:20260707T130000Z
-DTSTART:20260707T093000Z
-SUMMARY:フロートゲートVol.2
-UID:9079e27e-56d6-4d66-8f33-037a5173fd40@9079.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 20:00〜20:30(アメ村BEYOND)\n✧物販 20:40〜21:50\n\n#ﾆｷﾌﾟﾚ『オオサカッ!! -真夏、三陣。-』\n\n・日時 : 7/17(金) OP16:30 /ST17:00\n・会場 : 心斎橋SUNHALL/DROP/BEYOND\n・チケット : 早割3500円/一般 4000円（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2953126496959797968
-DTEND:20260717T125000Z
-DTSTART:20260717T110000Z
-SUMMARY:#ﾆｷﾌﾟﾚ『オオサカッ!! -真夏、三陣。-』
-UID:16c29959-3b5a-40df-a34f-77278e93389a@16c2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:🗓️ 9/22(火) OP13:50/ST14:20\n📍 Yogibo HOLY MOUNTAIN\n🎟️前売 ¥2\,500/当日 ¥3\,000（各+1D）\n\n出演：セツナフロート / DJ 凛々りりね / R1cefarm / Ray_Oh / 音無あふ\nhttps://timetr.ee/p/setsunafloat/3043003644348013379
-DTEND:20260922T045000Z
-DTSTART:20260922T045000Z
-SUMMARY:フロートコア Vol.4
-UID:fcfd401a-f692-4254-bdc0-ea4e1ad34aa2@fcfd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:‎🗓️ 11/21(土) OP17:00/ST17:20\n‎📍 大阪・長堀橋WAXX\n‎🎟️ 前売¥2\,000/当日¥2\,800 (各+1D)\n\n‎✧出演 19:05~19:30\n‎✧物販 19:35~20:35\nhttps://timetr.ee/p/setsunafloat/3085768996706130558
-DTEND:20261121T113500Z
-DTSTART:20261121T100500Z
-SUMMARY:‎「VIBES ENCOUNTER」-day&night-
-UID:37a6d829-db97-4a7e-9b0f-bc937d5c969f@37a6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:https://timetr.ee/p/setsunafloat/3123602006515980657
-SUMMARY:京都ライブ
-UID:c21bb11d-abe5-47d4-8264-b0862ef79a7e@c21b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 20:05~20:30\n✧物販 21:20~22:20\n\n🗓️9/25(金) OP18:30/ST19:00\n📍 心斎橋VARON\n🎟️前売¥2\,000/当日¥2\,500（各+1D）\n\n※せかい、りりね2人体制での出演です。\nhttps://timetr.ee/p/setsunafloat/3037890840846735772
-DTEND:20260925T132000Z
-DTSTART:20260925T110500Z
-SUMMARY:SONICVOOM!! vol.5心斎橋VARON 14th Anniversary Editiom
-UID:c41087d9-7c3d-4358-8ebc-3c8fb0de2d42@c410.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:サムライロックフェス2026\n\n✧出演 15:30〜15:55 腹斬りステージ 2F\n\n・日時 : 8/29(土) OP12:00/ST12:30\n・会場 : 京都ROKA\n・チケット : 前売3900円/当日4400円/学割1000円オフ（各+1D）\nhttps://timetr.ee/p/setsunafloat/2974745384453479280
-DTEND:20260829T065500Z
-DTSTART:20260829T063000Z
-SUMMARY:サムライロックフェス2026
-UID:49a01900-8e91-436e-9193-b065bf02f679@49a0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:セツナフロート× CUBΣLIC 2MAN LIVE\n\n🗓️ 9/13(日) OP11:45 /ST12:15\n📍 梅田 LIVESPACE ODYSSEY\n🎟️  前売 2\,500円 / 一般当日 3\,000円(各+1D)\nhttps://timetr.ee/p/setsunafloat/2987140511910140318
-DTEND:20260913T053000Z
-DTSTART:20260913T024500Z
-SUMMARY:セツナフロート× CUBΣLIC 2MAN LIVE
-UID:2e0eba64-cd98-47ce-b0fe-df129f87a660@2e0e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:https://timetr.ee/p/setsunafloat/3047450268457572981
-SUMMARY:ライブ予定@大阪
-UID:bf8f3c90-9126-4e66-a5a5-b41feab92a1e@bf8f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 12:00~12:30\n✧物販 14:10~15:30\n\n"IDOORLOVES" -Special Summer Circuit-\n\n🗓️ 9/6(日) OP11:00 /ST11:20\n📍 Live House ANIMA / SUNHALL / DROP / BEYOND / Pangea\n🎟️早割前売¥4\,800/一般前売¥5\,800/一般当日¥6\,800/U-22割前売¥2\,800（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2993683840521017853
-DTEND:20260906T063000Z
-DTSTART:20260906T030000Z
-SUMMARY:"IDOORLOVES" -Special Summer Circuit-
-UID:c9cc6d1e-a077-40a9-805a-1da966f1bfa3@c9cc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:🗓️ 9/22(火) OP19:00/ST19:30\n📍 Yogibo HOLY MOUNTAIN \n🎟️ 学割¥2\,500/通常前売¥3\,000/Sチケット¥6\,000/当日¥3\,500(各+1D)\n\nSチケット:8/31(月)22:00発売\n通常前売･学割:9/2(水)22:00発売\n\n出演:セツナフロート\nhttps://timetr.ee/p/setsunafloat/2937822010020272848
-DTEND:20260922T100000Z
-DTSTART:20260922T100000Z
-SUMMARY:凛々りりね生誕祭
-UID:edd1f34c-db7f-4cbe-afa1-6cfc6b1b62d7@edd1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:「フロートゲート Vol.1」\n・日時：6/27(土) OP10:45/ST11:15\n・会場：下北沢MOSAiC\n・チケット：前売り¥2\,800 / 当日 ¥3\,300 (各+1D)\nhttps://timetr.ee/p/setsunafloat/2880032177692941089
-DTEND:20260627T050000Z
-DTSTART:20260627T014500Z
-SUMMARY:フロートゲートVol.1
-UID:dff296d0-ccd5-48c1-851d-0ec93c5305e2@dff2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:日ノ目企画presents "SATURDAYRIGHT NIGHT"\n\n・日時 : 7/11(土) OP16:10 /ST16:30\n・会場 : 京都ROKA\n・チケット : 前売2600円/当日3200円（各+1D）\n\n✧出演 16:55〜17:20\n✧物販 17:30〜18:30\nhttps://timetr.ee/p/setsunafloat/2986443395516668490
-DTEND:20260711T093000Z
-DTSTART:20260711T075500Z
-SUMMARY:日ノ目企画presents "SATURDAYRIGHT NIGHT"
-UID:a8505c24-4a26-46b9-b14f-015d66ca4bc2@a850.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✧出演 13:30〜13:55\n✧物販 14:20〜15:20\n\n"IDOORLOVES"\n\n・日時 : 6/21(日) OP11:00 /ST11:20\n・会場 : 心斎橋Live House ANIMA\n・チケット : 前売 2\,500円/当日 3\,500円 / U-22割前売 1\,000円（+1D）\nhttps://timetr.ee/p/setsunafloat/2974245885159217369
-DTEND:20260621T062000Z
-DTSTART:20260621T043000Z
-SUMMARY:IDOORLOVES
-UID:f6f2eef8-ad9b-40ec-b470-4d967add8deb@f6f2.org
+DESCRIPTION:躍動は聴こえないvol.3 presented by 京都I博\n\n・日時 : 8/1(土) OP12:10 /ST12:30\n・会場 : CLUB METRO(京都)\n・チケット : 優先3400円/前売2900円（各+1D）\n\n✧出演 13:00〜13:30\n✧物販 15:45〜17:15\nhttps://timetr.ee/p/setsunafloat/2974745214718384555
+DTEND:20260801T081500Z
+DTSTART:20260801T040000Z
+SUMMARY:躍動は聴こえないvol.3 presented by 京都I博
+UID:8e6e6546-a7a1-4f48-a571-96d8cf8be10c@8e6e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:『SUPER NEW SATURDAY 2027』\n\n京都ROKAさんの2周年を記念したイベントに\n昼夜2公演出演✩.ᐟ\n\n🗓️ 1/9(土) @京都ROKA\n☀️ OP10:10 / ST10:30\n🌙 OP15:55 / ST16:15\n🎟️ 前売¥2\,600/当日¥3\,200 (+1D)\n\n🔗昼公演：https://t-dv.com/hnme0109rkday\n🔗夜公演：https://t-dv.com/hnm0109rknight\nhttps://timetr.ee/p/setsunafloat/3123593849634888126
 DTEND:20270109T124500Z
 DTSTART:20270109T102000Z
 SUMMARY:夜『SUPER NEW SATURDAY 2027』
-UID:d4c20442-2541-476e-8471-a8c20a71733c@d4c2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:┈┈✦ LIVE ✦ ┈┈\n\n🕣 7/18（土） 20:00〜20:20\n\n📍石山土曜夜市 本部ステージ\n滋賀県大津市松原町20-23 付近\n\n🎫 観覧無料\nhttps://timetr.ee/p/setsunafloat/3010350246708714428
-DTEND:20260718T112000Z
-DTSTART:20260718T110000Z
-SUMMARY:石山土曜夜市
-UID:178f051c-e1a8-4c98-84e5-5d4523fe1144@178f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-DESCRIPTION:https://timetr.ee/p/setsunafloat/3047450416633944374
-SUMMARY:ライブ予定@大阪
-UID:d0f18868-f94d-48f5-ae20-4b4c43336b83@d0f1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:■ オフ会概要\n・イベント名：フロートゲート vol.1 Home Party -フロートゲート開門式編-\n・日時： 6/27(土) 16:00~18:00\n・内容： 2時間ホームパーティー\n・会場： 渋谷区某所\n・住所：メールにてお送りいたします。\n\n【ご案内】\n・軽食付き \n・飲食物の持ち込み自由\n・お飲み物は各自でご持参ください\n\n※途中参加・離脱も可能です。\nご希望の際は、スタッフまでお声がけください。\nhttps://timetr.ee/p/setsunafloat/2984197532119538527
-DTEND:20260627T090000Z
-DTSTART:20260627T070000Z
-SUMMARY:フロートゲートVol.1 Home Party -フロートゲート開門式編-
-UID:8892a672-4c86-498e-b9e6-8bf66d7d168f@8892.org
+UID:03d5add2-aa39-43b3-af97-46b2b42c49bb@03d5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:・日時 : 6/3(水) OP17:30 /ST18:00\n・会場 : 心斎橋DROP\n・チケット : 前売 3\,500円/当日 4\,000円（+1D）\n\n✧出演 18:30〜19:00\n✧物販 21:15〜22:25\nhttps://timetr.ee/p/setsunafloat/2946027626274560343
 DTEND:20260603T132500Z
 DTSTART:20260603T093100Z
 SUMMARY:#ﾆｷﾌﾟﾚ『オオサカッ!! -初夏、二陣。-』
-UID:90cd41a5-b334-423d-95ce-a32f61a29e43@90cd.org
+UID:d75a54a0-2974-4487-be3f-e0db11c982c2@d75a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 12:40〜13:05\n✧物販 14:00〜15:00\n\nセツナフロート×ピューパ!! pre. \n「京都大暴走計画」\n\n・日時 : 7/4(土) OP11:30 /ST12:00\n・会場 : 京都TRUST\n・チケット : 予約 2\,500円/当日 3\,000円 / U-23割予約 2\,000円（各+1D）\nhttps://timetr.ee/p/setsunafloat/2978524236803807790
+DTEND:20260704T060000Z
+DTSTART:20260704T034000Z
+SUMMARY:セツナフロート×ピューパ!! pre. 「京都大暴走計画」
+UID:446d2fd8-0a60-41b4-bd51-f694a77e8596@446d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🗓️ 9/22(火) OP19:00/ST19:30\n📍 Yogibo HOLY MOUNTAIN \n🎟️ 学割¥2\,500/通常前売¥3\,000/Sチケット¥6\,000/当日¥3\,500(各+1D)\n\nSチケット:8/31(月)22:00発売\n通常前売･学割:9/2(水)22:00発売\n\n出演:セツナフロート\nhttps://timetr.ee/p/setsunafloat/2937822010020272848
+DTEND:20260922T100000Z
+DTSTART:20260922T100000Z
+SUMMARY:凛々りりね生誕祭
+UID:30ba65f5-a4f2-49b4-a60e-aa32cecaf368@30ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://timetr.ee/p/setsunafloat/3071837172246321547
+DTEND:20270102T053000Z
+DTSTART:20270101T150000Z
+SUMMARY:- 2nd EP『Dreaming』Release Party - float code 0004 -dreaming-
+UID:cf2d09b3-7a37-4fb3-9c6a-52df4f49c697@cf2d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:「メガハロアワード2026 ～ FINAL BRAVO ～」\n\n🗓️ 12/27(日) OP15:30/ST16:30\n📍横浜人形の家「あかいくつ劇場」 (神奈川県)\n🎟️ 一般¥4\,500/ 最前¥6\,000 ※全席指定席\n\n✧出演 17:05~17:35\n✧物販 16:10~16:55\n\n🔗チケット\nhttps://livepocket.jp/e/kuy5w?utm_campaign=1115492&utm_content=evt&utm_medium=social&utm_source=COPY\nhttps://timetr.ee/p/setsunafloat/3047449655871084729
+DTEND:20261227T083500Z
+DTSTART:20261227T071000Z
+SUMMARY:メガハロアワード2026 ～ FINAL BRAVO ～
+UID:bc036373-8a51-43ea-b67a-7518e478b99b@bc03.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:LADYBABY Presents「GRIND HOUSE」 \n\n・日時 : 6/30(火) OP18:00 /ST18:30\n・会場 : 渋谷MILKY WAY\n・チケット : 優先2500円/一般500円（※当日+500）（各+1D）\nhttps://timetr.ee/p/setsunafloat/2983264094084470846
+DTEND:20260630T130000Z
+DTSTART:20260630T090000Z
+SUMMARY:LADYBABY Presents「GRIND HOUSE」
+UID:af636e62-b5c0-4751-b5ae-372b83ed44da@af63.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:┈┈✦ LIVE ✦ ┈┈\n\n🕣 7/18（土） 20:00〜20:20\n\n📍石山土曜夜市 本部ステージ\n滋賀県大津市松原町20-23 付近\n\n🎫 観覧無料\nhttps://timetr.ee/p/setsunafloat/3010350246708714428
+DTEND:20260718T112000Z
+DTSTART:20260718T110000Z
+SUMMARY:石山土曜夜市
+UID:6ef78b46-f2d2-463b-9c3e-1616bad61ef4@6ef7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:‎🗓️ 11/21(土) OP17:00/ST17:20\n‎📍 大阪・長堀橋WAXX\n‎🎟️ 前売¥2\,000/当日¥2\,800 (各+1D)\n\n‎✧出演 19:05~19:30\n‎✧物販 19:35~20:35\nhttps://timetr.ee/p/setsunafloat/3085768996706130558
+DTEND:20261121T113500Z
+DTSTART:20261121T100500Z
+SUMMARY:‎「VIBES ENCOUNTER」-day&night-
+UID:2fee3bb0-322d-4272-ae1f-eb930da200ee@2fee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:■ オフ会概要\n・イベント名：フロートゲート vol.1 Home Party -フロートゲート開門式編-\n・日時： 6/27(土) 16:00~18:00\n・内容： 2時間ホームパーティー\n・会場： 渋谷区某所\n・住所：メールにてお送りいたします。\n\n【ご案内】\n・軽食付き \n・飲食物の持ち込み自由\n・お飲み物は各自でご持参ください\n\n※途中参加・離脱も可能です。\nご希望の際は、スタッフまでお声がけください。\nhttps://timetr.ee/p/setsunafloat/2984197532119538527
+DTEND:20260627T090000Z
+DTSTART:20260627T070000Z
+SUMMARY:フロートゲートVol.1 Home Party -フロートゲート開門式編-
+UID:b4e574af-e04b-4443-ac7b-3d1f08f3ee4a@b4e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:コドモメンタルINC. × #ﾆｷﾌﾟﾚ pre. “en-kai.03 オオサカッ!!編”\n\n・日時 : 7/10(金)OP17:50/ST18:10\n・会場 : アメリカ村 DROP\n・チケット : 前売2800円/当日3300円（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2985069603452164162
+DTEND:20260710T132000Z
+DTSTART:20260710T103500Z
+SUMMARY:コドモメンタルINC. × #ﾆｷﾌﾟﾚ pre. “en-kai.03 オオサカッ!!編”
+UID:8fbbd762-9724-48cc-b764-df68efe9f890@8fbb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:"IDOORLOVES" \n-2026終わらせへんでぇ祭-\n\n🗓️ 12/29(火) OP14:30/ST14:50\n📍 心斎橋Music Club JANUS\n🎟️ 前売¥390/当日¥2\,000 (+1D)\n\n✧出演⌇19:45〜20:05\n✧物販⌇20:20〜21:30\n\n🔗チケット\nhttps://livepocket.jp/e/261229id\nhttps://timetr.ee/p/setsunafloat/3111770764157982723
+DTEND:20261229T123000Z
+DTSTART:20261229T104500Z
+SUMMARY:"IDOORLOVES"  -2026終わらせへんでぇ祭-
+UID:b69f73b7-97f7-4eae-8ae0-34ee4df7cf6f@b69f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⟡ 11/8(日) OPEN 10:30 / START 11:00\n⟡ 大塚Hearts Next\n\n⟡ 出演 12:30~13:00  ※物販時間は後日解禁\n⟡ 前売 ¥4\,000 / 当日 ¥5\,000（+1D）\nhttps://timetr.ee/p/setsunafloat/3075491602648865788
+DTEND:20261108T040000Z
+DTSTART:20261108T033000Z
+SUMMARY:秋のYOIMACHI
+UID:d3184cc2-5d58-4f3e-aaf8-7cb83ac22382@d318.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 12:00~12:30\n✧物販 14:10~15:30\n\n"IDOORLOVES" -Special Summer Circuit-\n\n🗓️ 9/6(日) OP11:00 /ST11:20\n📍 Live House ANIMA / SUNHALL / DROP / BEYOND / Pangea\n🎟️早割前売¥4\,800/一般前売¥5\,800/一般当日¥6\,800/U-22割前売¥2\,800（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2993683840521017853
+DTEND:20260906T063000Z
+DTSTART:20260906T030000Z
+SUMMARY:"IDOORLOVES" -Special Summer Circuit-
+UID:1aeaa279-5d64-4fe1-864a-d108a18c64d0@1aea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 18:50〜19:15\n✧物販 20:40〜21:40\n\n"NEXUS" -4MAN LIVE-\n\n・日時 : 6/13(土) OP18:30 /ST18:50\n・会場 : 大阪福島2nd LINE\n・チケット : ペア割3\,000円 / 前売2\,000円 / 当日2\,500円（各+1D）\n\n🔥ペア割3\,000円あり🔥\n※1枚のチケットで2名様まで入場可能‼︎\nhttps://timetr.ee/p/setsunafloat/2981773723261278215
+DTEND:20260613T124000Z
+DTSTART:20260613T095000Z
+SUMMARY:"NEXUS" -4MAN LIVE-
+UID:5f8bbbe6-c2ef-48db-9517-05bca4e977bf@5f8b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【東京オフ会開催 🎄】\n\nFLOAT FEVER Home Party\n- 1日遅れのクリスマス編 -\n\n主催ライブの後は、クリスマスパーティー🎅🏻\n\n🎁 私物やプレゼントが当たるビンゴ大会\n🥂 軽食付き・飲食持込OK\n\n✧ 日時｜12/26(土) 16:00〜18:00\n✧ 場所｜池袋某所\n✧ 参加費｜¥7\,000\n✧ 予約｜https://tiget.net/events/542423\nhttps://timetr.ee/p/setsunafloat/3118183801395943802
+DTEND:20261226T090000Z
+DTSTART:20261226T070000Z
+SUMMARY:東京オフ会@池袋
+UID:86302854-0de2-4afb-9f39-d97ba385c912@8630.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 18:55~19:20\n✧物販 20:50~21:50\n\n日ノ目企画presents\n“SUNDAYRIGHT/WRONG×2”\n\n🗓️ 10/11(日) OP10:15/ST10:45\n📍 大塚Hearts+/Hearts Next\n🎟️一般前売¥3\,300/優先入場前売¥3\,800/当日¥3\,900（各+1D）\nhttps://timetr.ee/p/setsunafloat/3027638746856364361
+DTEND:20261011T125000Z
+DTSTART:20261011T095500Z
+SUMMARY:日ノ目企画presents“SUNDAYRIGHT/WRONG×2”
+UID:f2b956ff-c993-4e85-b17b-33a09d9245f9@f2b9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 20:05~20:30\n✧物販 21:20~22:20\n\n🗓️9/25(金) OP18:30/ST19:00\n📍 心斎橋VARON\n🎟️前売¥2\,000/当日¥2\,500（各+1D）\n\n※せかい、りりね2人体制での出演です。\nhttps://timetr.ee/p/setsunafloat/3037890840846735772
+DTEND:20260925T132000Z
+DTSTART:20260925T110500Z
+SUMMARY:SONICVOOM!! vol.5心斎橋VARON 14th Anniversary Editiom
+UID:4e7a17ce-591b-44c2-a598-870c8705f383@4e7a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+DESCRIPTION:https://timetr.ee/p/setsunafloat/3047450416633944374
+SUMMARY:ライブ予定@大阪
+UID:4db16811-8a5a-40ae-9c08-15174f485a5b@4db1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tribu presents\nASOBIMASHOW’27-春-\n\n🗓️ 3/28(日) OP12:00/ST12:20 \n📍 心斎橋ANIMA\n🎟️ 先行 ¥3\,500/一般 ¥4\,000/当日 ¥4\,500(+1D)  \n\n🔗チケット \nhttps://livepocket.jp/e/20270328asobimashow\n\nhttps://timetr.ee/p/setsunafloat/3131327884402432971
+DTEND:20270328T110000Z
+DTSTART:20270328T030000Z
+SUMMARY:Tribu presents ASOBIMASHOW’27-春-
+UID:e94e477a-3518-4cee-80a2-e91d4029afd8@e94e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👘京都オフ会開催👘\n\nセツナフロート浴衣オフ会Home Party -推しの浴衣1回は見ときたい編-\n\n❑日時\n7/5(日) 14:30~16:30\n\n❑参加費\n¥5\,000\n\n❑内容\n2時間ホームパーティー\n\n❑場所\n京都某所\nhttps://timetr.ee/p/setsunafloat/2992270552675457621
+DTEND:20260705T073000Z
+DTSTART:20260705T053000Z
+SUMMARY:セツナフロート浴衣オフ会Home Party -推しの浴衣1回は見ときたい編-
+UID:c937213b-836f-4886-818b-07679c6e0936@c937.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:日ノ目企画presents "SATURDAYRIGHT"\n\n・日時 : 7/11(土) OP10:30 /ST10:50\n・会場 : 京都ROKA\n・チケット : 前売2600円/当日3200円（各+1D）\n\n✧出演 12:35〜13:00\n✧物販 14:55〜15:55\nhttps://timetr.ee/p/setsunafloat/2980476785702279956
+DTEND:20260711T065500Z
+DTSTART:20260711T033500Z
+SUMMARY:日ノ目企画presents "SATURDAYRIGHT"
+UID:0b409f8a-967c-476b-b063-37c685006e4b@0b40.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 11:20~11:45\n✧物販 13:10~14:10\n\n🗓️ 10/12(月) OP10:40/ST10:55\n📍 東京・大塚Hearts Next\n🎟️前売¥3\,000/当日¥3\,500（各+1D）\nhttps://timetr.ee/p/setsunafloat/3027638972551862682
+DTEND:20261012T051000Z
+DTSTART:20261012T022000Z
+SUMMARY:Tribu presents sonance
+UID:a82cafc9-e2b9-4ac1-aaca-82f744ac0370@a82c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:https://timetr.ee/p/setsunafloat/3131326704754432257
+SUMMARY:大阪ライブ
+UID:ac184f60-0928-4eb4-ade0-49d074f3d01c@ac18.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 13:30〜13:55\n✧物販 14:20〜15:20\n\n"IDOORLOVES"\n\n・日時 : 6/21(日) OP11:00 /ST11:20\n・会場 : 心斎橋Live House ANIMA\n・チケット : 前売 2\,500円/当日 3\,500円 / U-22割前売 1\,000円（+1D）\nhttps://timetr.ee/p/setsunafloat/2974245885159217369
+DTEND:20260621T062000Z
+DTSTART:20260621T043000Z
+SUMMARY:IDOORLOVES
+UID:906abd78-d90f-48ba-ae1b-19898e1c02b3@906a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:「フロートゲート Vol.1」\n・日時：6/27(土) OP10:45/ST11:15\n・会場：下北沢MOSAiC\n・チケット：前売り¥2\,800 / 当日 ¥3\,300 (各+1D)\nhttps://timetr.ee/p/setsunafloat/2880032177692941089
+DTEND:20260627T050000Z
+DTSTART:20260627T014500Z
+SUMMARY:フロートゲートVol.1
+UID:4b6892ef-a667-42cc-8690-7e5b6d9d88d8@4b68.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🎁セツナフロートお目当てで写メ券1枚‼︎\n\n"VIBES ENCOUNTER"\n\n✧出演 17:05〜17:30\n✧物販 17:35〜18:35\n\n🗓️ 7/18(土) OP15:00/ST15:20\n📍 滋賀 石山U★STONE\n🎟️前売¥2\,300/当日¥2\,800（各+1D）\nhttps://timetr.ee/p/setsunafloat/2974246137840867782
+DTEND:20260718T093500Z
+DTSTART:20260718T080500Z
+SUMMARY:VIBES ENCOUNTER
+UID:0c88b205-8116-4119-9ba9-5c47e1da6e8b@0c88.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:・日時 : 6/28(日) OP10:10 /ST10:30\n・会場 : 新宿SAMURAI\n・チケット : 前売 3\,000円/当日 3\,500円（+1D）\n\n✧出演 10:55〜11:20\n✧物販 12:10〜13:10\nhttps://timetr.ee/p/setsunafloat/2929972505879058668
+DTEND:20260628T041000Z
+DTSTART:20260628T015500Z
+SUMMARY:Tribu 10th Anniversary SAMURAI TRIBU DAY 4
+UID:d93e8850-2a00-42fa-9a25-f9be13de9b3e@d93e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://timetr.ee/p/setsunafloat/2880032586713077985
+DTEND:20261024T043000Z
+DTSTART:20261024T024500Z
+SUMMARY:セツナフロート1周年 新体制お披露目ワンマン
+UID:b0df855b-a328-462c-a41d-fc5409eef977@b0df.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:写メ券プレゼント！\n\nVIBES ENCOUNTER-緊急開催SP-\n\n・日時 : 6/13(土) OP13:30 /ST13:50\n・会場 : 大阪 福島LIVE SQUARE 2nd LINE\n・チケット : 前売2500円/当日3000円（各+1D）\n\n✧出演 16:00〜16:25\n✧物販 16:55〜17:45\nhttps://timetr.ee/p/setsunafloat/2986410162469017789
+DTEND:20260613T084500Z
+DTSTART:20260613T070000Z
+SUMMARY:VIBES ENCOUNTER-緊急開催SP-
+UID:42630b64-00f9-405d-a8a5-11b769da1291@4263.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:INFINITY LIVE presents\n『ASTROFES 2027 -OSAKA-』\n\n🗓️ 1/31(日) OP11:30\n📍 心斎橋ライブハウス4会場\n🎟️ 前売¥4\,500/当日¥5\,500 (+1D)\n\n ⟡リストバンド交換は11時〜@ミューズ389ビル 1F \n\n🔗チケット\nhttps://ticketdive.com/event/20270131_astrofes\nhttps://timetr.ee/p/setsunafloat/3123590769757460613
+DTEND:20270131T130000Z
+DTSTART:20270131T023000Z
+SUMMARY:INFINITY LIVE presents 『ASTROFES 2027 -OSAKA-』
+UID:99fb6f4f-617c-4f33-86b8-a794776b6d23@99fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:『HUG!BUG!FAT!』\n\n🗓️ 12/21(月) OP18:30/ST19:00\n📍 難波Mele\n🎟️ 前売¥2\,500/当日¥3\,000 (+1D)\n\n✧出演 19:30〜20:00\n✧物販 21:20〜22:20\n\n🔗チケット\nhttps://livepocket.jp/e/6q8xh\nhttps://timetr.ee/p/setsunafloat/3111516929661409604
+DTEND:20261221T132000Z
+DTSTART:20261221T100000Z
+SUMMARY:HUG!BUG!FAT!
+UID:8d2ccb25-f11e-48b9-81c9-b67f6870c70b@8d2c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 20:00〜20:30\n✧物販 21:00〜22:00\n\nLΩPARA & ESAKA MUSE pre.\n「CITYROCK」Vol9\n\n🗓️ 8/21(金) OP18:30 /ST19:00\n📍 ESAKA MUSE\n🎟️入場無料/当日¥500（各+2D）\n\nセツナフロートは衣装交換ライブ＆特典会👗 ⋆˙⟡\nhttps://timetr.ee/p/setsunafloat/2974246525520386235
+DTEND:20260821T130000Z
+DTSTART:20260821T110000Z
+SUMMARY:LΩPARA & ESAKA MUSE pre.「CITYROCK」Vol9
+UID:97113a1b-1515-4cec-914e-daa83dae51ee@9711.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 19:10〜19:33\n✧物販 20:35〜21:35\n\nこぐまカリー主催「Spice it Up」\n\n🗓️ 8/23(日) OP11:00/ST11:30\n📍 大阪•心斎橋VARON\n🎟️ 2日通し¥5\,500/各日前売¥3\,000/当日¥3\,500（各+1D）\nhttps://timetr.ee/p/setsunafloat/3021063304917621641
+DTEND:20260823T123500Z
+DTSTART:20260823T101000Z
+SUMMARY:こぐまカリー主催「Spice it Up」
+UID:c8c6c3c2-7a55-4408-b9ee-d8a7728efe1c@c8c6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:#メルクマールメルマール 主催\n「MERUMARU IDOL PARTY #メルパ in OSAKA」\n\n・日時 : 6/13(土) OP12:00 /ST12:20\n・会場 : 寺田町Fireloop\n・チケット : 前方 2\,500円/一般 1\,000円 / 当日 1\,500円（各+1D）\n\n✧出演 13:10〜13:35\n✧並行特典会 14:00〜15:00\n\n※並行特典会は別会場となります。\n\n📍並行特典会別会場 \n大阪市天王寺区大道4-10-4 たつみビル4F 405\nhttps://timetr.ee/p/setsunafloat/2964795898818009720
+DTEND:20260613T060000Z
+DTSTART:20260613T041000Z
+SUMMARY:#メルクマールメルマール 主催「MERUMARU IDOL PARTY #メルパ in OSAKA」
+UID:50d6edf8-55a9-4e96-a53e-8d95a6d7c6e1@50d6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🗓️7/30(木)OP19:00/ST19:30\n📍ロフトプラスワンWEST\n🎟️前売¥2\,000/当日¥2\,500(＋1D)配信¥1\,500\n\nGuest：SUPERSTARJULIE、汐沢怜華\n\n🎟️チケットlivepocket.jp/e/px6_u\n\n📺配信チケットpremier.twitcasting.tv/plusonewest/sh…\nhttps://timetr.ee/p/setsunafloat/3005784472690170341
+DTEND:20260730T103000Z
+DTSTART:20260730T103000Z
+SUMMARY:「元アイドルが語るぶっちゃけトーク」
+UID:b7f7484c-db79-4ff9-989f-d3468e319a81@b7f7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:セツナフロート× CUBΣLIC 2MAN LIVE\n\n🗓️ 9/13(日) OP11:45 /ST12:15\n📍 梅田 LIVESPACE ODYSSEY\n🎟️  前売 2\,500円 / 一般当日 3\,000円(各+1D)\nhttps://timetr.ee/p/setsunafloat/2987140511910140318
+DTEND:20260913T053000Z
+DTSTART:20260913T024500Z
+SUMMARY:セツナフロート× CUBΣLIC 2MAN LIVE
+UID:90328249-1bad-4c67-a0ed-25d3d22058e6@9032.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🗓️ 9/22(火) OP13:50/ST14:20\n📍 Yogibo HOLY MOUNTAIN\n🎟️前売 ¥2\,500/当日 ¥3\,000（各+1D）\n\n出演：セツナフロート / DJ 凛々りりね / R1cefarm / Ray_Oh / 音無あふ\nhttps://timetr.ee/p/setsunafloat/3043003644348013379
+DTEND:20260922T045000Z
+DTSTART:20260922T045000Z
+SUMMARY:フロートコア Vol.4
+UID:e632bbe1-5815-489f-99fd-996e50aa8d1e@e632.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✦ FLOAT FEVER ✦\n- 2nd EP『Dreaming』Release Party -\n\n新EPのリリースを記念して、\n東京で主催ライブを開催✩.ᐟ\n\n🗓️ 12/26(土) OP11:10/ST11:40\n📍 大塚Hearts+\n🎟️ 前売¥2\,700/当日¥3\,200 (+1D)\n\n🔗チケット\n※11/28(土) 22時〜販売\nhttps://t-dv.com/FLOATFEVER\nhttps://timetr.ee/p/setsunafloat/3047450017369757821
+DTEND:20261226T053000Z
+DTSTART:20261226T024000Z
+SUMMARY:FLOAT FEVER
+UID:51fff240-40cb-46c8-89e5-24a0d2c00f15@51ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 20:00〜20:30(アメ村BEYOND)\n✧物販 20:40〜21:50\n\n#ﾆｷﾌﾟﾚ『オオサカッ!! -真夏、三陣。-』\n\n・日時 : 7/17(金) OP16:30 /ST17:00\n・会場 : 心斎橋SUNHALL/DROP/BEYOND\n・チケット : 早割3500円/一般 4000円（各+1D）\n\n🎁セツナフロートお目当てで写メ券1枚‼︎\nhttps://timetr.ee/p/setsunafloat/2953126496959797968
+DTEND:20260717T125000Z
+DTSTART:20260717T110000Z
+SUMMARY:#ﾆｷﾌﾟﾚ『オオサカッ!! -真夏、三陣。-』
+UID:b4333427-7d58-437e-b174-393a71010ab1@b433.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 14:25〜14:50\n✧物販 15:45〜16:45\n\n・日時 : 9/5(土) OP11:00 /ST11:30\n・会場 : 堺FANDANGO/Pineapple Express\n・チケット : 事前購入(8/15迄)4\,000円/前売(8/15以降)4\,400円/当日4\,900円（各+1D）\nhttps://timetr.ee/p/setsunafloat/2971972429222844985
+DTEND:20260905T074500Z
+DTSTART:20260905T052500Z
+SUMMARY:SBF
+UID:4c2c1a6e-89b7-4753-b252-e44d2e88a5b1@4c2c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:https://timetr.ee/p/setsunafloat/3047450268457572981
+SUMMARY:ライブ予定@大阪
+UID:7d95c46d-034c-4b69-9e47-30b639dae849@7d95.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:日ノ目企画presents "SATURDAYRIGHT NIGHT"\n\n・日時 : 7/11(土) OP16:10 /ST16:30\n・会場 : 京都ROKA\n・チケット : 前売2600円/当日3200円（各+1D）\n\n✧出演 16:55〜17:20\n✧物販 17:30〜18:30\nhttps://timetr.ee/p/setsunafloat/2986443395516668490
+DTEND:20260711T093000Z
+DTSTART:20260711T075500Z
+SUMMARY:日ノ目企画presents "SATURDAYRIGHT NIGHT"
+UID:935570a7-8c08-4df0-b40a-a357eb80ce6f@9355.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:https://timetr.ee/p/setsunafloat/3123602006515980657
+SUMMARY:京都ライブ
+UID:76071dfc-e821-4dbf-9c6d-5c05cfbe81c8@7607.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:サムライロックフェス2026\n\n✧出演 15:30〜15:55 腹斬りステージ 2F\n\n・日時 : 8/29(土) OP12:00/ST12:30\n・会場 : 京都ROKA\n・チケット : 前売3900円/当日4400円/学割1000円オフ（各+1D）\nhttps://timetr.ee/p/setsunafloat/2974745384453479280
+DTEND:20260829T065500Z
+DTSTART:20260829T063000Z
+SUMMARY:サムライロックフェス2026
+UID:24b2da28-9a56-4c83-a624-67c75104fef2@24b2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:『少女博覧会 -不老不死公演-』\n\n🗓️ 12/9(水) OP18:00/ST18:30\n📍 難波Mele\n🎟️ 前売¥2\,000/当日¥2\,500 (+1D)\n\n✧出演 21:30〜21:55\n✧物販 22:00〜23:00\nhttps://timetr.ee/p/setsunafloat/3098017287242062578
+DTEND:20261209T140000Z
+DTSTART:20261209T123000Z
+SUMMARY:少女博覧会 -不老不死公演-
+UID:e871f243-2a08-4425-82a2-97e4d96119a7@e871.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:‎「FERMATA」\n\n‎🗓️ 11/10(火) OP18:00/ST18:20\n‎📍難波NUMBER GATE\n‎🎟️ 前売¥2\,200/当日¥2\,900 (各+1D)\n\n‎✧出演 20:05~20:25\n‎✧物販 21:35~22:35\nhttps://timetr.ee/p/setsunafloat/3085768810831354059
+DTEND:20261110T133500Z
+DTSTART:20261110T110500Z
+SUMMARY:FERMATA
+UID:b4ac038d-ad96-48b0-a09c-bbc4f8396878@b4ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:日ノ目企画presents\n"HOLIDAYRIGHT/MIDDLE"\n\n🗓️ 1/11(月祝) OP14:30/ST14:50\n📍 京都ROKA\n🎟️ 前売¥2\,700/当日¥3\,300 (+1D)\n\n✧出演 16:10〜16:35\n✧物販 16:45〜17:45\n\n🔗チケット\nhttps://ticketdive.com/event/hnm0111mdl\nhttps://timetr.ee/p/setsunafloat/3111517169491712971
+DTEND:20270111T053000Z
+DTSTART:20270111T053000Z
+SUMMARY:日ノ目企画presents "HOLIDAYRIGHT/MIDDLE"
+UID:afbad692-4d75-4b25-84f8-816a6bb14a51@afba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✧出演 12:25〜12:45\n✧物販 12:55〜13:55\n\n"IDOORLOVES" -DON'T TRUST OVER 30!!-\n\n🗓️ 8/11(火祝) OP10:40 /ST11:00\n📍 心斎橋SUNHALL\n🎟️ U-30割前売 1\,500円 / 一般前売 2\,800円 / 一般当日 3\,800円(各+1D)\nhttps://timetr.ee/p/setsunafloat/2993683612552207153
+DTEND:20260811T045500Z
+DTSTART:20260811T032500Z
+SUMMARY:"IDOORLOVES" -DON'T TRUST OVER 30!!-
+UID:a60cf7d5-c495-4efa-960f-90362f1aff26@a60c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:「フロートゲート Vol.2」\n・日時：7/7(火) OP18:30/ST19:00\n・会場：大阪Yogibo HOLY MOUNTAIN\n・チケット：前売り¥2\,500 / 当日 ¥3\,000 (各+1D)\nhttps://timetr.ee/p/setsunafloat/2880032404537678557
+DTEND:20260707T130000Z
+DTSTART:20260707T093000Z
+SUMMARY:フロートゲートVol.2
+UID:0cd15250-e60c-46ca-b8db-686e9cfb5449@0cd1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:『SUPER NEW SATURDAY 2027』\n\n京都ROKAさんの2周年を記念したイベントに\n昼夜2公演出演✩.ᐟ\n\n🗓️ 1/9(土) @京都ROKA\n☀️ OP10:10 / ST10:30\n🌙 OP15:55 / ST16:15\n🎟️ 前売¥2\,600/当日¥3\,200 (+1D)\n\n🔗昼公演：https://t-dv.com/hnme0109rkday\n🔗夜公演：https://t-dv.com/hnm0109rknight\nhttps://timetr.ee/p/setsunafloat/3103941229467211845
 DTEND:20270109T035500Z
 DTSTART:20270109T022000Z
 SUMMARY:昼『SUPER NEW SATURDAY 2027』
-UID:a18758d0-4d97-47c5-abc7-5c267e93157d@a187.org
+UID:82e0c8b0-230d-470b-92bd-cc5f02eca600@82e0.org
 END:VEVENT
 END:VCALENDAR

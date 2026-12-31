@@ -2,1032 +2,948 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061090833576932002
-SUMMARY:LIVE予定
-UID:19b24d6c-af2d-4e7d-ac99-5d3d27290037@19b2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021057820109746881
-SUMMARY:Zepp Shinjuku バンドセットワンマン
-UID:cfc3b6b9-4216-4361-82cb-7d1df884fe40@cfc3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260713
-DTEND;VALUE=DATE:20260714
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982120787983381303
-SUMMARY:comingsoon🧡
-UID:2d5f4226-ad89-4c5e-b250-3df0bf27515b@2d5f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-DESCRIPTION:🤍•♣︎•━━━━\n星空あずき生誕2026開催\n　　　　　　━━━━•♠︎•🖤\n\nこの度11月12日(木)に星空あずき生誕祭\n『眷属たちの集い』の開催が決定🪽\nMaison de Queenとして2度目の生誕祭🤍🖤ぜひたくさんお祝いしにきてください！\n\n📍 GARRET udagawa\n◼︎OPEN 18:30/ START 19:00\n◼︎前物販(あずきのみ)16:30〜\n\n🎫先行抽選は10月23日(金)まで！\nhttps://ticketdive.com/event/azuki-birthday-2026\nhttps://timetr.ee/p/maisondequeencalendar/3073865794469147392
-SUMMARY:『眷属たちの集い』
-UID:baf520e7-5606-4873-90b2-ad86d9977d5d@baf5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月13日(日)\n『new story』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 BLAZE GOTANDA\n◼︎OPEN / START 9:45/10:00\n\n🎤16:20〜16:45\n📸17:05〜18:25 (D)\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttp://livepocket.jp/e/ns_1213\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866524873633829
-SUMMARY:『new story』
-UID:ce71415d-ecef-478b-8eb1-cba3bb1d8adc@ce71.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-DESCRIPTION:📢TT解禁‼️\n\n2026年9月27日(日)\n『TRIGGER→ support by #HNGSONIC2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 下北沢シャングリラ\n◼︎OPEN / START 13:00 / 13:30\n\n🎤19:00-19:25\n📸19:55-20:55 (近松C)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/TRIGGER\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3055311383413305382
-SUMMARY:『TRIGGER→ support by #HNGSONIC2026』
-UID:a329d5e2-acdb-4c41-85b8-45c90d66bb4e@a329.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月19日(土)\n『RAD iD LIVE@THE BOTTOM LINE 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 @ THE BOTTOM LINE\n◼︎OPEN / START 13:20 / 13:40\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売 (9/13 22:15～ 9/19 13:00)\nhttps://t-dv.com/0919_bottom\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3055249137802850927
-SUMMARY:『RAD iD LIVE@THE BOTTOM LINE 』
-UID:77850178-ea1b-463f-96cf-351c1fa24842@7785.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-DESCRIPTION:📢TT解禁！！！\n\nART SOUND presents\nSOUND GARDEN 2026\nART SOUND 15th Anniversary\n\n✨ Maison de Queen ✨\n出演させていただきます👑\n\nなんと‼️28日は…\n名古屋公演では初の\nバンドセットの出演となります🎶\n\nそして、この日\nビックサプライズの予感…⁉️\n\nこのレアな機会を見逃すな‼️👀\n\n11月28日(土)\n📍NAGOYA ReNy limited\n🎤13:10-13:40 (バンドセット🎸)\n📸14:10-16:10 (リファレンス会議室904B)\n\n11月29日(日)\n📍Zephyr  HALL\n🎤11:50-12:20 \n📸12:50-14:50 (ナカトウ丸の内ビル 2F A)\n\n🎫2daysチケット\n¥11\,500(2D代込み)\n🎫1dayチケット(各日)\n¥6\,500(1D代込み)\n\nhttps://livepocket.jp/e/soundgarden2026\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/3061091049952686649
-SUMMARY:ART SOUND presents SOUND GARDEN 2026 ART SOUND 15th Anniversary
-UID:e20274c4-5cb5-434c-9f51-0c3b60419e2e@e202.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-DESCRIPTION:🔥⚡ 【EverLand 後夜祭 開催決定!!】 ⚡🔥\n韓国から、日本へ。\nあの熱狂は、まだ終わらない。\n韓国ガールズバンド Rolling Quartz をヘッドライナーに迎え、国境もジャンルも超えたロックの祭典、EverLand 後夜祭を開催！\nMaison de Queenをはじめ、強烈な個性を放つアーティストたちが集結。\nこの日限りの熱狂を、フロア全員で創り上げよう。\n音楽に国境はない。\n日韓のロックシーンが交差する夜。\nその衝撃を、全身で体感せよ。\n━━━━━━━━━━━━━━\n⚡ EverLand MUSIC FESTIVAL 後夜祭 ⚡\n📅 2026.11.17（火）\n📍 高田馬場 CLUB PHASE\n⏰ OPEN 17:00 / START 17:30\n🔥 出演アーティスト\n🇰🇷 HEADLINER\nRolling Quartz\n🇯🇵\nMaison de Queen\nジエメイ\nQuubi\n🎫 TICKET\nhttps://ticketdive.com/event/20261117phase\n\n\n前方：¥6\,000\n一般：¥3\,000\n女性：¥2\,000\n当日：各券種＋¥1\,000\n※別途1ドリンク代\n━━━━━━━━━━━━━━\n🔥 本祭の興奮を、その先へ。\nEverLandが繋ぐ新たな音楽の可能性。\n最高の音楽と、最高の仲間と共に。\n11月17日、伝説の続きを。\n#EverLand #EverLand後夜祭 #メゾクイ\n#RollingQuartz #MaisondeQueen\n#ジエメイ #Quubi\n#日韓音楽交流 #RockFestival\nhttps://timetr.ee/p/maisondequeencalendar/3061090689066382307
-SUMMARY:⚡ EverLand MUSIC FESTIVAL 後夜祭 ⚡
-UID:eda15207-18ff-4540-97bb-004cc168f436@eda1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月29日(火)\n『DAKENO IDOL VOL.03』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 代官山 SPACE ODD\n◼︎OPEN / START 17:30 / 18:00\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/dakeno3\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3036424187914662020
-SUMMARY:『DAKENO IDOL VOL.03』
-UID:1d4ca620-484c-46d4-80e1-83f9874430d6@1d4c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260704
-DTEND;VALUE=DATE:20260705
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982119455813710259
-SUMMARY:アジアツアー「scenario」
-UID:89638184-11a6-4c3e-91e7-5f08c797dfa2@8963.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359959377654748
-SUMMARY:LIVE予定
-UID:a170c123-404e-450b-bd67-bf23b1659e07@a170.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260723
-DTEND;VALUE=DATE:20260724
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年7月23日(木)\n『RADIO! READY GO!』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 東京カルチャーカルチャー\n【1部】公開収録\n◼︎OPEN / START 15:30 / 16:00\n📻 16:00-16:20\n\n【2部】LIVE\n◼︎OPEN / START 18:30 / 19:00\n\n🎤 19:05-19:30\n📸 終演後\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\n https://tiget.net/events/497457\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121119132070530
-SUMMARY:『RADIO! READY GO!』
-UID:dd9e367a-462f-4620-943f-309c41f1c204@dd9e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-DESCRIPTION:◥◣🚨DERAX JAM出演決定！🚨◢◤\n\n👑Maison de Queen👑出演決定‼️\n\n2026年8月25日(火)26日(水)\n『DERAX JAM』\n◼︎OPEN / START TBA/TBA\n📍愛知県各所\n\nチケット出演日情報は後日解禁！\nお楽しみに！\n\n#MaisondeQueen\n#MDQ\n#メゾクイ \nhttps://timetr.ee/p/maisondequeencalendar/2982121832197304848
-SUMMARY:DERAX JAM
-UID:b2b56486-fa1b-4a37-b4a6-e39a0847aebc@b2b5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360165393477781
-SUMMARY:LIVE予定
-UID:70c01b9f-d33e-4e65-a063-5fcad132ea06@70c0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260726
-DTEND;VALUE=DATE:20260727
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年7月26日(日)\n『アイドル甲子園in KANDA SQUARE HALL」supported by My-th 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 KANDA SQUARE HALL\n◼︎OPEN / START 09:15 / 09:30\n\n🎤09:50-10:10\n📸10:30-11:50\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://user.my-th.jp/?redirect=/tickets/event/aikou_0726\n\n#MaisondeQueen\n#MDQ\n\n#メゾクイ\n#MaisondeQueen\n#MDQ\nhttps://timetr.ee/p/maisondequeencalendar/3010308385700492025
-SUMMARY:『アイドル甲子園in KANDA SQUARE HALL」supported by My-th 』
-UID:22c7d522-7040-49f3-bf13-195bdd9b6885@22c7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260715
-DTEND;VALUE=DATE:20260716
-DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\n　\nMaison de Queen\nMajor 1st EP 発売記念\n全国リリースイベント開催決定💿\n　\n\\＼\n\nこの度Maison de Queenは\nMajor 1st EP 発売を記念して\n全国のショッピングモール、タワーレコードなどでリリースイベントを開催いたします🎊\n\n・2026年7月11日(土)/12日(日)\n📍ヒルズウォーク徳重ガーデンヒルズ(愛知県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/03b9ltytkerf9nra.html\n\n・2026年7月14日(火)\n📍インターネットサイン会 (リミスタ)\n▼詳細\nhttps://maisondequeen.com/news/public/_/6e0c43nvcpdxujim.html\n\n・2026年7月15日(水)\n📍タワーレコード新宿店 (東京)\n▼詳細\nhttps://maisondequeen.com/news/public/_/s56m6cuzidkc256v.html\n\n・2026年8月29日(土)\n📍あべのキューズモール(大阪)\n▼詳細\nhttps://maisondequeen.com/news/public/_/zyzm6o4f3su487ph.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\n今後も随時リリイベ予定更新！\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/2982120143797006789
-SUMMARY:リリイベタワーレコード新宿店
-UID:89247c7c-9b4d-4022-9005-71a39635e4aa@8924.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260719
-DTEND;VALUE=DATE:20260720
-DESCRIPTION:開演：17:00～ (開場 16:30～)\n📍Double-u studio （愛媛県）\n\n\n🎟️チケットはこちらから！\nhttps://eplus.jp/sf/detail/4155190001-P0030028P021001?P1=0175\nhttps://timetr.ee/p/maisondequeencalendar/2982119736395870952
-SUMMARY:アジアツアー「scenario」
-UID:df96b5b8-2091-4b7d-9885-0302a9c9748b@df96.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358780635623983
-SUMMARY:LIVE予定
-UID:bee40802-9757-48f1-a24c-bc5f9d33bba0@bee4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-DESCRIPTION:📢LIVE情報‼️\n\n2026年11月18日(水)\n『#ﾆｷﾌﾟﾚ『おGiG。』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷音楽堂\n◼︎OPEN / START 18:10 / 18:40\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/20261118_nikipre\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073865391639802862
-SUMMARY:『#ﾆｷﾌﾟﾚ『おGiG。』』
-UID:e2afe36b-940c-48ea-9119-017e238f6c85@e2af.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260821
-DTEND;VALUE=DATE:20260822
-DESCRIPTION:📢LIVE情報‼️\n\n2026年8月21.22.23日\n『ドラゴンクイーンフェスティバル2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 国営木曽三川公園センター（岐阜県海津市海津町油島255-3）\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021056923266888410
-SUMMARY:『ドラゴンクイーンフェスティバル2026』
-UID:d4bec89f-3320-4d2b-b964-287de284f5de@d4be.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260915
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月14日(月)\n『GIRLS BOX VOL.295』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿ReNY\n◼︎OPEN / START 13:30 / 13:50\n\n🎤19:50-20:20\n📸20:55-21:55 (終演後)\n\n🎟️チケット\nhttps://t-dv.com/GuN25JLIIqVhNBeuFi5A\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021058455320309790
-SUMMARY:『GIRLS BOX VOL.295』
-UID:c80c446b-0647-4f0c-9916-981ceed08cf4@c80c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260607
-DTEND;VALUE=DATE:20260608
-DESCRIPTION:🌟拡散希望🌟\n🚀#HNGSONIC 2026 春→夏🚀\n\n👑MaisondeQueen👑\n出演いたします💖\nいつも誘っていただいて本当にHNG\nありがとうございます🎵\n\n🗓6/7(日)\n📍上野野外水上音楽堂\n\n🚨第2弾アーティスト 発表🚨\n🌟ルミナスウィッチーズ（@LuminousWitch）\n🌟花いろは（@hanairoha_ww）\n🌟二丁目の魁カミングアウト（@sakigake_gay）\n🌟Maison de Queen（@MaisondeQueen）\n🌟純情のアフィリア（@junjo_no_afilia）\n🌟Luce Twinkle Wink☆（@Luce_TW）\n🌟アイドルカレッジ（@ic_idolcollege）\n🌟ピュアリーモンスター（@purelymonster）\n\n🎟️チケットはこちらから\nhttps://ticketdive.com/event/HNGSONIC_0607\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/2945737605554025175
-SUMMARY:🚀#HNGSONIC 2026 春→夏🚀
-UID:4101695a-ec5c-43a9-95b5-94fe8942ae89@4101.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-DESCRIPTION:📢TT解禁‼️\n\n2026年6月26日(金)\n『浪漫主義的音楽録 vol.3』\n\n👑Maison de Queen👑出演決定‼️\n\n📍ThunderSnakeATSUGI\n◼︎開場 18:30 / 開演 19:00\n\n🎤19:40〜20:10\n📸21:00〜22:00\n\n🎁指名入場でLINEポイント1pt\n🎫チケット\n前売：3\,000円 / 当日：3\,500円\n※入場時別途1ドリンク代600円頂戴します。\n\n🎟️チケット販売\ntiget.net/events/490665\nhttps://timetr.ee/p/maisondequeencalendar/2945738122200002953
-SUMMARY:『浪漫主義的音楽録 vol.3』
-UID:36f99027-a33c-431d-a80e-1da73b7f8e56@36f9.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260807
-DTEND;VALUE=DATE:20260808
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122391558074655
-SUMMARY:アジアツアー「scenario」北海道編🐮
-UID:08915a4f-94e7-4bbb-9b16-7f9c5af2e747@0891.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358995467875235
-SUMMARY:LIVE予定
-UID:39f24c51-2742-4313-8ede-13b99ac735ff@39f2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260824
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982123078417297481
-SUMMARY:アジアツアー「scenario」
-UID:f0648956-b3df-410a-8667-e7142c949c74@f064.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢\nクロフェス第一弾出演決定\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\nなんとこの度、Maison de Queenは\nクロフェスに初出演決定いたしました！\n7年目のクロフェス全力で盛り上げます🔥🔥\n\n◼︎2026年10月2日(金)\n『 クロフェス2026 7年目 ラッキー7アイドルフィーバーだしん！ 』\n\nOPEN 9:00 /START 11:00\n📍稲毛海浜公園プール ダイヤモンドステージ\n\n🎤17:20-17:45\n\n公式HP\nhttp://kurofes-dashin.com\n\n🎟️チケットはこちらから\nhttps://t-dv.com/kurofes2026_dashin\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n#クロフェス2026\n\nhttps://timetr.ee/p/maisondequeencalendar/3061077177829077943
-SUMMARY:『 クロフェス2026 7年目 ラッキー7アイドルフィーバーだしん！ 』
-UID:b2b6e378-902d-4245-8ddc-4fa0927e0bc3@b2b6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358162747535920
-SUMMARY:LIVE予定(遠征)
-UID:b9a25fdd-c21e-4632-a78c-936b92409623@b9a2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月12日(土)\n『ミュージックパーク～Girls ＆ Music Theater～』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 TOKYO FMホール\n◼︎OPEN / START 11:00/11:20\n\n🎤18:55-19:15\n📸19:20-20:20 (C)\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/TFMHALL20261212\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3103708566340416429
-SUMMARY:『ミュージックパーク～Girls ＆ Music Theater～』
-UID:405b6df4-687f-4fb3-ab43-d55676c96aaf@405b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260802
-DTEND;VALUE=DATE:20260803
-DESCRIPTION:🚨◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚨\n　　　渋原FES出演決定‼️\n🚨◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚨\n「渋原FES」 -DAY3-\n2026.8.2(日)\n\n📍代々木公園 野外ステージ\nMaison de Queen の出演が決定いたしました👑✨\n夏の野外ステージ全力で盛り上がっていきましょう🔥🔥🔥\n\n🎤12:00-14:15ブロック\n📸13:35-14:35 (ブース6)\n\n🎟️チケットはこちらから\n\nhttp://buzz-ticket.com/e/maw1ftepc0\n\n#MaisondeQueen\n#渋原FES #SHIBUYASUMMERPARK\nhttps://timetr.ee/p/maisondequeencalendar/3021047852883161657
-SUMMARY:「渋原FES」 -DAY3-
-UID:c0855237-972c-4f2b-b024-a591de1e9015@c085.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-DESCRIPTION:👑 Maison de Queen 主催イベント開催決定‼️\n\n『MAKE THE QUEEN』\n\nMaison de Queenが浅草花劇場で主催ライブを開催🔥\n個性もジャンルも越えて、最高の出演者が集結。\n\nフロアは思い切り楽しむ。\nでも、誰もが安心して楽しめる場所も守る。\n\n今回は Safety ZONE を設置。\n自分のスタイルに合わせてライブを楽しめる空間を作ります。\n\n出演グループの基本ルールを守っていただきます。\n\n📅 2026.10.19 MON\n📍 浅草花劇場\n\n【出演】\nMaison de Queen / ジエメイ / hakanai / RAY / XINXIN / カイジューバイミー / ELEVYZ / Aiwo / YA’ABURNEE / HATENO / MADOROMI-マドロミ- / Gigil /BabyQuartz\n\n先行抽選スタート:2026.9.21   20:00から\n🎫 https://t-dv.com/1019makethequeen\n🎫 前方エリア ¥5\,000\n🎫 一般 ¥3\,000\n🎫 女性¥2\,000\n※別途ドリンク代\n\nMaison de Queenが主催するからこそ、\nアイドルの熱量を真正面からぶつけ合える一日に。\n\n「安全」と「熱狂」を両立させながら、\nここから新しいライブシーンを作っていきます。\n\n10.19 浅草花劇場。\n全員で最高のフロアを作りましょう。\n\n#MaisondeQueen #メゾクイ #MAKETHEQUEEN #浅草花劇場\n\nhttps://timetr.ee/p/maisondequeencalendar/3061078619411361796
-SUMMARY:『MAKE THE QUEEN』
-UID:7c3fc1a5-071c-4456-bd0b-d96741bba639@7c3f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-DESCRIPTION:📢LIVE情報‼️\n\n2026年6月3日(水)\n『QUATTRO STADIUM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷QUATTORO\n◼︎OPEN / START 12:45 / 13:00\n\n🎁 指名入場でLINEポイント1pt \n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nlivepocket.jp/e/qs_0603\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2945737511995879860
-SUMMARY:『QUATTRO STADIUM』
-UID:62dc0d49-de7b-48f0-a35c-852f606efd12@62dc.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270104
-DESCRIPTION:/\n📢2027年最初のイベント解禁🧧✨\n\\\n\nなんと！Maison de Queen2027年一発目のイベントが決定いたしました！⚾️\n\n「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th\n「アイドル甲子園 in Spotify O-WEST」-DAY2- supported by My-th\n「アイドル甲子園 in Spotify O-nest」-DAY3- supported by My-th\n\n新年のアイ甲3days出演！！！！！！！！！\nめでたすぎる新年のお祝いをメゾクイと一緒にしましょう！🔥\n2027年のメゾクイもよろしくお願いいたします！！！！\n\n◾️2027年1月2日(土)\n◾️OPEN/START 9:30/10:00\n◾️「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th\n📍Spotify O-EAST\n🎫チケット販売は12/4(金)20:00から\n・優先エリア ¥10\,000 / 一般 ¥5\,000\nhttps://user.my-th.jp/tickets/event/EAST-0102\n\n◾️2027年1月3日(日)\n◾️OPEN/START 8:35/9:00\n◾️「アイドル甲子園 in Spotify O-WEST」-DAY2- supported by My-th\n📍Spotify O-WEST\n🎫チケット販売は12/4(金)21:00から\n・一般 ¥4\,000\n https://user.my-th.jp/tickets/event/WEST-0103\n\n◾️2027年1月4日(月)\n◾️OPEN/START 9:00/9:30\n◾️「アイドル甲子園 in Spotify O-nest」-DAY3- supported by My-th\n📍Spotify O-nest\n🎫チケット販売は12/4(金)22:00から\n・一般 ¥4\,000\n https://user.my-th.jp/tickets/event/nest-0104\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3112736161488875855
-SUMMARY:アイドル甲子園
-UID:b9bbefdf-5fef-4178-beef-5f91ef5385e2@b9bb.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-DESCRIPTION:👑 Maison de Queen 出演決定 👑\n\n🔥 メゾクイ、渋谷LOVEZに参戦。 🔥\n\n10/8(木)開催\n「アイドル甲子園 in Shibuya LOVEZ」supported by My-th\nMaison de Queenの出演が決定しました！\n\n数々のアイドルが集結する「アイドル甲子園」。\n\n「Maison de Queenにしかできないライブを、全力で魅せます。」\n\nそして今回――\nメゾクイとして初の「チェキ入場特典」実施決定‼️ 📸✨\n\n🎁 ご新規様特典：チェキ券\n🎁 入場特典：サインチェキ券\n\nいつも来てくれるみんなにも、\n初めてMaison de Queenを観てくれるあなたにも。\nこの日だけの特典と、最高のライブを。\n\n📅 2026.10.08 THU\n⏰ OPEN 11:00 / START 12:00\n📍 Shibuya LOVEZ\n\n🎫 チケット先着販売\n9/18(金) 20:00 ～ 10/8(木) 10:59\nhttps://user.my-th.jp/tickets/event/aikou_1008\n\n※再入場可／再入場時ドリンク代なし\n\nメゾクイと一緒に、アイドル甲子園を熱くしよう。\n10月8日、渋谷で待ってます。👑🔥\n\n#メゾクイ #MDQ #MaisondeQueen\n\nhttps://timetr.ee/p/maisondequeencalendar/3061079017308205250
-SUMMARY:「アイドル甲子園 in Shibuya LOVEZ」supported by My-th
-UID:94c0998d-5651-426f-ab6b-b49b889fc70c@94c0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-DESCRIPTION:📢LIVE情報‼️\n\n2026年6月22日(月)\n『#ﾆｷﾌﾟﾚ『六式。- 改』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷音楽堂\n◼︎OPEN / START 17:40 / 18:00\n\n🎤20:00-20:30\n📸21:10-22:20\n\n🎁 指名入場でLINEポイント1pt \n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2945738002771391058
-SUMMARY:『#ﾆｷﾌﾟﾚ『六式。- 改』』
-UID:d5e95292-e072-454e-a55d-d1de267df3cb@d5e9.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 DESCRIPTION:📢LIVE情報‼️\n\n2026年7月26日(日)\n『ゆループ 2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 下北沢複数会場\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://buzz-ticket.com/e/YOULOOP\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3010309405067359191
 SUMMARY:『ゆループ 2026』
-UID:032b714e-0796-4606-8b65-23f77b981151@032b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122588623253970
-SUMMARY:アジアツアー「scenario」
-UID:e41f3dfd-34e2-4e99-9dd9-fee852e5ff91@e41f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260829
-DTEND;VALUE=DATE:20260830
-DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\nリリイベ追加情報解禁💿\n\\＼\nMajor 1st EP 「ORIGIN」発売を記念して\n全国のショッピングモールなどでリリースイベントを開催いたします🎊\n\n各会場によってレギュレーションや注意事項ございますので、\n今一度ご確認の程、よろしくお願いいたします！\n\n・2026年8月22日(土)\n📍テラスモール松戸 (千葉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/trnu38wjkx1f4ewb.html\n\n・2026年8月29日(土)\n📍あべのキューズモール (大阪府)\n▼詳細\nhttps://maisondequeen.com/news/public/_/tnueqw7b2vhthhxu.html\n\n・2026年9月5日(土)\n📍ステラタウン大宮 (埼玉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/kdkfxwdquw5cyize.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/3021056212684681902
-SUMMARY:リリイベあべのキューズモール🐙
-UID:cd7d7bc5-9fb1-4f01-b6e2-5c036613998a@cd7d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358392888996349
-SUMMARY:LIVE予定
-UID:6eb28aa2-f2ab-4711-b2a1-51a014c76a02@6eb2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122869356409304
-SUMMARY:アジアツアー「scenario」
-UID:957f8f21-e4ad-44cb-b4a9-cb9537866b87@957f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月20日(日)\n『R∀PTARiSE Vol.3 野外編』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 NAGOYA Lives FARM\n◼︎OPEN / START 12:00 / 12:30\n\n🎤18:30-18:55\n📸19:35-20:35 (終演後  C)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/Tm9ilme\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021058625013461586
-SUMMARY:『R∀PTARiSE Vol.3 野外編』
-UID:6261fd22-aba0-450c-8724-9076054997ca@6261.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260606
-DTEND;VALUE=DATE:20260607
-DESCRIPTION:📢LIVE情報＆TT解禁‼️\n\n2026年6月6日(土)\n『BLAZE STADIUM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 BLAZE GOTANDA\n◼︎OPEN / START 09:45 / 10:00\n\n🎤 17:25〜17:50\n📸 18:10〜19:30 C\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\nlivepocket.jp/e/0606b_st\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2945737560104546586
-SUMMARY:『BLAZE STADIUM』
-UID:137c3d5b-5dc2-427f-b939-72979bb3979f@137c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n🎄激アツすぎクリスマスがやってくる🎄\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年12月24日(木)に\nMaison de Queen主催対バン「IDOL KINGDOM Christmas」開催決定‼️🎅🏻✨\n\n⠀/／\n📢超超超豪華メンツがクリスマスイブのクワトロに参戦❗️❗️❗️❗️❗️\n\\＼\n\nメゾクイはこの日限定のコスプレで特典会に参戦💫Maison de Queenからの最大のクリスマスプレゼントを受け取ってくださいね！\n\n🎟️チケット抽選受付は本日より！\nhttps://t-dv.com/1224Christmas\n\n#IDOLKINGDOM\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3108017363145896265
-SUMMARY:「IDOL KINGDOM Christmas」
-UID:99b6e46f-9ac9-45b0-96fd-c153e29af737@99b6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260913
-DTEND;VALUE=DATE:20260914
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月13日(日)\n『さとりモンスター✖Maison de Queen\n『Maison de Monster』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍Spotfiy O-CREST\n◼︎OPEN / START 18:00 / 18:30\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/maisondemonster\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n#さとモン\n#シモキタ\n\nhttps://timetr.ee/p/maisondequeencalendar/3021058373799817504
-SUMMARY:『さとりモンスター✖Maison de Queen 『Maison de Monster』』
-UID:9e1330f0-30a6-4eb6-9e0d-54aac7c4f620@9e13.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月25日(金)\n『Oshi Fes in IKEBUKURO Christmas Night』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 池袋西口公園\n◼OPEN / START 13:00 / 13:15\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売　12/1(火)22時〜12/3(木)24時\n🎫 https://tiget.net/events/539782\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866858547294448
-SUMMARY:『Oshi Fes in IKEBUKURO Christmas Night』
-UID:515fc19c-1cc3-4db6-9b94-bbc0917a7664@515f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:【🔥LIVE情報解禁🔥】\n\n『LEADING PREMIUM 年末感謝祭’26』\nMaison de Queen 出演決定！！\n\n2026年の締めくくりを、メゾクイと一緒に盛り上がりましょう！\n\n📅 2026年12月27日(日)\n\n📍 Spotify O-nest \n\n⏰ OPEN / START 10:30 / 11:15\n\n🎤16:05-16:30\n📸17:10-18:25 (0-nest 6F 14)\n\n🎁 メゾクイ入場特典\n＼年末大感謝祭／\n年末メゾクイガラガラ1回プレゼント！\n\n🎫 TICKET\n優先エリアチケット：¥13\,000\n一般チケット：¥6\,500\n※別途1D代\n\n🔗チケットはこちら\nhttps://ticketvillage.jp/events/13925\n\n2026年もたくさんの応援をありがとうございます！\n年末もメゾクイと最高の思い出を作りましょう！\n\n#MaisondeQueen\n#メゾクイ\n#Leadi\nhttps://timetr.ee/p/maisondequeencalendar/3073867031679775499
-SUMMARY:『LEADING PREMIUM 年末感謝祭’26』
-UID:c5e1563e-7915-40a0-8c2b-348bccbbc2b1@c5e1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-DESCRIPTION:📢TT解禁‼️\n\n2026年10月24日(土)/25日(日)\n「東北アイドル初期衝動 前夜祭」\n「東北アイドル初期衝動」\n👑Maison de Queen👑出演決定‼️\n\n2026年10月24日(土)\n「東北アイドル初期衝動 前夜祭」\n\n📍 デジタルアーツ仙台ライブシアター\n🎤12:45-13:10\n📸13:20-14:20 (デジタルアーツ仙台菅原学園5F 503)\n\n📍 NIGHT CLUB 101\n🎤19:15-19:40\n📸20:00-21:00 (エルパーク仙台セミナーホール)\n\n2026年10月25日(日)\n「東北アイドル初期衝動」\n\n📍NIGHT CLUB 101\n🎤14:10-14:35\n📸15:10-16:10 (エルパーク仙台スタジオホール A)\n\n📍 デジタルアーツ仙台ライブシアター\n🎤17:25-17:50\n📸18:10-19:10 (エルパーク仙台スタジオホール A)\n\n\n◼︎OPEN / START TBA / TBA\n🎁 指名入場でLINEポイント1pt\n\nチケット※8月8日(土)正午販売開始\n前夜祭 一般 4\,500円、VIP 7\,500円\n本祭 一般 5\,500円、VIP 8\,500円\n2DAYS一般8\,000円、2DAYS VIP14\,000円\n※すべて1D込価格\n\n🎟️チケット販売はこちらから\nhttps://buzz-ticket.com/e/tohoku-idol-first-spark\n\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n#MaisondeQueen\n\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061087412836806709
-SUMMARY:「東北アイドル初期衝動 前夜祭」 「東北アイドル初期衝動」
-UID:aa56711b-6273-4ade-bf6d-c09dc5606a90@aa56.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:🎄🥐【クリスマス特別企画 開催決定】🥐🎄\n\nMaison de Queen Presents\n\n『もいちゃんのスペシャルぼったくりパン屋』\nBLACK CHRISTMAS BAKERY PARTY 2026\n\nメゾクイが1日限定のパン屋さんをOPEN！🍞\n\n🎅 12月6日(日)\n📍 PUZZLE 浅草橋\n⏰ 12:30〜17:00\n\n🎟 一般 ¥5\,000\n👑 VIP ¥12\,000（限定20-30名予定）\n\n🥐 もいちゃん手作り限定パン\n👥「他のメンバーも制作協力」\n❤️ 推しメンとパン装飾体験（VIP限定）\n🎁 クリスマスプレゼント抽選会\n📸 クリスマス衣装特典会\n🎄 限定ブロマイドプレゼント\n\nさらにVIPには豪華限定特典も！\n\nライブとは違う、メゾクイとの特別なクリスマスをお届けします🎅\n\n2026/12/6日夜🌉\nパン作り生配信予定🗓️\n\n🎫 チケットはこちら\n本日20:00に先着券売開始\n【販売URL】\nhttps://t-dv.com/maisondequeenfanevent\n\n#MaisondeQueen #メゾクイ #MDQ\nhttps://timetr.ee/p/maisondequeencalendar/3073866407642837853
-SUMMARY:『もいちゃんのスペシャルぼったくりパン屋』 BLACK CHRISTMAS BAKERY PARTY 2026
-UID:2352a0c6-a15f-4f13-afa9-7d9ca495eb2b@2352.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-DESCRIPTION:🍂◤◢◤◢◤◢◤◢◤◢◤◢◤◢🍂\n　\nTIF学園 「学園祭2026 秋」出演決定！\n　\n🍂◤◢◤◢◤◢◤◢◤◢◤◢◤◢🍂\n\n2026年11月14日(土)\n『TIF学園 「学園祭2026 秋』\n\n👑Maison de Queen👑出演決定‼️\n初出場となるTIF学園 「学園祭2026 秋」！\nメゾクイ指名入場特典でサインチェキ券1枚プレゼント！\nたくさんのご来場お待ちしております！\n\n📍  ベルサール渋谷ガーデン\n◼︎OPEN / START 9:30 / 10:00\n\n🎁 指名入場でLINEポイント1pt＋サインチェキ券\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketvillage.jp/events/13884\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073343015957213996
-SUMMARY:TIF学園 「学園祭2026 秋」
-UID:8439121b-28df-4076-8ae0-3196332b8d67@8439.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
-DESCRIPTION:📢LIVE情報‼️\n\n2026年7月2日(木)\n『NEW AGE HEROS』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷CLUB QUATTRO\n◼︎OPEN / START 15:30 / 16:00\n\n🎤18:05-18:30\n📸19:00-20:00\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/newageheros0702\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2986364616882172689
-SUMMARY:『NEW AGE HEROS』
-UID:21244ebb-15b2-4a73-a7bf-2e6254206fb1@2124.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359444510060937
-SUMMARY:LIVE予定
-UID:21f09c4d-29cf-40b4-bdee-a247afee7530@21f0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358274383131459
-SUMMARY:LIVE予定
-UID:a0ae98e0-9f5a-447d-b5d1-3955425c61b5@a0ae.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年11月27日(金)\n『COMRIZED presents\n#レベルフォーマン vol.221』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 NAGOYA ReNY limited\n◼︎OPEN / START 11:30/12:00\n\n🎤17:35-18:00\n📸21:15-22:30\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/534697\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061091001760133345
-SUMMARY:『COMRIZED presents #レベルフォーマン vol.221』
-UID:d148de1a-b3b1-445a-ab7f-270d545bee3d@d148.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261109
-DESCRIPTION:🇲🇾👑【マレーシア出演決定！】👑🇲🇾\n\nMaisondeQueen\n『ACG MATSURI』✨\n\nマレーシアの皆さんに、メゾクイの音楽をお届けします🔥\nぜひ会場でお会いしましょう！\n\n📅 開催期間：2026年11月7日（土）〜9日（月）\n📍 LaLaport BUKIT BINTANG CITY CENTRE\n🎟️ 入場無料！\n\n※MaisondeQueenの出演日・出演時間・特典会の詳細は、後日お知らせいたします。\n\n#MaisondeQueen\n#メゾクイ\n#ACGMATSURI\n#マレーシア\nhttps://timetr.ee/p/maisondequeencalendar/3061090411403457217
-SUMMARY:マレーシア遠征🇲🇾
-UID:785e030c-8eb9-4776-9406-e0ead9c910b1@785e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月20日(日)\n『ゲキクロ12周年記念”WEAR THE MUSIC!”』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷WOMB\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/529727\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866679240799092
-SUMMARY:『ゲキクロ12周年記念”WEAR THE MUSIC!”』
-UID:096a4a75-da9b-4480-bbd5-5cbcbec624ec@096a.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359849830821923
-SUMMARY:LIVE予定(遠征)
-UID:00c65b4e-f7af-421e-8a20-5c2b5217bc2e@00c6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年12月31日(木)\n『GIRLS BOX VOL.298 -2026FINAL-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 品川インターシティホール\n◼︎OPEN / START 09:00/ 09:30\n\n🎤17:05〜17:25\n📸17:50〜19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/GIRLSBOX_2026FINAL\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3130621971789688843
-SUMMARY:『GIRLS BOX VOL.298 -2026FINAL-』
-UID:3e95352d-d735-4928-b72e-03f4c9f159fe@3e95.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260722
-DTEND;VALUE=DATE:20260723
-DESCRIPTION:【池袋Adm 2man series】\n\n十九代目梅雨将軍〜平和の将軍〜\n\nMaison de Queen ⚔️ Finally\n\n熱い戦いが繰り広げられること間違いなし❤️‍🔥\nメゾクイ軍の諸君❕お待ちしております✊🏻🎶\n\nイープラス販売URL\nhttps://eplus.jp/sf/word/0000087962\n\n一般発売\n4/25(土)10:00\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/2982121004929560752
-SUMMARY:【池袋Adm 2man series】
-UID:f9cec983-bd69-4312-a284-86f1954658d2@f9ce.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
-DESCRIPTION:/／ 📢FC限定イベント開催🍖🔥 \\＼\n\nMaison de Queen ファンクラブ会員限定のファンイベント開催決定！✨\nメンバーと一緒にBBQ楽しみましょう🍖\n\n『Maison de Queen夏のファンクラブBBQ』\n会場：都内近郊　※当選者の方にのみお伝えいたします。\n日付：2026/8/1 (土)\n時間：OPEN 12：50 / START 13：00\n料金：12\,000円\n\n🎟️チケット＆FC入会詳細はこちらから\nhttps://maisondequeen.com/news/public/_/gr8wwqudtxucjclr.html\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3016057689773880198
-SUMMARY:『Maison de Queen夏のファンクラブBBQ』
-UID:58d22a5c-ce33-426e-b1d8-759af849ecdd@58d2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260613
-DTEND;VALUE=DATE:20260614
-DESCRIPTION:📢LIVE情報＆TT解禁‼️\n\n2026年6月13日(土)/14日(日)\n『mistFES 2026』\n\n👑Maison de Queen👑出演決定‼️\n\n◼︎2026年6月13日(土)\n📍HOLIDAY NEXT NAGOYA\n🎤15:05〜15:25\n📸15:50-17:00\n\n📍Zephyr HALL\n🎤20:05〜20:30\n📸21:45-22:55  (終演後)\n\n----------\n\n◼︎2026年6月14日(日)\n📍Zephyr HALL\n🎤13:35〜14:00\n📸14:20-15:30\n\n📍RAD HALL\n🎤19:05〜19:25\n📸19:50-21:00 (早めに終了する可能性ございます)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️13日チケット\nhttps://user.my-th.jp/login?redirect=/tickets/event/mistfes2026-0613\n\n🎟️14日チケット\nhttps://user.my-th.jp/login?redirect=/tickets/event/mistfes2026-0614\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/2945737702769602975
-SUMMARY:mist FES
-UID:82fadc16-dd36-4013-86b8-e034ef931eb6@82fa.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359688115237743
-SUMMARY:LIVE予定
-UID:81945e0e-fa6d-479c-ae33-4db8445bed56@8194.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月17日(土)\n『new story』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Braze gotanda\n◼︎OPEN / START 10:45 / 11:00\n\n🎤12:15-12:40\n📸13:00-14:20 (D)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://livepocket.jp/e/ns1017b\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3061073551710663544
-SUMMARY:『new story』
-UID:7135e53b-495a-4aac-a7ca-9ace3e70dcd2@7135.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2976048088181814249
-SUMMARY:メンバーの出演はないけど、、？
-UID:203dc546-92cf-462b-b911-fa59eb5e6fac@203d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-DESCRIPTION:📢アジアツアーチケット情報‼️\n\nメゾクイアジアツアー京都編👘🍵\n\n日本各地からアジアまで沢山まわるアジアツアー🔥\n第二弾は京都！このツアーを通して沢山の方に会えますように、そして更なるレベルアップを目指してMaison de Queen一同頑張ります🔥\n\nまた茨城・愛知・愛媛・北海道も最速受付中！詳細はチケットページまで！\n\n• OPEN / START 17:00 / 17:30\n■2026年6月21日（日）\n📍ROKA\n🎫前売チケット ¥2\,000\n■ 17:30-18:00 白黒アリス\n■ 18:00-19:00 MaisondeQueen\n■特典会:19:10-20:30\n\n🎟️チケットのお申込みはこちらから\n\neplus.jp/sf/word/000016…\nhttps://timetr.ee/p/maisondequeencalendar/2945737947431743548
-SUMMARY:👘ツアー京都🍵
-UID:7c39f533-0433-4a9f-932a-cae65ddc721c@7c39.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DESCRIPTION:⠀/／\n📢RAD JAM-WINTER-に降臨❄️\n\\＼\n\n2026年12月19日(土)/20日(日)\n『RAD JAM-WINTER-』への出演が今年も決定いたしました！！🎉\n\n今年もMaison de QueenがRAD JAM -WINTER-でぶちカマします🔥🔥是非たくさんのご来場お待ちしております！\n\n◼︎2026年12月19日(土)/20日(日)\n📍名古屋複数会場\n\n🎫チケットはこちらから\nhttp://t-dv.com/radjam_w_2026\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866616502399785
-SUMMARY:『RAD JAM-WINTER-』
-UID:29de1424-c848-45d4-9e6b-e1210c97acbc@29de.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260718
-DTEND;VALUE=DATE:20260719
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　🚨RADJAM大作戦出陣🚨\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n👑Maison de Queen👑出演決定‼️\n\n7月18日(土)\n@Zepp\n Nagoya \, DIAMOND HALL \, ReNY limited\nサーキットイベント\n\nRAD LIVE×GMG pre\n『RAD JAM大作戦』\n\n📍Diamond Hall\n🎤13:30〜13:50\n📸14:00〜15:10 A\n\n📍Zepp Nagoya\n🎤16:40〜17:05\n📸17:15〜18:35 D\n\nチケット販売はこちら\n🎫 : https://ticketdive.com/event/radjamdaisakusen\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3010246883949851139
-SUMMARY:『RAD JAM大作戦』
-UID:c7dd307c-533f-4899-9c86-1de6270b3818@c7dd.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DESCRIPTION:\n「Idol Xmas Fes 2026」にMaison de Queenの出演が決定しました！\n🎁メゾクイからのクリスマスプレゼント🎁\n当日ご来場くださる皆様へ、\n📷【限定ハートチェキフィルム】📸\nサインチェキを1枚プレゼントいたします！🎅📸\n\nメゾクイのタグを付けてこの日を祝いましょう〜！#メゾクイ #IdolXmasFes2026\n本日タグつけて投稿いただくファンの皆様に\n「冬のメンバー私服プリクラ」を3名抽選してプレゼント致します！プリクラの裏に君だけのメッセージも！？\n\n📅12/24(木) 開場13:30／開演15:00\n📍横浜アリーナ\n⚠️あなたの推しのアイドルを必ずご記入ください！\n\n【購入リンク】\n①チケットピア\nhttps://t.pia.jp/pia/event/event.do?eventCd=2636724\n\n②ローソンチケット\nhttps://l-tike.com/concert/mevent/?mid=796188\n\n③イープラス\nhttps://eplus.jp/sf/detail/4617110001-P0030001?P6=001&P1=0402&P59=1\n\n当日の様子は、『Creators' Anthem』（テレビ東京・TVer）でご覧いただけます📺\nクリスマスフェスの回は、2027年1月21日(木)26:05〜放送予定です。\n忘れないように、TVerでお気に入り登録をしておいてください！\n\n※11/13までは出演が決まった様子もこちらのリンクからご視聴いただけます！\n\n【番組Tver公式URL】\nhttps://tver.jp/series/srp9eu25zf\n\n【Idol Xmas Fes 2026公式ページ】\nhttps://idol-xmas-fes.com\n\n#アイドルクリスマスフェス #IdolXmasFes2026 #IdolXmasFes\n#メゾクイ #MDQ #MaisondeQueen\n\nhttps://timetr.ee/p/maisondequeencalendar/3073866817157902520
-SUMMARY:「Idol Xmas Fes 2026」
-UID:3fbf8ac5-f675-4801-94c1-5dcf382a9f79@3fbf.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360299200163862
-SUMMARY:LIVE予定
-UID:0d1476ff-3aa4-4d55-9e44-d2109c0586fa@0d14.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260729
-DTEND;VALUE=DATE:20260730
-DESCRIPTION:📢LIVE情報&TT公開‼️\n\n2026年7月29日(水)\n『IDOL “NEW AGE”FEVER EVER』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎ OPEN / START 17:00 / 17:30\n\n🎤 20:30〜20:55\n📸 21:00〜22:00\n\n\n🎟️チケット販売はコチラから\nhttps://ticketdive.com/event/idolnewagefeverever729\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121379531240378
-SUMMARY:『IDOL “NEW AGE”FEVER EVER』
-UID:668e5ca4-aac0-4c40-bc89-c3f523bb330e@668e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-DESCRIPTION:9.22「後夜祭 Ver.2」＠ namco TOKYO \n🎫チケット\nhttps://livepocket.jp/e/76fgb\nhttps://timetr.ee/p/maisondequeencalendar/3050107075289854506
-SUMMARY:9.22「後夜祭 Ver.2」
-UID:31cb708f-e3e5-4fe1-98e7-7d53502f840e@31cb.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260912
-DTEND;VALUE=DATE:20260913
-DESCRIPTION:9.12は後夜祭\n\n📍東京都新宿区大久保１丁目1-10\nGUNKAN東新宿ビル　B1\n(初期衣装アー写撮影地)\n\n9.11、12に参加できない皆さまに向けて\n9.22「後夜祭 Ver.2」＠ namco TOKYO 新宿も開催いたします。\n🎫チケット\nhttps://livepocket.jp/e/76fgb\n\nhttps://timetr.ee/p/maisondequeencalendar/3021057978411168101
-SUMMARY:9.11後夜祭
-UID:4a745967-a6c9-4f9a-b539-8dd4abaea2a4@4a74.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-DESCRIPTION:🇰🇷『Maison de Queen 단독 LIVE in KOREA』\n\n🪐 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 17:40\nSTART 18:00\n\n🎟 ADV・DOOR\n₩44\,000\n\n✨ 特典会 / 특전회\n19:15 - 21:05\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4gQzsPt\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\nMaison de Queen、SEOUL ONE-MAN開催決定！🇰🇷👑\n\n日本を飛び出して、韓国・SEOULで迎える特別なONE-MAN LIVE。\n\n国境も言葉も越えて、\nMaison de Queenの音楽とLIVEでひとつになりたい。\n\n日本から一緒に来てくれるみんなも、\n韓国で待っていてくれるみんなも、\nこの日は全員で最高の景色を作りましょう。\n\nMaison de Queenの“今”を、\nSEOULのステージにすべて置いていきます。\n\n10月11日、SEOULで会いましょう。👑🔥\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\nMaison de Queen\, SEOUL 단독 공연 개최 결정! 🇰🇷👑\n\n일본을 넘어 한국・SEOUL에서 펼쳐지는\nMaison de Queen의 특별한 ONE-MAN LIVE.\n\n국경도\, 언어도 넘어\nMaison de Queen의 음악과 LIVE로 하나가 되고 싶습니다.\n\n일본에서 함께 와주시는 여러분도\,\n한국에서 기다려주시는 여러분도\,\n이날만큼은 모두 함께 최고의 순간을 만들어요.\n\n지금의 Maison de Queen의 모든 것을\nSEOUL 무대에 쏟아붓겠습니다.\n\n10월 11일\, SEOUL에서 만나요. 👑🔥\n\n#MaisondeQueen #メゾクイ\n#SEOUL #KOREA #서울\n\nhttps://timetr.ee/p/maisondequeencalendar/3061079759515463981
-SUMMARY:🇰🇷韓国遠征
-UID:cdad71a3-d275-4503-9c91-180f5a8e477b@cdad.org
+UID:63a3981f-f2f9-4f83-992d-1782962b4d7e@63a3.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 DESCRIPTION:📢LIVE情報解禁‼️\n\n2026年11月2日(月)\n『Maison de Queen / hakanai TWO MAN LIVE』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 \n◼︎OPEN / START 18:30 / 19:00\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/2VakPMVOw4BnWlnTR1vX\n\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3084747361248785082
 SUMMARY:『Maison de Queen / hakanai TWO MAN LIVE』
-UID:a11ee9d3-7571-4a0e-b08f-0c30dc8dbe02@a11e.org
+UID:2fdd9658-7b67-403c-ab3c-94817d5a1572@2fdd.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061081251790107498
-SUMMARY:🇰🇷韓国遠征
-UID:50f75827-e207-4f49-abe4-87e19096e63c@50f7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n　🎃ハロウィン主催対バンTT解禁🎃\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年10月27日(火)に\nMaison de Queen主催対バン「MAKE THE QUEEN HAPPY HALLOWEEN」開催決定‼️🔥\n\n⠀/／\n📢この日のメゾクイは仮装して特典会に参加、、、！？\n\\＼\n\nお菓子くれなきゃぶち上げちゃうぞ⚡️\nお楽しみに！！！！\n\n📸19:15〜20:45 L4 (⚠️前特典会)\n🎤21:15〜21:50\n\n🎟️チケット販売中\nticketdive.com/event/20261027…\n\n#MaisondeQueen \n#MDQ \n#MTQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061087614482166735
-SUMMARY:「MAKE THE QUEEN HAPPY HALLOWEEN」
-UID:2b438b5f-dddc-4df4-9ab1-43cd4c8e5324@2b43.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-DESCRIPTION:📢LIVE情報‼️\n\n2026年11月21日(土)\n『DOLLttoFes2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ElectricLadyLand\n◼︎OPEN / START TBA / TBA\n\n🎤19:45〜20:10\n📸20:15〜21:25 (大須Dt.1F B)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t.pia.jp/pia/event/event.do?eventCd=2637257\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n引用\n\nhttps://timetr.ee/p/maisondequeencalendar/3061090793764597941
-SUMMARY:『DOLLttoFes2026』
-UID:76807a9f-9f5d-4ae3-9421-2c6ed545e522@7680.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-DESCRIPTION:📢TT情報‼️🐙\n\n2026年6月19日(金)／6月20日(土)\n『∞Beats (エイトビーツ)』\n\n👑Maison de Queen👑出演決定‼️\nメゾクイは19日と20日に出演させていただきます✨\n\n◾️2026年6月19日(金)\n📍 赤鉄骨\n◼︎OPEN / START TBA / TBA\n\n🎤18:40-19:05\n📸19:25-20:25 (J)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n◾️2026年6月20日(土)\n📍 パルティッタ\n◼︎OPEN / START TBA / TBA\n\n📸12:45-13:45 (M)⚠️前物販\n🎤14:25-14:45\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n\n🎟️チケット販売はこちら\nhttps://ticketdive.com/event/oJvPHKn1HPVgg8V4l4Os\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2934954727266234795
-SUMMARY:『∞Beats (エイトビーツ)』
-UID:d7f51b60-c496-407b-82ba-ab51ebc14bcb@d7f5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359575548506276
-SUMMARY:LIVE予定
-UID:19e4d088-0968-4e9b-904b-a85eea5eb34b@19e4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-DESCRIPTION:⚔️🔥特典会TT情報🔥⚔️\n\n2026年8月10日(月)\nNEO JAPONISM主催フェス\n『NEO KASSEN 2026』\n\n👑Maison de Queen👑出演決定‼️\nNEO JAPONISMさんお呼びいただきありがとうございます⚔️\n\n📍MIDORI STAGE (WOMB LIVE)\n◼︎OPEN / START 11:00 / 11:55\n\n🎤18:00〜18:25\n📸18:40〜19:40 (WOMB 4F-15)\n\n🎁 指名入場でLINEポイント1pt➕写メ券orメゾクイガラガラ一回無料🔥\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎫チケット販売はこちらから\nneojaponism.com/neokassen/2026\n\n✅詳細✅\nneojaponism.com/neokassen/2026\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121600663335131
-SUMMARY:『NEO KASSEN 2026』
-UID:33dbf18b-c95f-4dd7-b1cc-131c60e2d058@33db.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260726
-DTEND;VALUE=DATE:20260727
-DESCRIPTION:📢LIVE情報‼️\n\n2026年7月26日(日)\n『Oshi Fes in IKEBUKURO Girls ver』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 池袋西口公園野外劇場\n◼︎OPEN / START 13:30 / 13:55\n\n🎤16:25-16:50\n📸17:00-18:20 (早めに終了する場合がございます)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/499115\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120467320452072
-SUMMARY:『Oshi Fes in IKEBUKURO Girls ver』
-UID:38121b77-62b3-4c50-88b5-bd5f02f4e1a4@3812.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260710
-DTEND;VALUE=DATE:20260711
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982119065886044637
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982123078417297481
 SUMMARY:アジアツアー「scenario」
-UID:a6ca54f9-678f-4247-aa3e-effb33120d6a@a6ca.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021055974230110476
-SUMMARY:アジアツアー「scenario」
-UID:a46de3aa-5596-4b2d-ba59-4830670b56c3@a46d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120357816381911405
-SUMMARY:LIVE予定
-UID:d2e0eb73-a8f2-4ba6-a259-cff3db159d64@d2e0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-DESCRIPTION:👑Maison de Queen👑主催\n『QUEEN LAND VOL.6』\n\n2026年6月23日(火) \n\n🏰 会場：下北沢シャングリラ\n🕓 時間：開場14:00 /  開演 14:20\n🎫 値段：前方 3\,000円 / 前売 2\,000円 / 当日 3\,000円（別途1D代必須）\n\n🗓️ 販売スケジュール\n✦ 最速先行(抽選) \n【受付期間】~2026.5.29(⾦) 23:59迄\n【確定】2026年5月30日(土)\nticketdive.com/event/20260623…\n\n✦ 一般発売日\n2026.5.30日(土)20:00 ~\nticketdive.com/event/20260623…\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/2945738064083726637
-SUMMARY:QUEENLAND
-UID:37ea9289-0975-4e03-9f62-91e9b970d289@37ea.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DESCRIPTION:🚨⚠️ 【緊急開催決定】 ⚠️🚨\n\n🔥 IDOL KINGDOM NAGOYA 11.30 🔥\n\n名古屋に激震が走る――。\n\nアイドル界の常識をぶち壊せ。\n\nジャンルの壁を越え、最強のアーティストたちが名古屋に集結！！\n\nさらに今回は、中国から「Misology」が参戦決定！🇨🇳\n\nそして、Maison de Queenをはじめ、個性と実力を兼ね備えた豪華ラインナップが一堂に集結！\n\n⚡ 一般後方エリア入場無料！！ ⚡\n\nこの日、この場所でしか味わえない熱狂。\n11月30日、名古屋を揺らす準備はできているか？\n\n━━━━━━━━━━━━━━\n\n👑 IDOL KINGDOM NAGOYA\n\n📅 2026年11月30日（月）\n\n📍 NAGOYA ReNY limited\n\n⏰ OPEN 15:00 / START 15:25\n\n🎫 チケット情報\n・最前方：¥4\,000\n・一般前半：¥2\,000\n・一般後半：FREE🔥\n・当日券：各券種＋¥1\,000\n※ドリンク代別途必要\n\nURL\nhttps://t-dv.com/1130nagoya\n先行抽選:\n2026年11⽉13⽇(⾦) 20:00 〜 \n2026年11⽉20⽇(⾦) 23:59\n\n⚔️ 出演アーティスト\n\nMaison de Queen / Misology（China）/ ぜろから☆すた→と / MAGMAZ / Y∀KIN / CosmoLay / HANIBANI / PLYDE / GLIM of GRAND / めっ！ / NO♡AF\n\n━━━━━━━━━━━━━━\n\n🔥 緊急開催だからこそ実現した、異色の豪華共演。\n\n11.30、名古屋が熱狂の王国になる。\n\n全員、現場で会おう。\n\n#IDOLKINGDOM #IDOLKINGDOMNAGOYA #MaisonDeQueen #メゾクイ #名古屋ライブ #アイドルフェス #ロックアイドル\nhttps://timetr.ee/p/maisondequeencalendar/3061091157050045108
-SUMMARY:DOL KINGDOM NAGOYA 11.30
-UID:c7f4b83a-304d-4351-8737-81953c665140@c7f4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-DESCRIPTION:📢LIVE情報‼️\n\n2026年11月22日(日)\n『ともだちフェス2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎OPEN / START 13:30 / 14:00\n\n🎤20:15-20:40\n📸20:50-22:00 \n\n🎁 指名入場でLINEポイント1pt or 写メ券\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/tomodachifes2026\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090902288020217
-SUMMARY:『ともだちフェス2026』
-UID:c299c47d-f9bf-47df-9538-caa8fbfcc1df@c299.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260808
-DTEND;VALUE=DATE:20260809
-DESCRIPTION:📢LIVE＆TT解禁‼️🐮\n\n2026年8月8日(土)\n『MINI 北海道アイドル紀行 vol.42』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Sound lab mole\n◼︎OPEN / START 10:20 / 10:40\n\n🎤 12:00〜12:20\n📸 12:20〜13:40\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\nhttps://t-dv.com/hntD4ZFqU6j8q97xFUp4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3025485868737409283
-SUMMARY:MINI北海道アイドル紀行
-UID:9d3462fc-76e0-42d9-a401-27d166b5cfbc@9d34.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061090569704878408
-SUMMARY:LIVE予定
-UID:fc04ead1-f689-4c53-aa45-7aeab1791e87@fc04.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3124095054676668623
-SUMMARY:LIVE予定
-UID:20578f72-a472-4391-866b-f3b7bc9f0698@2057.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360398949101819
-SUMMARY:LIVE予定
-UID:6d272ba9-c2ff-4abd-aeaf-cbbf1c528854@6d27.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n🚨TOKYO CALLING 2026 出演決定🚨\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\nこの度Maison de QueenはTOKYO CALLING 2026 の出演が決定いたしました！🔥🔥\n\n初出場となるMaison de Queen全力で盛り上げます！\n是非ご来場お待ちしております！！！！！\n\n◾️2026年9月26日(土)\n📍新宿会場 METAMORPHOSE コラボステージ\n\n🎟️チケット販売は～8/16(日)23:59まで\nhttps://eplus.jp/tkc26/\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3025560290630480114
-SUMMARY:TOKYO CALLING 2026
-UID:deb52a27-e88c-464f-bf98-467b2a6aa1a9@deb5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260904
-DESCRIPTION:📢LIVE情報！\n\n2026年9月3日(木)\n『 Buzz Buzz Premium!!』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Spotify O-EAST\n◼︎OPEN / START 13:30 / 13:40\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/BBP_260903\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021057106071433710
-SUMMARY:『 Buzz Buzz Premium!!』
-UID:6b284f1e-0971-4b23-af68-d93e4b81f706@6b28.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358620765533171
-SUMMARY:LIVE予定
-UID:8d35b0a2-570b-4bf1-9877-3d91c5f73bc9@8d35.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260721
-DTEND;VALUE=DATE:20260722
-DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n🎸バンドセット主催対バンTT情報🎸\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n2026年7月21日(火)に\nMaison de Queen主催対バン「MAKE THE QUEEN」開催決定‼️🔥\n\n⠀/／\n📢衝撃のバンドセットでの対バン公演⚡️\n\n\\＼\nMaison de Queen、ジエメイさん、Quubiさんはバンドセットでの出演🔥🔥🔥🔥\n7月1番の平日にする事をお約束します。\n\n📸 18:10-19:10 (前特典会)\n🎤 19:30-20:10\n📸 21:10-22:00(終演後にもございます！ )\n\n🎟️チケットはこちらから\nhttps://t-dv.com/MAKE_THE_QUEEN_VOL7\n\n#MaisondeQueen\n#MDQ\n\n#MTQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120250047115961
-SUMMARY:「MAKE THE QUEEN」🎸
-UID:13ba1d38-49c8-49d3-912b-c81aa727139d@13ba.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3073866950922645923
-SUMMARY:LIVE予定
-UID:ec77ca6b-d2b1-4b19-98dc-8fb7efa6d861@ec77.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061080670602179005
-SUMMARY:🇰🇷韓国遠征
-UID:c6975a1a-8f42-40d5-95f1-43e9f69b1273@c697.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月14日(水)\n『may in film 2nd ANNIVERSARY EVENT\n『超mayday』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 恵比寿LIQUIDROOM\n◼︎OPEN / START 16:15 / 16:45\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/mayday1014\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061084145725649740
-SUMMARY:『may in film 2nd ANNIVERSARY EVENT 『超mayday』
-UID:2cfb8206-f53b-4123-94f7-a01065d273fe@2cfb.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-DESCRIPTION:📢LIVE情報‼️\n\n2026年11月19日(木)\n『HATENO 1st Anniversary LIVE "THE FIRST KEY"』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 duo MUSIC EXCHANGE\n◼︎OPEN / START 15:50 / 16:35\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/hateno-1st\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3051850060880851866
-SUMMARY:『HATENO 1st Anniversary LIVE "THE FIRST KEY"』
-UID:8290f701-2054-4e51-a6af-968f142144e9@8290.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-DESCRIPTION:📢TT解禁‼️\n\n2026年12月8日(火)\n『脱却』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎OPEN / START 13:30 / 14:00\n\n🎤19:30-19:55\n📸21:00-22:00 (終演後)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/ZhC8gKgvlvsYV7BvXoB5\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866337539240566
-SUMMARY:『脱却』
-UID:3f2c4a91-1a84-40d6-8572-bd57887f8711@3f2c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-DESCRIPTION:📢LIVE情報‼️\n\n2026年7月25日＆26日(土)\n『GMOアリーナさいたま けやきひろば音楽祭 × #HNGSONIC2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 アリーナ施設内3会場\nけやきひろば野外ステージ\nアリーナ前特設野外ステージ\nTOIROステージ\n◼︎OPEN / START 09:30 / 10:00\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売は後日\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120388408815825
-SUMMARY:『GMOアリーナさいたま けやきひろば音楽祭 × #HNGSONIC2026』
-UID:b2e3e2ef-36bd-4948-95ac-975c593190e6@b2e3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-DESCRIPTION:📢TT解禁！\n\n2026年10月26日(月)\n『アイドルミラーボールpremium vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 SHIBUYA WWWX\n◼︎OPEN / START 15:00 / 15:20\n\n🎤18:15〜18:40\n📸19:00〜20:00 平行A\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/idol_mirrorball_pre4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090199289115280
-SUMMARY:『アイドルミラーボールpremium vol.4』
-UID:623358e7-fce7-4943-8c05-48e0c81e7904@6233.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-DESCRIPTION:👑◤◢◤◢◤◢◤◢◤◢◤◢◤◢👑\n　　　\n　　    👑IDOLKINGDOM👑\n　               TIME TABLE\n👑◤◢◤◢◤◢◤◢◤◢◤◢◤◢👑\n\n◼︎2026年6月10日(水)\n『IDOLKINGDOM』\n\nEverblue Entertainment主催公演！遂に日本で開催🇯🇵🗼IDOLKINGDOM‼️\n最強豪華出演者様を迎えての出陣🏁\n6月10日(水)は恵比寿LIQUIDROOMに全員集合🔥🔥🔥\n\n🕐TIME TABLE公開\n✨SSチケットTシャツデザイン公開✨\n\n📍恵比寿LIQUIDROOM\nOPEN 12:30 /START 13:00\n\n🎫チケットLINK🎫\nt-dv.com/0610ebisu\n\n#Idolkingdom\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2945737648134599152
-SUMMARY:『IDOLKINGDOM』
-UID:7de8039e-4443-4f45-b05f-e4b42cb71ec8@7de8.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DESCRIPTION:🎄👑【IDOL KINGDOM CHRISTMAS】👑🎄\n✨後夜祭スペシャルファンイベント開催決定✨\n\n日本🇯🇵・韓国🇰🇷・中国🇨🇳\n3カ国のアイドルがクリスマスに集結！！\n\n国境を越えて繋がる音楽と熱狂。\nクリスマス当日、3組のスペシャルライブ＆合同特典会を開催いたします！\n\n各グループ40分のロングライブに加え、120分間の合同特典会も実施🎁\n\n今年のクリスマスは、特別な思い出を一緒に作りましょう！\n\n🎄 公演概要\n\n📅 2026年12月25日(金)\n📍 東急歌舞伎町タワー namco TOKYO\n⏰ OPEN 16:30 / START 17:00\n\n👑 出演アーティスト\n🇨🇳 惑星VORTEX\n🇰🇷 NEKIRU\n🇯🇵 Maison de Queen\n\n⏰ TIME TABLE\n17:00〜17:40　惑星VORTEX\n17:40〜18:20　NEKIRU\n18:20〜19:00　Maison de Queen\n19:30〜21:30　3組合同特典会\n\n🎫 TICKET\n一般：2\,500円（税込・整理番号付き）\nhttps://livepocket.jp/e/b9h21\n\n🚨 チケット販売開始\n12月11日(金) 18:00〜\n\n日本・韓国・中国のアイドルと過ごす、特別なクリスマスナイト🎅✨\n\n皆様のご来場を心よりお待ちしております！\n\n#IDOLKINGDOM\n#IDOLKINGDOMChristmas\n#惑星VORTEX #NEKIRU\n#MaisondeQueen #メゾクイ\n惑星VORTEX\nhttps://timetr.ee/p/maisondequeencalendar/3121122636483965624
-SUMMARY:IDOL KINGDOM CHRISTMAS 後夜祭
-UID:227d5682-5616-42b4-a60f-4073bed65b41@227d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-DESCRIPTION:🔥🔥 情報解禁！！ 🔥🔥\n👑EverLand MUSIC FESTIVAL👑\n⚡ ALL FULL BAND ⚡\n🇰🇷 韓国からRolling Quartz、来日決定！！\n韓国のガールズロックシーンを牽引する5人組ガールズバンド「Rolling Quartz」が、EverLandのヘッドライナーとして日本に降臨！\nそして、迎え撃つ日本の豪華アーティストたち。\n今回は、出演グループがフルバンドセットで集結！\n生演奏だからこそ生まれる圧倒的な音圧、ステージを震わせる熱量、そして国境を越えて響き合うロック。\nアイドルとバンドの境界線をぶち壊す。\nこの日、WWW Xを日韓ガールズロックの熱狂で埋め尽くす。\n**11月16日、東京・渋谷。\n音楽の力で、最高の景色を。**\n━━━━━━━━━━━━━━\n🎸 EverLand MUSIC FESTIVAL\n⚡ ALL FULL BAND\n📅 2026年11月16日（月）\n📍 SHIBUYA WWW X\n⏰ OPEN 16:45 / START 17:15\n【出演アーティスト】\n👑 HEADLINER 🇰🇷\nRolling Quartz\n\n🔥 JAPAN ACTS\nMaison de Queen【BAND SET】\nLADYBABY【BAND SET】\n魔法少女になり隊【BAND】\nバンドじゃないもん！MAXX NAKAYOSHI【BAND SET】\nジエメイ【BAND SET】\n━━━━━━━━━━━━━━\n🎫 ticket\nhttps://ticketdive.com/event/20261116shibuya\n\n前方チケット：¥8\,000\n一般チケット：¥6\,000\n当日券：各券種 ＋¥1\,000\n※別途1ドリンク代\n\nチケット販売スケジュール\n\n先行抽選受付 9/28（月）20:00〜10/4（日）23:59抽選日 10/5（月）12:00\n一般販売 10/5（月）20:00〜11/15（日）23:59\n※一般販売の終了日時は、公演前日の23:59として記載しています。正式な販売ページの日時をご確認ください。\n━━━━━━━━━━━━━━\n**NO BORDERS. NO LIMITS.\nALL FULL BAND.**\n11月16日、WWW Xで会おう。\n\n主催：EverBlue Entertainment\n#EverLand #RollingQuartz #MaisondeQueen #LADYBABY #魔法少女になり隊 #バンもん #ジエメイ #ALLFULLBAND\nhttps://timetr.ee/p/maisondequeencalendar/3061090628383192054
-SUMMARY:👑EverLand MUSIC FESTIVAL👑
-UID:b7ee4b4e-d552-4af0-8362-15ac2b204f03@b7ee.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061084031984513145
-SUMMARY:🇰🇷LIVE予定
-UID:016c0151-29dc-4aa4-80a4-a12b63595c00@016c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月26日(土)\n『Girl’Bomb!! -年末大感謝祭-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Zepp Haneda\n◼OPEN / START 10:00 / 10:30\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/itLj0046gYmC7vmIiCdE\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866903753503740
-SUMMARY:『Girl’Bomb!! -年末大感謝祭-』
-UID:90a71147-1ba5-4c8a-8620-976cfdc771c8@90a7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-DESCRIPTION:2026 風神音樂祭3.0🌀【風之覺醒】\n👑MaisondeQueen👑\n出演いたします！✨\n\n台湾新竹の大型音楽フェス\n全力でぶち上げます！\n呼んでいただいてありがとうございます！\n\n𖣔第三十四波發表 ｜Maison de Queen @maisondequeen\n\n以「各自擁有不同人生的6位Queen，一邊環遊世界一邊掀起革命」這樣的故事概念為核心，並以搖滾樂風、充滿戲劇性的歌曲，以及高水準的現場演出作為武器展開活動的偶像團體。\n\nそれぞれ異なる人生を持つ6人のクイーンが、世界を巡りながら革命を巻き起こしていく——そんなストーリーコンセプトを核に、ロックサウンド、ドラマティックな楽曲、そしてハイレベルなライブパフォーマンスを武器に活動するアイドルグループ。\n\n🔘竹塹城頭風雲起\n🔘東門天際雷火明\n🔘鼓聲破曉天地動\n🔘風神再臨萬人齊\n\n日期》2026/06/27–06/28\n主辦單位》Bamboo Crew\n協辦單位》新竹御嵿攻城獅職籃隊\n地點》新竹縣立體育場 + 新竹縣立體育館\n\n演出陣容（依公佈順序排列）｜\n美秀集團 ｜康士坦的變化球 KST ｜血肉果汁機 ｜icyball冰球樂團 ｜甜約翰 ｜無妄合作社 ｜溫蒂漫步 ｜傷心欲絕 ｜公館青少年 ｜南西肯恩 ｜FUTURE AFTER A SECOND ｜Traveller 旅人 ｜李浩瑋 Howard Lee ｜宇宙人 Cosmos People ｜麋先生 MIXER ｜163braces ｜質感流氓 ｜馬克 Savage.M ｜果汁 Juice Boy ｜烈鷹 ｜DJ賴皮 ｜RARA …and more\n\n海外演出陣容｜Risky Melody｜NEO BURNING FIRES｜Rain Tree｜TRiDENT｜ROOKiEZ is PUNK’D ｜TENOHIRA EL ｜松本明人 ｜DOKYUN ｜yonige ｜MAGMAZ ｜NEKIRU ｜Maison de Queen…and more\n\nklook.com/zh-TW/activity…\n\n#MaisondeQueen\n#メゾクイ\n#風神祭\n#WindTopFest\n#bamboocrew\nhttps://timetr.ee/p/maisondequeencalendar/2945738175861928548
-SUMMARY:2026 風神音樂祭3.0🌀【風之覺醒】
-UID:e9f64484-5ad7-42c2-b31c-a764d1c5708e@e9f6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月16日(水)\n『#ﾆｷﾌﾟﾚ\n『カンシャサイ。-冬-』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷音楽堂/Shibuya Milkyway/SHIBUYA THE GAME/Star Lounge/CHELSEA HOTEL/TAKE OFF7/GARRET UDAGAWA/SHIBUYA CYCLONE\n◼OPEN / START 15:40 / 16:10\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/20261216_nikipre\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866571338134238
-SUMMARY:『#ﾆｷﾌﾟﾚ 『カンシャサイ。-冬-』』
-UID:db9420ce-938b-479f-9b63-d5d90b37116f@db94.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260817
-DTEND;VALUE=DATE:20260818
-DESCRIPTION:*◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n　🎠主催対バンQueenland開演🎠\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年8月17日(月)に\nMaison de Queen主催対バン「Queenland vol.7」開催決定‼️🔥\n\n今回も豪華出演者さま集結🎠💫\nいつもとは違ったMaison de Queenならではの主催対バン公演をお楽しみください🔥🔥\n\n🎟️チケット抽選受付はただいまより！\nhttps://ticketdive.com/event/0817shibuya?pvtoken=EUJr8Wco\n\n#MaisondeQueen \n#MDQ \n#メゾクイ*\nhttps://timetr.ee/p/maisondequeencalendar/2982121697635643676
-SUMMARY:「Queenland vol.7」
-UID:df544537-bb45-49e9-b30d-ad3f8166edbb@df54.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021056051531133914
-SUMMARY:アジアツアー「scenario」 のコピー
-UID:7cb1e43a-6e53-43de-89de-dcdf626b2be6@7cb1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260816
-DTEND;VALUE=DATE:20260817
-DESCRIPTION:📢LIVE情報‼️\n\n2026年8月16日(日)\n『アイドル甲子園 in KANDA SQUARE HALL -supported by My-th -DAY2-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 KANDA SQUARE HALL\n◼︎OPEN / START 09:00 / 09:15\n\n🎤11:15〜11:35\n📸12:00〜13:20 (C)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://user.my-th.jp/tickets/event/aikou_0816\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3016048424866722516
-SUMMARY:『アイドル甲子園 in KANDA SQUARE HALL -supported by My-th -DAY2-』
-UID:ab725cd8-939b-4309-9e2e-746e8c4ae63c@ab72.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
-DESCRIPTION:🚀◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚀\n　\n　　POP GALAXY🪐出演決定\n　\n🚀◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚀\n\nこの夏はじまる\n新たなガールズポップの祭典\nPOP GALAXY …💫\n\n第三弾でMaison de Queenの\n出演が決定いたしました👑✨\n夏の思い出を一緒につくりましょう✊🏻\n\n📍お台場R地区\n（東京都江東区青海1丁目1 R地区）\n■ 2026年8月15日(土)\n■ 2026年8月16日(日)\n\n⏰OPEN 9:00 / START 10:00（予定）\n\n🎫チケット情報🎫 ■VIPチケット ¥20\,000\n【DAY1】http://t-dv.com/popgalaxy0815_vip\n【DAY2】http://t-dv.com/popgalaxy0816_vip\n ■一般チケット ¥4\,500\n【DAY1】http://t-dv.com/popgalaxy0815\n【DAY2】http://t-dv.com/popgalaxy0816\n ※各券種別途ドリンク代¥700\n\nお問い合わせ✉️official@popgalaxy.net\n\n#メゾクイ #MDQ #MaisondeQueen  #POPGALAXY\n\nhttps://timetr.ee/p/maisondequeencalendar/3021050270429656023
-SUMMARY:POP GALAXY🪐
-UID:3bf4bc86-d050-4f52-bae2-3359fe22c9dc@3bf4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260712
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982120007247246186
-SUMMARY:coming soon 🍤
-UID:364f2a10-1e6d-4c6b-a73b-1f199b471f68@364f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-DESCRIPTION:💥 TIME TABLE解禁 💥\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣\n2026.10.03 SAT.\n「MEGA★ROCKS 2026」\n＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n👑 Maison de Queen 出演決定！\n\n⏰ 16:00〜\n📍 Space Zero\n\n仙台の街を舞台にしたサーキットフェス\nMEGA★ROCKS 2026へ。\n\nMaison de Queen、16:00からSpace Zeroを揺らします。\nこの日、この場所でしか生まれない熱を一緒に作りましょう🔥\n\n🎫 一般発売中\n販売期間：10/2(金) 23:59まで\n\n🔗 詳細・チケット\nMEGA★ROCKS 2026 公式サイト⁠\n\nタイムテーブルをチェックして、\n10/3は仙台・Space Zeroへ。\n\n拡散もよろしくお願いします🤝🔥\n\n#MaisondeQueen #メゾクイ\n#megarocks2026 #MEGAROCKS #仙台\nhttps://timetr.ee/p/maisondequeencalendar/3061078044472947288
-SUMMARY:「MEGA★ROCKS 2026」
-UID:c932eac6-4634-442c-99dd-02899a8c25ed@c932.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月2日(水)\n『浪漫主義的音楽論 vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ThunderSnakeATSUGI\n◼︎OPEN / START 18:30 / 19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/539273\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866147075895699
-SUMMARY:『浪漫主義的音楽論 vol.4』
-UID:70e9646b-e61d-4770-9826-fb6a0decb548@70e9.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DESCRIPTION:🩷🎀━━━━\n♡高須賀友香生誕祭開催♡\n　　　　　　━━━━🎀🩷\n\nこの度12月10日(木)に高須賀友香生誕祭\n『ともカツ！〜トモカﾁｬﾝのPrettyアイドルカツドウ！』の開催が決定♡\n\nたくさんのPrettyなお祝い待ってます💫\n\n📍 CHESEA HOTEL\n◼︎OPEN 18:30/ START 19:00\n◼︎前物販(ともかのみ)16:30〜\n\n🎫先行抽選は本日21:00より開始！\nhttps://t-dv.com/tomokatsu2026\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3073866472562274989
-SUMMARY:『ともカツ！〜トモカﾁｬﾝのPrettyアイドルカツドウ！』
-UID:00799ac2-4d6e-4e67-8cf4-24e8229f6672@0079.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358543430955093
-SUMMARY:海外遠征
-UID:5dd1a290-b75b-48b9-a784-a722631d61b5@5dd1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260728
-DTEND;VALUE=DATE:20260729
-DESCRIPTION:⠀/／\n📢メゾクイ降臨決定‼️\n\\＼\n\n2026年7月28日(火)に開催される\nMAGMAZさんのツアー初日にゲスト出演決定🔥\n\n大阪でメゾクイぶちかまします🔥\n是非沢山のご来場お待ちしております！\n\n◼︎7月28日(火)\n📍大阪 心斎橋BIGCAT\n" INFERNO TOUR 2026 "\n◼︎OPEN 17:30 / START 18:00\n📢セキュリティ/セーフティエリア有り\n\nw/ JINKS / Maison de Queen / 鳴ル神 / lonlium\n\n🎫チケットはコチラ\nhttp://livepocket.jp/e/260728mg\n■6/30(火) 18:00-販売開始\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121280285618882
-SUMMARY:" INFERNO TOUR 2026 "
-UID:4aad1414-95aa-42bb-b5d9-db6734c09297@4aad.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260909
-DTEND;VALUE=DATE:20260910
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年9月9日(水)\n『GIGA•GIGA SONIC ～幕張メッセ直前SP～』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 CLUB CITTA\n◼︎OPEN / START 12:00 / 12:30\n\n🎤 17:35〜18:00\n📸 18:10〜19:10 B\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttp://tiget.net/events/514793\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3021057727558234117
-SUMMARY:『GIGA•GIGA SONIC ～幕張メッセ直前SP～』
-UID:629b473b-e96c-4f86-af24-a8a8cd4a4167@629b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年9月19日(土)\n『RAD iD LIVE』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 RAD NINE\n◼︎OPEN / START 15:45 / 16:00\n\n🎤 17:00-17:20\n📸 17:30-18:40\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\n当日券のみ2\,000円 (同日ボトムラインの『RAD iD LIVE』のチケットお持ちの方は¥1000OFF)\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3058017946510995675
-SUMMARY:『RAD iD LIVE』
-UID:5dbe5f26-cd4e-434e-a9b7-0b745de864d5@5dbe.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-DESCRIPTION:⠀/／\n📢TT解禁🎃🎉\n\\＼\n\n10月30日(金)に開催される『 IDOL HALLOWEEN JAPAN 2026 Supported by Malymoon』にMaison de Queenの出演が決定いたしました👑\n\n特典会ではこの日限定のコスプレもしちゃいます💫普段とは違うメゾクイを是非見に来てください！\n\n🎫チケット好評発売中\nt-dv.com/IHJ2026 \n\n🎪開催日：10/30(金)-10/31(土)-11/1（日) \n🎪会場：埼玉スタジアム2002 野外特設ステージ  \n\n🎤 15:00〜15:20 (SPIDER STAGE)\n📸 15:40〜16:50 (17)\n\n🎃特典会はこの日限定のコスプレ✨\n\n公式HP：idolhalloweenjapan.com\n\n #IHJ2026 #アイドルハロウィンジャパン\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3081338637133983841
-SUMMARY:『 IDOL HALLOWEEN JAPAN 2026 Supported by Malymoon』
-UID:6b17a067-babf-4c45-ad34-e73faccfcdf5@6b17.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-DESCRIPTION:📢LIVE情報解禁‼️\n\n2026年11月23日(月祝)\n『吉祥寺WARP＆SHUFFLE\n武蔵野音楽祭 20th ANNIVERSARY\nMUSASHINO IDOL RIOT JAM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 SHUFFLE\n◼︎OPEN / START 11:30 / 12:00\n\n🎤13:05-13:35\n📸13:45-14:45 (eos basement)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/531129\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090949356499791
-SUMMARY:『吉祥寺WARP＆SHUFFLE 武蔵野音楽祭 20th ANNIVERSARY MUSASHINO IDOL RIOT JAM』
-UID:f7077e1b-ea99-4154-b852-ae5bb99e1d6e@f707.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260802
-DTEND;VALUE=DATE:20260803
-DESCRIPTION:📢LIVE情報‼️\n\n2026年7月26日(日)\n『SELENE SUMMER FES」-DAY2』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 白金高輪SELENE B2\n◼︎OPEN / START  09:45 / 10:00\n\n🎤18:30-18:50\n📸19:30-20:50\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://livepocket.jp/e/ssf_0802\n\n#MaisondeQueen\n#MDQ\n#メゾクイ **\nhttps://timetr.ee/p/maisondequeencalendar/3016056646491091027
-SUMMARY:『SELENE SUMMER FES」-DAY2』
-UID:be10f9ef-b863-481c-bc4e-f2343c840571@be10.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982123555661984443
-SUMMARY:アジアツアー「scenario」
-UID:0f7d6a87-6353-43ff-8f23-991fedf57d8b@0f7d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年10月3日(土)\n『東北アイドル、初期衝動超前夜祭』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 EVENT SPACE GLOWEAR\n◼︎OPEN / START 18:10/18:25\n\n🎤 19:15〜19:45\n📸 19:50〜20:50\n🎁 指名入場でLINEポイント1pt \n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\nhttps://buzz-ticket.com/e/tohoku_cho_zenyasai\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3065456461456782300
-SUMMARY:『東北アイドル、初期衝動超前夜祭』
-UID:f98dcd1d-f2fb-487a-82fd-dffdd22e7b20@f98d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261018
-DTEND;VALUE=DATE:20261019
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月18日(日)\n『FOWS×ファミメ！pre.『SCREAMING BORDER vol.3』\n\n👑Maison de Queen👑出演決定‼️\n\n📍渋谷FOWS\n◼︎OPEN / START 17:30 / 18:00\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/518652\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3061085877201449821
-SUMMARY:『FOWS×ファミメ！pre.『SCREAMING BORDER vol.3』
-UID:dd8d1278-ed22-4485-8c98-bfc4fc352500@dd8d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061081944856899891
-SUMMARY:🇰🇷韓国遠征
-UID:33ce01c6-4ddb-4043-a0e6-9338cc4cbd88@33ce.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359185042026680
-SUMMARY:LIVE予定
-UID:9aa1a833-341a-487a-837a-1583b137570d@9aa1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360037383319778
-SUMMARY:LIVE予定
-UID:9ed7dfda-3cdd-45d5-aa0a-cc4ee9540c7f@9ed7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260906
-DTEND;VALUE=DATE:20260907
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021057576940778351
-SUMMARY:comingsoon
-UID:35ef6985-15fd-4c4e-b57c-453fa22cfa3b@35ef.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-DESCRIPTION:⚾️◤◢◤◢◤◢◤◢◤◢◤◢◤◢🏟️\n祝🎊アイドル甲子園13周年\n🏟️◤◢◤◢◤◢◤◢◤◢◤◢◤◢⚾️\nアイドル甲子園13周年おめでとうございます！\nMaison de Queenも13th Anniversary「アイドル甲子園 in Spotify O-WEST」supported by My-thに出演させていただきます💥💥\n\nメゾクイも全力で13周年お祝いします‼️⚾️\n◼︎2026年7月25日(土)\n\nOPEN 11:00 /START 11:30\n\n🎤13:10-13:35\n📸13:55-15:15\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n\n📍Spotify O-WEST\n🎟️チケット販売＆詳細はこちらから\nhttp://idolkoushien.com\n\n#MaisondeQueen\n#MDQ\n\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3010305229293794041
-SUMMARY:Anniversary「アイドル甲子園 in Spotify O-WEST」supported by My-th
-UID:bf4f6b00-6216-4205-a023-bf75fad68def@bf4f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-DESCRIPTION:📢TT情報‼️\n\n2026年10月17日(土)\n『GIGA•GIGA SONIC』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ＠幕張メッセ国際展示場ホール7-8\n◼︎OPEN / START TBA\n\n👗GIGA･GIGA SONIC × MIN costumeランウェイ\nぁぃぁぃ出演！！💙\n📍ギガギガステージ\n👗16:20～16:35\n\n🎤18:15-18:40\n📸19:00-20:00 (7)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケットはこちらから\ntiget.net/events/522619\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061086630892712190
-SUMMARY:『GIGA•GIGA SONIC』
-UID:f708a3d6-d79b-49e7-8911-0d499175244a@f708.org
+UID:c3b1e8ae-91e0-4fd5-adb1-eb34202d0823@c3b1.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 DESCRIPTION:📢LIVE情報‼️\n\n2026年11月5日(木)\n『ASTROTRONIC - Special Edition -』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 恵比寿LIQUIDROOM\n◼︎OPEN / START 13:45 / 14:15\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/astrotronic\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073860725510156788
 SUMMARY:『ASTROTRONIC - Special Edition -』
-UID:fbc64add-e6f6-4516-b868-53872f769911@fbc6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260813
-DTEND;VALUE=DATE:20260814
-DESCRIPTION:📢TT解禁‼️\n\n2026年8月13日(木)\n『Ill主催対バン\nイグジステンス vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\nIllさんお呼びいただき誠にありがとうございます👾\n\n豪華な出演者様と共演🔥🔥🔥\n是非たくさんのご来場お待ちしております！\n\n📍 Veats SHIBUYA\n◼︎OPEN / START 14:20 / 15:00\n\n🎤19:15〜19:40\n📸19:50〜20:50 (平行A)\n\n🎁 指名入場でLINEポイント1pt ＋写メ券1枚＋ランダムカード\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nt-dv.com/existence_vol4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3011778971119300665
-SUMMARY:『Ill主催対バンイグジステンス vol.4』
-UID:c89fb7af-3e97-4f03-9c7c-c66299240f44@c89f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\nリリイベ追加情報解禁💿\n\\＼\nMajor 1st EP 「ORIGIN」発売を記念して\n全国のショッピングモールなどでリリースイベントを開催いたします🎊\n\n各会場によってレギュレーションや注意事項ございますので、\n今一度ご確認の程、よろしくお願いいたします！\n\n・2026年8月22日(土)\n📍テラスモール松戸 (千葉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/trnu38wjkx1f4ewb.html\n\n・2026年8月29日(土)\n📍あべのキューズモール (大阪府)\n▼詳細\nhttps://maisondequeen.com/news/public/_/tnueqw7b2vhthhxu.html\n\n・2026年9月5日(土)\n📍ステラタウン大宮 (埼玉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/kdkfxwdquw5cyize.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/3021056417542878079
-SUMMARY:リリイベテラスモール松戸 (千葉県)
-UID:d1f881ba-3317-4f22-8e29-66bccac5f277@d1f8.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260830
-DTEND;VALUE=DATE:20260831
-DESCRIPTION:📢TT解禁‼️\n\n2026年8月30日(日)\n『IDO-LIVE!! at Music Club JANUS』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Music Club JANUS\n◼︎OPEN / START 11:00 / 11:30\n\n🎤14:15-14:50\n📸15:05-16:20 (B)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://eplus.jp/IDOLIVE\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982123175741928400
-SUMMARY:『IDO-LIVE!! at Music Club JANUS』
-UID:9ce34432-3f19-42a3-818a-ee2c7a2f8aca@9ce3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月7日(水)\n『衛星とカラテアPresents\n「超 明星現象 2026」』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Shibuya LOVEZ / Spotify O-EAST / WOMBLIVE / Spotify O-nest / Spotify O-Crest / VIDENT / LIVE STAGE GUILTY / Studio Freedom / THE GAME / RING / CHELSEA HOTEL / Star lounge / TAKEOFF7 / CHIC HALL\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/chomyojo_1007\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3030535531848970881
-SUMMARY:『衛星とカラテアPresents 「超 明星現象 2026」』
-UID:ac2f86eb-bbab-4668-9ab3-d5ceeefcaf39@ac2f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359070327812716
-SUMMARY:LIVE予定
-UID:a7292bcc-ed18-482a-88c8-cf08820f90d0@a729.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月17日(木)\n『空中つき  主催公演 \n月まで届け！ファイナル・三日月ハネムーン』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷FOWS\n◼OPEN / START 18:30 / 19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/abnormalhoneymoon\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3114582934335434980
-SUMMARY:『空中つき  主催公演  月まで届け！ファイナル・三日月ハネムーン』
-UID:618d3839-d988-46f3-91d9-fdb33eff7268@618d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-DESCRIPTION:📢LIVE情報‼️\n\n2026年9月27日(日)\n『 Girl’bomb!! 〜秋の大収穫祭〜』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Zepp Haneda\n◼︎OPEN / START 10:30 / 11:00\n\n🎤14:30-14:55\n📸15:00-16:00  (B)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/5xl0eDCYckRVl50p2HsF\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3036423986017644894
-SUMMARY:『 Girl’bomb!! 〜秋の大収穫祭〜』
-UID:00181353-4d9c-4956-853f-3bbb9bf550b3@0018.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DESCRIPTION:📢LIVE情報‼️\n\n2026年12月30日(水)\n『Girl’Bomb!! -2026FINAL-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 品川インターシティホール\n◼OPEN / START 10:30 / 11:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/Girlsbomb_2026FINAL\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3127568360511812232
-SUMMARY:『Girl’Bomb!! -2026FINAL-』
-UID:2cb6b160-b230-43bb-b66d-1b45f190daf2@2cb6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月4日(土)\n『Road to RAD JAM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍GLOBAL RING THEATER\n◼︎OPEN / START 10:50/11:00\n\n🎁 指名入場でLINEポイント1pt or写メ券\n\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/rtr1004\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061078173271634695
-SUMMARY:『Road to RAD JAM』
-UID:9df55b0b-07ea-4b56-a560-14267ee599c4@9df5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DESCRIPTION:【👑 SPECIAL EVENT INFORMATION 👑】\n\n＼ コミックマーケット109にメゾクイが登場！ ／\n\nゲーム『ラストオリジン』のOST発売を記念して、Maison de Queenのスペシャルコラボ特典会の開催が決定しました！🎮✨\n\n年末はコミケでメゾクイに会いに来てください♡\n\n■ Maison de Queen 特典会 in C109\n\n📅 2026年12月30日(水)\n📍 東京ビッグサイト\n南3ホール ブースNo.2423\n「ラストオリジン」ブース\n\n【参加方法】\n「チェキ券付きOST」をご購入いただいた方が対象となります。\n\n⚠️ 先着80名様限定！\n\n※詳細なスケジュールは後日発表いたします。\n※実施内容は変更・中止となる場合がございます。\n\nゲームと音楽の世界が繋がるスペシャルコラボレーション！\n皆様のご来場を心よりお待ちしております👑\n\n#MaisondeQueen #メゾクイ\n#ラストオリジン #ラスオリ\n#C109 #コミケ109\n\nhttps://timetr.ee/p/maisondequeencalendar/3073867139314004660
-SUMMARY:コミックマーケット109
-UID:9525e7b3-e054-410f-af11-3ba0652a80bc@9525.org
+UID:ba2b0fb5-9733-4f63-ab78-00bba9574ffe@ba2b.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359362972790951
 SUMMARY:LIVE予定
-UID:af18ab4c-906b-4b9e-a30c-45dd16ae86a0@af18.org
+UID:a5a62d1a-ed09-48d0-b60d-1aff92e9e544@a5a6.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-DESCRIPTION:📢LIVE情報‼️\n\n2026年10月31日(土)\n『 Girl’sBomb!!  - Halloween🎃special - 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Spotify O-EAST\n◼︎OPEN / START 11:00 / 11:30\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/GB_HalloweenSP\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061088065311125516
-SUMMARY:『 Girl’sBomb!!  - Halloween🎃special - 』
-UID:6b0845ad-2052-4307-b8f4-79976c7e0402@6b08.org
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360398949101819
+SUMMARY:LIVE予定
+UID:d7b2479c-27c4-4a7c-8493-e2655d66351a@d7b2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+DESCRIPTION:📢LIVE情報‼️\n\n2026年8月16日(日)\n『アイドル甲子園 in KANDA SQUARE HALL -supported by My-th -DAY2-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 KANDA SQUARE HALL\n◼︎OPEN / START 09:00 / 09:15\n\n🎤11:15〜11:35\n📸12:00〜13:20 (C)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://user.my-th.jp/tickets/event/aikou_0816\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3016048424866722516
+SUMMARY:『アイドル甲子園 in KANDA SQUARE HALL -supported by My-th -DAY2-』
+UID:3d323365-98af-4d0c-9a8a-cce94d871390@3d32.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\nリリイベ追加情報解禁💿\n\\＼\nMajor 1st EP 「ORIGIN」発売を記念して\n全国のショッピングモールなどでリリースイベントを開催いたします🎊\n\n各会場によってレギュレーションや注意事項ございますので、\n今一度ご確認の程、よろしくお願いいたします！\n\n・2026年8月22日(土)\n📍テラスモール松戸 (千葉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/trnu38wjkx1f4ewb.html\n\n・2026年8月29日(土)\n📍あべのキューズモール (大阪府)\n▼詳細\nhttps://maisondequeen.com/news/public/_/tnueqw7b2vhthhxu.html\n\n・2026年9月5日(土)\n📍ステラタウン大宮 (埼玉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/kdkfxwdquw5cyize.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/3021056212684681902
+SUMMARY:リリイベあべのキューズモール🐙
+UID:2b492e5e-81e5-4abd-a904-d9c789cbe87e@2b49.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+DESCRIPTION:*◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n　🎠主催対バンQueenland開演🎠\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年8月17日(月)に\nMaison de Queen主催対バン「Queenland vol.7」開催決定‼️🔥\n\n今回も豪華出演者さま集結🎠💫\nいつもとは違ったMaison de Queenならではの主催対バン公演をお楽しみください🔥🔥\n\n🎟️チケット抽選受付はただいまより！\nhttps://ticketdive.com/event/0817shibuya?pvtoken=EUJr8Wco\n\n#MaisondeQueen \n#MDQ \n#メゾクイ*\nhttps://timetr.ee/p/maisondequeencalendar/2982121697635643676
+SUMMARY:「Queenland vol.7」
+UID:365a0979-0ceb-4315-b0ef-f4517a91b3e5@365a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月30日(水)\n『Girl’Bomb!! -2026FINAL-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 品川インターシティホール\n◼OPEN / START 10:30 / 11:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/Girlsbomb_2026FINAL\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3127568360511812232
+SUMMARY:『Girl’Bomb!! -2026FINAL-』
+UID:27c546d4-8d11-463e-ba35-7e5e7acd8b9d@27c5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DESCRIPTION:📢TT解禁‼️\n\n2026年12月8日(火)\n『脱却』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎OPEN / START 13:30 / 14:00\n\n🎤19:30-19:55\n📸21:00-22:00 (終演後)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/ZhC8gKgvlvsYV7BvXoB5\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866337539240566
+SUMMARY:『脱却』
+UID:372c640a-453f-45f0-a6e3-7c64d92fcdff@372c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月19日(土)\n『RAD iD LIVE@THE BOTTOM LINE 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 @ THE BOTTOM LINE\n◼︎OPEN / START 13:20 / 13:40\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売 (9/13 22:15～ 9/19 13:00)\nhttps://t-dv.com/0919_bottom\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3055249137802850927
+SUMMARY:『RAD iD LIVE@THE BOTTOM LINE 』
+UID:109c1209-8c2a-41e7-bb66-24505aea2b6d@109c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月20日(日)\n『R∀PTARiSE Vol.3 野外編』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 NAGOYA Lives FARM\n◼︎OPEN / START 12:00 / 12:30\n\n🎤18:30-18:55\n📸19:35-20:35 (終演後  C)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/Tm9ilme\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021058625013461586
+SUMMARY:『R∀PTARiSE Vol.3 野外編』
+UID:21beac2b-ac50-4864-b25f-0f1219cb4b6c@21be.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月17日(木)\n『空中つき  主催公演 \n月まで届け！ファイナル・三日月ハネムーン』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷FOWS\n◼OPEN / START 18:30 / 19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/abnormalhoneymoon\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3114582934335434980
+SUMMARY:『空中つき  主催公演  月まで届け！ファイナル・三日月ハネムーン』
+UID:915f09cf-2051-4c86-b6d8-b72b1a8eb99e@915f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+DESCRIPTION:📢LIVE情報‼️\n\n2026年11月21日(土)\n『DOLLttoFes2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ElectricLadyLand\n◼︎OPEN / START TBA / TBA\n\n🎤19:45〜20:10\n📸20:15〜21:25 (大須Dt.1F B)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t.pia.jp/pia/event/event.do?eventCd=2637257\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n引用\n\nhttps://timetr.ee/p/maisondequeencalendar/3061090793764597941
+SUMMARY:『DOLLttoFes2026』
+UID:e339d029-5425-4c6b-803b-3f40dfbf0611@e339.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+DESCRIPTION:🚀◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚀\n　\n　　POP GALAXY🪐出演決定\n　\n🚀◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚀\n\nこの夏はじまる\n新たなガールズポップの祭典\nPOP GALAXY …💫\n\n第三弾でMaison de Queenの\n出演が決定いたしました👑✨\n夏の思い出を一緒につくりましょう✊🏻\n\n📍お台場R地区\n（東京都江東区青海1丁目1 R地区）\n■ 2026年8月15日(土)\n■ 2026年8月16日(日)\n\n⏰OPEN 9:00 / START 10:00（予定）\n\n🎫チケット情報🎫 ■VIPチケット ¥20\,000\n【DAY1】http://t-dv.com/popgalaxy0815_vip\n【DAY2】http://t-dv.com/popgalaxy0816_vip\n ■一般チケット ¥4\,500\n【DAY1】http://t-dv.com/popgalaxy0815\n【DAY2】http://t-dv.com/popgalaxy0816\n ※各券種別途ドリンク代¥700\n\nお問い合わせ✉️official@popgalaxy.net\n\n#メゾクイ #MDQ #MaisondeQueen  #POPGALAXY\n\nhttps://timetr.ee/p/maisondequeencalendar/3021050270429656023
+SUMMARY:POP GALAXY🪐
+UID:9fe6c5b3-0c39-4adc-b651-6a0920e11000@9fe6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月18日(日)\n『FOWS×ファミメ！pre.『SCREAMING BORDER vol.3』\n\n👑Maison de Queen👑出演決定‼️\n\n📍渋谷FOWS\n◼︎OPEN / START 17:30 / 18:00\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/518652\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3061085877201449821
+SUMMARY:『FOWS×ファミメ！pre.『SCREAMING BORDER vol.3』
+UID:1930fff3-09fa-41de-b1f0-4db46e7e51f7@1930.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年10月3日(土)\n『東北アイドル、初期衝動超前夜祭』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 EVENT SPACE GLOWEAR\n◼︎OPEN / START 18:10/18:25\n\n🎤 19:15〜19:45\n📸 19:50〜20:50\n🎁 指名入場でLINEポイント1pt \n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\nhttps://buzz-ticket.com/e/tohoku_cho_zenyasai\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3065456461456782300
+SUMMARY:『東北アイドル、初期衝動超前夜祭』
+UID:389bc9f7-7383-45f6-9451-20663427f319@389b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061090833576932002
+SUMMARY:LIVE予定
+UID:176fda09-6ec7-497c-abc4-bd1326f0ee89@176f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982120007247246186
+SUMMARY:coming soon 🍤
+UID:4c6b7bec-209f-459d-affa-670b4b6bb6bd@4c6b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021057820109746881
+SUMMARY:Zepp Shinjuku バンドセットワンマン
+UID:2ed04e08-ec3b-405f-bd12-f1cc9c134f90@2ed0.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+DESCRIPTION:🚨◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚨\n　　　渋原FES出演決定‼️\n🚨◤◢◤◢◤◢◤◢◤◢◤◢◤◢🚨\n「渋原FES」 -DAY3-\n2026.8.2(日)\n\n📍代々木公園 野外ステージ\nMaison de Queen の出演が決定いたしました👑✨\n夏の野外ステージ全力で盛り上がっていきましょう🔥🔥🔥\n\n🎤12:00-14:15ブロック\n📸13:35-14:35 (ブース6)\n\n🎟️チケットはこちらから\n\nhttp://buzz-ticket.com/e/maw1ftepc0\n\n#MaisondeQueen\n#渋原FES #SHIBUYASUMMERPARK\nhttps://timetr.ee/p/maisondequeencalendar/3021047852883161657
+SUMMARY:「渋原FES」 -DAY3-
+UID:1c2783b6-700c-4c8c-ae1c-4e1214516535@1c27.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3073866950922645923
+SUMMARY:LIVE予定
+UID:93ae628d-3d00-4305-b29d-d0da61458ae4@93ae.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\n　\nMaison de Queen\nMajor 1st EP 発売記念\n全国リリースイベント開催決定💿\n　\n\\＼\n\nこの度Maison de Queenは\nMajor 1st EP 発売を記念して\n全国のショッピングモール、タワーレコードなどでリリースイベントを開催いたします🎊\n\n・2026年7月11日(土)/12日(日)\n📍ヒルズウォーク徳重ガーデンヒルズ(愛知県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/03b9ltytkerf9nra.html\n\n・2026年7月14日(火)\n📍インターネットサイン会 (リミスタ)\n▼詳細\nhttps://maisondequeen.com/news/public/_/6e0c43nvcpdxujim.html\n\n・2026年7月15日(水)\n📍タワーレコード新宿店 (東京)\n▼詳細\nhttps://maisondequeen.com/news/public/_/s56m6cuzidkc256v.html\n\n・2026年8月29日(土)\n📍あべのキューズモール(大阪)\n▼詳細\nhttps://maisondequeen.com/news/public/_/zyzm6o4f3su487ph.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\n今後も随時リリイベ予定更新！\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/2982120143797006789
+SUMMARY:リリイベタワーレコード新宿店
+UID:5e2e3170-65bb-44f7-ab8b-efbf9a5d869e@5e2e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月16日(水)\n『#ﾆｷﾌﾟﾚ\n『カンシャサイ。-冬-』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷音楽堂/Shibuya Milkyway/SHIBUYA THE GAME/Star Lounge/CHELSEA HOTEL/TAKE OFF7/GARRET UDAGAWA/SHIBUYA CYCLONE\n◼OPEN / START 15:40 / 16:10\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/20261216_nikipre\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866571338134238
+SUMMARY:『#ﾆｷﾌﾟﾚ 『カンシャサイ。-冬-』』
+UID:1087ebaf-ea3f-4a42-87e1-784afb09d267@1087.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061080670602179005
+SUMMARY:🇰🇷韓国遠征
+UID:f9befb70-cdfd-43be-9a4e-e624b1aa7a30@f9be.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年9月9日(水)\n『GIGA•GIGA SONIC ～幕張メッセ直前SP～』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 CLUB CITTA\n◼︎OPEN / START 12:00 / 12:30\n\n🎤 17:35〜18:00\n📸 18:10〜19:10 B\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttp://tiget.net/events/514793\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3021057727558234117
+SUMMARY:『GIGA•GIGA SONIC ～幕張メッセ直前SP～』
+UID:4fee35f4-9c13-4339-b640-a5b049ef2f1a@4fee.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120357816381911405
+SUMMARY:LIVE予定
+UID:ca174bd2-2494-41d5-9d76-8c2c2c3a2790@ca17.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+DESCRIPTION:\n「Idol Xmas Fes 2026」にMaison de Queenの出演が決定しました！\n🎁メゾクイからのクリスマスプレゼント🎁\n当日ご来場くださる皆様へ、\n📷【限定ハートチェキフィルム】📸\nサインチェキを1枚プレゼントいたします！🎅📸\n\nメゾクイのタグを付けてこの日を祝いましょう〜！#メゾクイ #IdolXmasFes2026\n本日タグつけて投稿いただくファンの皆様に\n「冬のメンバー私服プリクラ」を3名抽選してプレゼント致します！プリクラの裏に君だけのメッセージも！？\n\n📅12/24(木) 開場13:30／開演15:00\n📍横浜アリーナ\n⚠️あなたの推しのアイドルを必ずご記入ください！\n\n【購入リンク】\n①チケットピア\nhttps://t.pia.jp/pia/event/event.do?eventCd=2636724\n\n②ローソンチケット\nhttps://l-tike.com/concert/mevent/?mid=796188\n\n③イープラス\nhttps://eplus.jp/sf/detail/4617110001-P0030001?P6=001&P1=0402&P59=1\n\n当日の様子は、『Creators' Anthem』（テレビ東京・TVer）でご覧いただけます📺\nクリスマスフェスの回は、2027年1月21日(木)26:05〜放送予定です。\n忘れないように、TVerでお気に入り登録をしておいてください！\n\n※11/13までは出演が決まった様子もこちらのリンクからご視聴いただけます！\n\n【番組Tver公式URL】\nhttps://tver.jp/series/srp9eu25zf\n\n【Idol Xmas Fes 2026公式ページ】\nhttps://idol-xmas-fes.com\n\n#アイドルクリスマスフェス #IdolXmasFes2026 #IdolXmasFes\n#メゾクイ #MDQ #MaisondeQueen\n\nhttps://timetr.ee/p/maisondequeencalendar/3073866817157902520
+SUMMARY:「Idol Xmas Fes 2026」
+UID:ab570abd-5a83-473b-84a3-342e73a96c2c@ab57.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年9月19日(土)\n『RAD iD LIVE』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 RAD NINE\n◼︎OPEN / START 15:45 / 16:00\n\n🎤 17:00-17:20\n📸 17:30-18:40\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\n当日券のみ2\,000円 (同日ボトムラインの『RAD iD LIVE』のチケットお持ちの方は¥1000OFF)\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3058017946510995675
+SUMMARY:『RAD iD LIVE』
+UID:614e7524-2714-4c66-bdcc-664b638f0995@614e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢\nクロフェス第一弾出演決定\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\nなんとこの度、Maison de Queenは\nクロフェスに初出演決定いたしました！\n7年目のクロフェス全力で盛り上げます🔥🔥\n\n◼︎2026年10月2日(金)\n『 クロフェス2026 7年目 ラッキー7アイドルフィーバーだしん！ 』\n\nOPEN 9:00 /START 11:00\n📍稲毛海浜公園プール ダイヤモンドステージ\n\n🎤17:20-17:45\n\n公式HP\nhttp://kurofes-dashin.com\n\n🎟️チケットはこちらから\nhttps://t-dv.com/kurofes2026_dashin\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n#クロフェス2026\n\nhttps://timetr.ee/p/maisondequeencalendar/3061077177829077943
+SUMMARY:『 クロフェス2026 7年目 ラッキー7アイドルフィーバーだしん！ 』
+UID:8a0fb108-c067-4e82-8709-961f81e0681b@8a0f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+DESCRIPTION:開演：17:00～ (開場 16:30～)\n📍Double-u studio （愛媛県）\n\n\n🎟️チケットはこちらから！\nhttps://eplus.jp/sf/detail/4155190001-P0030028P021001?P1=0175\nhttps://timetr.ee/p/maisondequeencalendar/2982119736395870952
+SUMMARY:アジアツアー「scenario」
+UID:9b25aa75-da00-47fe-b165-4cbb5852d93e@9b25.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982119065886044637
+SUMMARY:アジアツアー「scenario」
+UID:a829c8e4-a8a5-4cc2-b882-cfebea3fe861@a829.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261109
+DESCRIPTION:🇲🇾👑【マレーシア出演決定！】👑🇲🇾\n\nMaisondeQueen\n『ACG MATSURI』✨\n\nマレーシアの皆さんに、メゾクイの音楽をお届けします🔥\nぜひ会場でお会いしましょう！\n\n📅 開催期間：2026年11月7日（土）〜9日（月）\n📍 LaLaport BUKIT BINTANG CITY CENTRE\n🎟️ 入場無料！\n\n※MaisondeQueenの出演日・出演時間・特典会の詳細は、後日お知らせいたします。\n\n#MaisondeQueen\n#メゾクイ\n#ACGMATSURI\n#マレーシア\nhttps://timetr.ee/p/maisondequeencalendar/3061090411403457217
+SUMMARY:マレーシア遠征🇲🇾
+UID:75ead0c5-7d0f-44bc-95c4-1e27cfe08335@75ea.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061081944856899891
+SUMMARY:🇰🇷韓国遠征
+UID:9401b929-eba9-4798-88d1-4d42a7fc41b3@9401.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月12日(土)\n『ミュージックパーク～Girls ＆ Music Theater～』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 TOKYO FMホール\n◼︎OPEN / START 11:00/11:20\n\n🎤18:55-19:15\n📸19:20-20:20 (C)\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/TFMHALL20261212\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3103708566340416429
+SUMMARY:『ミュージックパーク～Girls ＆ Music Theater～』
+UID:81dc60b1-a178-4baf-92ca-3a4ba848b12e@81dc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+DESCRIPTION:📢TT解禁！\n\n2026年10月26日(月)\n『アイドルミラーボールpremium vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 SHIBUYA WWWX\n◼︎OPEN / START 15:00 / 15:20\n\n🎤18:15〜18:40\n📸19:00〜20:00 平行A\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/idol_mirrorball_pre4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090199289115280
+SUMMARY:『アイドルミラーボールpremium vol.4』
+UID:af77ccd1-38c7-499f-b475-45c11c383c4d@af77.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021056051531133914
+SUMMARY:アジアツアー「scenario」 のコピー
+UID:a55c2916-7d02-47e9-9b8c-a40263556c44@a55c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+DESCRIPTION:9.12は後夜祭\n\n📍東京都新宿区大久保１丁目1-10\nGUNKAN東新宿ビル　B1\n(初期衣装アー写撮影地)\n\n9.11、12に参加できない皆さまに向けて\n9.22「後夜祭 Ver.2」＠ namco TOKYO 新宿も開催いたします。\n🎫チケット\nhttps://livepocket.jp/e/76fgb\n\nhttps://timetr.ee/p/maisondequeencalendar/3021057978411168101
+SUMMARY:9.11後夜祭
+UID:acc0626b-a256-4d66-8e23-1201c9b49b4e@acc0.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月20日(日)\n『ゲキクロ12周年記念”WEAR THE MUSIC!”』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷WOMB\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/529727\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866679240799092
+SUMMARY:『ゲキクロ12周年記念”WEAR THE MUSIC!”』
+UID:cdbff584-b2fa-41af-8674-7acbcfc54de0@cdbf.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982123555661984443
+SUMMARY:アジアツアー「scenario」
+UID:b62556ee-bb20-4205-854c-ba2320b62ac5@b625.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DESCRIPTION:🎄👑【IDOL KINGDOM CHRISTMAS】👑🎄\n✨後夜祭スペシャルファンイベント開催決定✨\n\n日本🇯🇵・韓国🇰🇷・中国🇨🇳\n3カ国のアイドルがクリスマスに集結！！\n\n国境を越えて繋がる音楽と熱狂。\nクリスマス当日、3組のスペシャルライブ＆合同特典会を開催いたします！\n\n各グループ40分のロングライブに加え、120分間の合同特典会も実施🎁\n\n今年のクリスマスは、特別な思い出を一緒に作りましょう！\n\n🎄 公演概要\n\n📅 2026年12月25日(金)\n📍 東急歌舞伎町タワー namco TOKYO\n⏰ OPEN 16:30 / START 17:00\n\n👑 出演アーティスト\n🇨🇳 惑星VORTEX\n🇰🇷 NEKIRU\n🇯🇵 Maison de Queen\n\n⏰ TIME TABLE\n17:00〜17:40　惑星VORTEX\n17:40〜18:20　NEKIRU\n18:20〜19:00　Maison de Queen\n19:30〜21:30　3組合同特典会\n\n🎫 TICKET\n一般：2\,500円（税込・整理番号付き）\nhttps://livepocket.jp/e/b9h21\n\n🚨 チケット販売開始\n12月11日(金) 18:00〜\n\n日本・韓国・中国のアイドルと過ごす、特別なクリスマスナイト🎅✨\n\n皆様のご来場を心よりお待ちしております！\n\n#IDOLKINGDOM\n#IDOLKINGDOMChristmas\n#惑星VORTEX #NEKIRU\n#MaisondeQueen #メゾクイ\n惑星VORTEX\nhttps://timetr.ee/p/maisondequeencalendar/3121122636483965624
+SUMMARY:IDOL KINGDOM CHRISTMAS 後夜祭
+UID:cbc13b15-7935-4baf-88bf-48e3ad1adb00@cbc1.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+DESCRIPTION:👑 Maison de Queen 主催イベント開催決定‼️\n\n『MAKE THE QUEEN』\n\nMaison de Queenが浅草花劇場で主催ライブを開催🔥\n個性もジャンルも越えて、最高の出演者が集結。\n\nフロアは思い切り楽しむ。\nでも、誰もが安心して楽しめる場所も守る。\n\n今回は Safety ZONE を設置。\n自分のスタイルに合わせてライブを楽しめる空間を作ります。\n\n出演グループの基本ルールを守っていただきます。\n\n📅 2026.10.19 MON\n📍 浅草花劇場\n\n【出演】\nMaison de Queen / ジエメイ / hakanai / RAY / XINXIN / カイジューバイミー / ELEVYZ / Aiwo / YA’ABURNEE / HATENO / MADOROMI-マドロミ- / Gigil /BabyQuartz\n\n先行抽選スタート:2026.9.21   20:00から\n🎫 https://t-dv.com/1019makethequeen\n🎫 前方エリア ¥5\,000\n🎫 一般 ¥3\,000\n🎫 女性¥2\,000\n※別途ドリンク代\n\nMaison de Queenが主催するからこそ、\nアイドルの熱量を真正面からぶつけ合える一日に。\n\n「安全」と「熱狂」を両立させながら、\nここから新しいライブシーンを作っていきます。\n\n10.19 浅草花劇場。\n全員で最高のフロアを作りましょう。\n\n#MaisondeQueen #メゾクイ #MAKETHEQUEEN #浅草花劇場\n\nhttps://timetr.ee/p/maisondequeencalendar/3061078619411361796
+SUMMARY:『MAKE THE QUEEN』
+UID:f834e076-005e-47f0-8578-10f8222362bf@f834.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月4日(土)\n『Road to RAD JAM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍GLOBAL RING THEATER\n◼︎OPEN / START 10:50/11:00\n\n🎁 指名入場でLINEポイント1pt or写メ券\n\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/rtr1004\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061078173271634695
+SUMMARY:『Road to RAD JAM』
+UID:fa22cea1-5cb3-48f3-bddf-0c6d3dfcbf89@fa22.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+DESCRIPTION:⚾️◤◢◤◢◤◢◤◢◤◢◤◢◤◢🏟️\n祝🎊アイドル甲子園13周年\n🏟️◤◢◤◢◤◢◤◢◤◢◤◢◤◢⚾️\nアイドル甲子園13周年おめでとうございます！\nMaison de Queenも13th Anniversary「アイドル甲子園 in Spotify O-WEST」supported by My-thに出演させていただきます💥💥\n\nメゾクイも全力で13周年お祝いします‼️⚾️\n◼︎2026年7月25日(土)\n\nOPEN 11:00 /START 11:30\n\n🎤13:10-13:35\n📸13:55-15:15\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n\n📍Spotify O-WEST\n🎟️チケット販売＆詳細はこちらから\nhttp://idolkoushien.com\n\n#MaisondeQueen\n#MDQ\n\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3010305229293794041
+SUMMARY:Anniversary「アイドル甲子園 in Spotify O-WEST」supported by My-th
+UID:d88b5dfe-55ab-479d-8aa8-f3445ba63b28@d88b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+DESCRIPTION:📢LIVE情報！\n\n2026年9月3日(木)\n『 Buzz Buzz Premium!!』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Spotify O-EAST\n◼︎OPEN / START 13:30 / 13:40\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/BBP_260903\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021057106071433710
+SUMMARY:『 Buzz Buzz Premium!!』
+UID:f6163a58-a903-4c32-8718-8cef586810eb@f616.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+DESCRIPTION:📢TT解禁‼️\n\n2026年8月13日(木)\n『Ill主催対バン\nイグジステンス vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\nIllさんお呼びいただき誠にありがとうございます👾\n\n豪華な出演者様と共演🔥🔥🔥\n是非たくさんのご来場お待ちしております！\n\n📍 Veats SHIBUYA\n◼︎OPEN / START 14:20 / 15:00\n\n🎤19:15〜19:40\n📸19:50〜20:50 (平行A)\n\n🎁 指名入場でLINEポイント1pt ＋写メ券1枚＋ランダムカード\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎟️チケット販売\nt-dv.com/existence_vol4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3011778971119300665
+SUMMARY:『Ill主催対バンイグジステンス vol.4』
+UID:ee130410-6aed-4bb1-ab7f-4a5843ca0290@ee13.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982120787983381303
+SUMMARY:comingsoon🧡
+UID:638f2487-ab39-4755-bbdb-764935e5c8fd@638f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358995467875235
+SUMMARY:LIVE予定
+UID:e3a5f514-f478-4a7d-83ae-21f20f334bbf@e3a5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359959377654748
+SUMMARY:LIVE予定
+UID:fb64bc16-671f-419a-b6e6-651985110763@fb64.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+DESCRIPTION:🤍•♣︎•━━━━\n星空あずき生誕2026開催\n　　　　　　━━━━•♠︎•🖤\n\nこの度11月12日(木)に星空あずき生誕祭\n『眷属たちの集い』の開催が決定🪽\nMaison de Queenとして2度目の生誕祭🤍🖤ぜひたくさんお祝いしにきてください！\n\n📍 GARRET udagawa\n◼︎OPEN 18:30/ START 19:00\n◼︎前物販(あずきのみ)16:30〜\n\n🎫先行抽選は10月23日(金)まで！\nhttps://ticketdive.com/event/azuki-birthday-2026\nhttps://timetr.ee/p/maisondequeencalendar/3073865794469147392
+SUMMARY:『眷属たちの集い』
+UID:f20fca8e-34e4-4a4c-a9f5-8ed64331f5fc@f20f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+DESCRIPTION:🇰🇷『Maison de Queen 단독 LIVE in KOREA』\n\n🪐 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 17:40\nSTART 18:00\n\n🎟 ADV・DOOR\n₩44\,000\n\n✨ 特典会 / 특전회\n19:15 - 21:05\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4gQzsPt\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\nMaison de Queen、SEOUL ONE-MAN開催決定！🇰🇷👑\n\n日本を飛び出して、韓国・SEOULで迎える特別なONE-MAN LIVE。\n\n国境も言葉も越えて、\nMaison de Queenの音楽とLIVEでひとつになりたい。\n\n日本から一緒に来てくれるみんなも、\n韓国で待っていてくれるみんなも、\nこの日は全員で最高の景色を作りましょう。\n\nMaison de Queenの“今”を、\nSEOULのステージにすべて置いていきます。\n\n10月11日、SEOULで会いましょう。👑🔥\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\nMaison de Queen\, SEOUL 단독 공연 개최 결정! 🇰🇷👑\n\n일본을 넘어 한국・SEOUL에서 펼쳐지는\nMaison de Queen의 특별한 ONE-MAN LIVE.\n\n국경도\, 언어도 넘어\nMaison de Queen의 음악과 LIVE로 하나가 되고 싶습니다.\n\n일본에서 함께 와주시는 여러분도\,\n한국에서 기다려주시는 여러분도\,\n이날만큼은 모두 함께 최고의 순간을 만들어요.\n\n지금의 Maison de Queen의 모든 것을\nSEOUL 무대에 쏟아붓겠습니다.\n\n10월 11일\, SEOUL에서 만나요. 👑🔥\n\n#MaisondeQueen #メゾクイ\n#SEOUL #KOREA #서울\n\nhttps://timetr.ee/p/maisondequeencalendar/3061079759515463981
+SUMMARY:🇰🇷韓国遠征
+UID:006deb8b-b0af-4e07-bf14-c415da2585ac@006d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+DESCRIPTION:📢LIVE情報‼️\n\n2026年7月2日(木)\n『NEW AGE HEROS』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷CLUB QUATTRO\n◼︎OPEN / START 15:30 / 16:00\n\n🎤18:05-18:30\n📸19:00-20:00\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/newageheros0702\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2986364616882172689
+SUMMARY:『NEW AGE HEROS』
+UID:9a5cdf30-6557-46a9-b74e-09d08c08500c@9a5c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358162747535920
+SUMMARY:LIVE予定(遠征)
+UID:4e878848-b62a-4e5b-9a45-944f0023a545@4e87.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　🚨RADJAM大作戦出陣🚨\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n👑Maison de Queen👑出演決定‼️\n\n7月18日(土)\n@Zepp\n Nagoya \, DIAMOND HALL \, ReNY limited\nサーキットイベント\n\nRAD LIVE×GMG pre\n『RAD JAM大作戦』\n\n📍Diamond Hall\n🎤13:30〜13:50\n📸14:00〜15:10 A\n\n📍Zepp Nagoya\n🎤16:40〜17:05\n📸17:15〜18:35 D\n\nチケット販売はこちら\n🎫 : https://ticketdive.com/event/radjamdaisakusen\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3010246883949851139
+SUMMARY:『RAD JAM大作戦』
+UID:21e8e3e0-7f2a-49da-b782-c9ee20919453@21e8.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月14日(水)\n『may in film 2nd ANNIVERSARY EVENT\n『超mayday』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 恵比寿LIQUIDROOM\n◼︎OPEN / START 16:15 / 16:45\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/mayday1014\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061084145725649740
+SUMMARY:『may in film 2nd ANNIVERSARY EVENT 『超mayday』
+UID:9b3454be-8d17-4e65-a8a6-12236123e534@9b34.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DESCRIPTION:【👑 SPECIAL EVENT INFORMATION 👑】\n\n＼ コミックマーケット109にメゾクイが登場！ ／\n\nゲーム『ラストオリジン』のOST発売を記念して、Maison de Queenのスペシャルコラボ特典会の開催が決定しました！🎮✨\n\n年末はコミケでメゾクイに会いに来てください♡\n\n■ Maison de Queen 特典会 in C109\n\n📅 2026年12月30日(水)\n📍 東京ビッグサイト\n南3ホール ブースNo.2423\n「ラストオリジン」ブース\n\n【参加方法】\n「チェキ券付きOST」をご購入いただいた方が対象となります。\n\n⚠️ 先着80名様限定！\n\n※詳細なスケジュールは後日発表いたします。\n※実施内容は変更・中止となる場合がございます。\n\nゲームと音楽の世界が繋がるスペシャルコラボレーション！\n皆様のご来場を心よりお待ちしております👑\n\n#MaisondeQueen #メゾクイ\n#ラストオリジン #ラスオリ\n#C109 #コミケ109\n\nhttps://timetr.ee/p/maisondequeencalendar/3073867139314004660
+SUMMARY:コミックマーケット109
+UID:cc7a97a0-ea7d-4f9a-972d-553bedeaa171@cc7a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359688115237743
+SUMMARY:LIVE予定
+UID:69f0bc27-b550-4623-97e0-5843fcc9b803@69f0.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年12月31日(木)\n『GIRLS BOX VOL.298 -2026FINAL-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 品川インターシティホール\n◼︎OPEN / START 09:00/ 09:30\n\n🎤17:05〜17:25\n📸17:50〜19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/GIRLSBOX_2026FINAL\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3130621971789688843
+SUMMARY:『GIRLS BOX VOL.298 -2026FINAL-』
+UID:9315a322-5570-4a69-b338-0b8edd25d8b7@9315.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月13日(日)\n『new story』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 BLAZE GOTANDA\n◼︎OPEN / START 9:45/10:00\n\n🎤16:20〜16:45\n📸17:05〜18:25 (D)\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttp://livepocket.jp/e/ns_1213\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866524873633829
+SUMMARY:『new story』
+UID:26655fdf-3acb-4730-8c63-5e0c5d731088@2665.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359185042026680
+SUMMARY:LIVE予定
+UID:63cb3272-6293-43f8-a2bb-93b98e8d7046@63cb.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n　🎃ハロウィン主催対バンTT解禁🎃\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年10月27日(火)に\nMaison de Queen主催対バン「MAKE THE QUEEN HAPPY HALLOWEEN」開催決定‼️🔥\n\n⠀/／\n📢この日のメゾクイは仮装して特典会に参加、、、！？\n\\＼\n\nお菓子くれなきゃぶち上げちゃうぞ⚡️\nお楽しみに！！！！\n\n📸19:15〜20:45 L4 (⚠️前特典会)\n🎤21:15〜21:50\n\n🎟️チケット販売中\nticketdive.com/event/20261027…\n\n#MaisondeQueen \n#MDQ \n#MTQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061087614482166735
+SUMMARY:「MAKE THE QUEEN HAPPY HALLOWEEN」
+UID:48cfa750-2d3a-4a3d-8e69-5a4ec2218aad@48cf.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月27日(日)\n『 Girl’bomb!! 〜秋の大収穫祭〜』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Zepp Haneda\n◼︎OPEN / START 10:30 / 11:00\n\n🎤14:30-14:55\n📸15:00-16:00  (B)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/5xl0eDCYckRVl50p2HsF\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3036423986017644894
+SUMMARY:『 Girl’bomb!! 〜秋の大収穫祭〜』
+UID:bdf786a0-a7ba-4fac-8b07-ee0f11fc6578@bdf7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+DESCRIPTION:📢LIVE＆TT解禁‼️🐮\n\n2026年8月8日(土)\n『MINI 北海道アイドル紀行 vol.42』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Sound lab mole\n◼︎OPEN / START 10:20 / 10:40\n\n🎤 12:00〜12:20\n📸 12:20〜13:40\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\nhttps://t-dv.com/hntD4ZFqU6j8q97xFUp4\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3025485868737409283
+SUMMARY:MINI北海道アイドル紀行
+UID:df2bcc79-7752-4922-9bad-034da7c2cf76@df2b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+DESCRIPTION:/／ 📢FC限定イベント開催🍖🔥 \\＼\n\nMaison de Queen ファンクラブ会員限定のファンイベント開催決定！✨\nメンバーと一緒にBBQ楽しみましょう🍖\n\n『Maison de Queen夏のファンクラブBBQ』\n会場：都内近郊　※当選者の方にのみお伝えいたします。\n日付：2026/8/1 (土)\n時間：OPEN 12：50 / START 13：00\n料金：12\,000円\n\n🎟️チケット＆FC入会詳細はこちらから\nhttps://maisondequeen.com/news/public/_/gr8wwqudtxucjclr.html\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3016057689773880198
+SUMMARY:『Maison de Queen夏のファンクラブBBQ』
+UID:575369e8-0461-496c-9145-ed8fb8da5b70@5753.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n🚨TOKYO CALLING 2026 出演決定🚨\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\nこの度Maison de QueenはTOKYO CALLING 2026 の出演が決定いたしました！🔥🔥\n\n初出場となるMaison de Queen全力で盛り上げます！\n是非ご来場お待ちしております！！！！！\n\n◾️2026年9月26日(土)\n📍新宿会場 METAMORPHOSE コラボステージ\n\n🎟️チケット販売は～8/16(日)23:59まで\nhttps://eplus.jp/tkc26/\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3025560290630480114
+SUMMARY:TOKYO CALLING 2026
+UID:7493b3a2-46bd-46a8-8812-344a3016dde3@7493.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360037383319778
+SUMMARY:LIVE予定
+UID:047b844b-cd3a-4c67-b9c3-487e424edba6@047b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+DESCRIPTION:📢TT解禁！！！\n\nART SOUND presents\nSOUND GARDEN 2026\nART SOUND 15th Anniversary\n\n✨ Maison de Queen ✨\n出演させていただきます👑\n\nなんと‼️28日は…\n名古屋公演では初の\nバンドセットの出演となります🎶\n\nそして、この日\nビックサプライズの予感…⁉️\n\nこのレアな機会を見逃すな‼️👀\n\n11月28日(土)\n📍NAGOYA ReNy limited\n🎤13:10-13:40 (バンドセット🎸)\n📸14:10-16:10 (リファレンス会議室904B)\n\n11月29日(日)\n📍Zephyr  HALL\n🎤11:50-12:20 \n📸12:50-14:50 (ナカトウ丸の内ビル 2F A)\n\n🎫2daysチケット\n¥11\,500(2D代込み)\n🎫1dayチケット(各日)\n¥6\,500(1D代込み)\n\nhttps://livepocket.jp/e/soundgarden2026\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/3061091049952686649
+SUMMARY:ART SOUND presents SOUND GARDEN 2026 ART SOUND 15th Anniversary
+UID:45b33a61-b8eb-4ac9-baa9-09dde7eca333@45b3.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+DESCRIPTION:📢TT解禁‼️\n\n2026年10月24日(土)/25日(日)\n「東北アイドル初期衝動 前夜祭」\n「東北アイドル初期衝動」\n👑Maison de Queen👑出演決定‼️\n\n2026年10月24日(土)\n「東北アイドル初期衝動 前夜祭」\n\n📍 デジタルアーツ仙台ライブシアター\n🎤12:45-13:10\n📸13:20-14:20 (デジタルアーツ仙台菅原学園5F 503)\n\n📍 NIGHT CLUB 101\n🎤19:15-19:40\n📸20:00-21:00 (エルパーク仙台セミナーホール)\n\n2026年10月25日(日)\n「東北アイドル初期衝動」\n\n📍NIGHT CLUB 101\n🎤14:10-14:35\n📸15:10-16:10 (エルパーク仙台スタジオホール A)\n\n📍 デジタルアーツ仙台ライブシアター\n🎤17:25-17:50\n📸18:10-19:10 (エルパーク仙台スタジオホール A)\n\n\n◼︎OPEN / START TBA / TBA\n🎁 指名入場でLINEポイント1pt\n\nチケット※8月8日(土)正午販売開始\n前夜祭 一般 4\,500円、VIP 7\,500円\n本祭 一般 5\,500円、VIP 8\,500円\n2DAYS一般8\,000円、2DAYS VIP14\,000円\n※すべて1D込価格\n\n🎟️チケット販売はこちらから\nhttps://buzz-ticket.com/e/tohoku-idol-first-spark\n\n📱公式LINEのご登録はこちら\nhttp://lin.ee/jRyYGvY\n#MaisondeQueen\n\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061087412836806709
+SUMMARY:「東北アイドル初期衝動 前夜祭」 「東北アイドル初期衝動」
+UID:22a21cef-f1b6-48ab-b31a-f9ea9b2e987b@22a2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DESCRIPTION:🩷🎀━━━━\n♡高須賀友香生誕祭開催♡\n　　　　　　━━━━🎀🩷\n\nこの度12月10日(木)に高須賀友香生誕祭\n『ともカツ！〜トモカﾁｬﾝのPrettyアイドルカツドウ！』の開催が決定♡\n\nたくさんのPrettyなお祝い待ってます💫\n\n📍 CHESEA HOTEL\n◼︎OPEN 18:30/ START 19:00\n◼︎前物販(ともかのみ)16:30〜\n\n🎫先行抽選は本日21:00より開始！\nhttps://t-dv.com/tomokatsu2026\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3073866472562274989
+SUMMARY:『ともカツ！〜トモカﾁｬﾝのPrettyアイドルカツドウ！』
+UID:12ad7575-2ea2-4a9f-ac44-975ed6c4124c@12ad.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122588623253970
+SUMMARY:アジアツアー「scenario」
+UID:464933c7-14ee-4ca6-9154-e72ea9463b0e@4649.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061084031984513145
+SUMMARY:🇰🇷LIVE予定
+UID:3465112c-97cf-47a4-b43e-e08300cc2fa6@3465.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月13日(日)\n『さとりモンスター✖Maison de Queen\n『Maison de Monster』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍Spotfiy O-CREST\n◼︎OPEN / START 18:00 / 18:30\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/maisondemonster\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n#さとモン\n#シモキタ\n\nhttps://timetr.ee/p/maisondequeencalendar/3021058373799817504
+SUMMARY:『さとりモンスター✖Maison de Queen 『Maison de Monster』』
+UID:598c40ff-399a-43ce-843d-ef724b58ddb5@598c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3124095054676668623
+SUMMARY:LIVE予定
+UID:dc44336e-c4f4-4c15-816f-2485a0cf1a8a@dc44.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+DESCRIPTION:⚔️🔥特典会TT情報🔥⚔️\n\n2026年8月10日(月)\nNEO JAPONISM主催フェス\n『NEO KASSEN 2026』\n\n👑Maison de Queen👑出演決定‼️\nNEO JAPONISMさんお呼びいただきありがとうございます⚔️\n\n📍MIDORI STAGE (WOMB LIVE)\n◼︎OPEN / START 11:00 / 11:55\n\n🎤18:00〜18:25\n📸18:40〜19:40 (WOMB 4F-15)\n\n🎁 指名入場でLINEポイント1pt➕写メ券orメゾクイガラガラ一回無料🔥\n📱公式LINEのご登録はこちら\nlin.ee/jRyYGvY\n\n🎫チケット販売はこちらから\nneojaponism.com/neokassen/2026\n\n✅詳細✅\nneojaponism.com/neokassen/2026\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121600663335131
+SUMMARY:『NEO KASSEN 2026』
+UID:da3c4ab2-3b86-46d0-9a60-583b8eb4c588@da3c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360299200163862
+SUMMARY:LIVE予定
+UID:85a1f5c1-4d0c-46b5-95c2-27c5e2f4672c@85a1.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+DESCRIPTION:🔥⚡ 【EverLand 後夜祭 開催決定!!】 ⚡🔥\n韓国から、日本へ。\nあの熱狂は、まだ終わらない。\n韓国ガールズバンド Rolling Quartz をヘッドライナーに迎え、国境もジャンルも超えたロックの祭典、EverLand 後夜祭を開催！\nMaison de Queenをはじめ、強烈な個性を放つアーティストたちが集結。\nこの日限りの熱狂を、フロア全員で創り上げよう。\n音楽に国境はない。\n日韓のロックシーンが交差する夜。\nその衝撃を、全身で体感せよ。\n━━━━━━━━━━━━━━\n⚡ EverLand MUSIC FESTIVAL 後夜祭 ⚡\n📅 2026.11.17（火）\n📍 高田馬場 CLUB PHASE\n⏰ OPEN 17:00 / START 17:30\n🔥 出演アーティスト\n🇰🇷 HEADLINER\nRolling Quartz\n🇯🇵\nMaison de Queen\nジエメイ\nQuubi\n🎫 TICKET\nhttps://ticketdive.com/event/20261117phase\n\n\n前方：¥6\,000\n一般：¥3\,000\n女性：¥2\,000\n当日：各券種＋¥1\,000\n※別途1ドリンク代\n━━━━━━━━━━━━━━\n🔥 本祭の興奮を、その先へ。\nEverLandが繋ぐ新たな音楽の可能性。\n最高の音楽と、最高の仲間と共に。\n11月17日、伝説の続きを。\n#EverLand #EverLand後夜祭 #メゾクイ\n#RollingQuartz #MaisondeQueen\n#ジエメイ #Quubi\n#日韓音楽交流 #RockFestival\nhttps://timetr.ee/p/maisondequeencalendar/3061090689066382307
+SUMMARY:⚡ EverLand MUSIC FESTIVAL 後夜祭 ⚡
+UID:fa909cac-2985-4c0e-a6e6-4f5d8a0e773c@fa90.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358543430955093
+SUMMARY:海外遠征
+UID:610414da-d1c7-4ce6-bdfb-022ab1b1b043@6104.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021057238057792241
 SUMMARY:comingsoon
-UID:c271d0b6-4cde-430c-ac3f-33ba43dcd054@c271.org
+UID:4665c7e9-7191-4822-8862-2b8d76c0c65b@4665.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3061090569704878408
+SUMMARY:LIVE予定
+UID:05972605-5798-4577-97d4-04b288d133b8@0597.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月2日(水)\n『浪漫主義的音楽論 vol.4』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ThunderSnakeATSUGI\n◼︎OPEN / START 18:30 / 19:00\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/539273\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866147075895699
+SUMMARY:『浪漫主義的音楽論 vol.4』
+UID:40802f6a-ae37-4efd-9928-b6098ae0edc6@4080.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+DESCRIPTION:/\n📢2027年最初のイベント解禁🧧✨\n\\\n\nなんと！Maison de Queen2027年一発目のイベントが決定いたしました！⚾️\n\n「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th\n「アイドル甲子園 in Spotify O-WEST」-DAY2- supported by My-th\n「アイドル甲子園 in Spotify O-nest」-DAY3- supported by My-th\n\n新年のアイ甲3days出演！！！！！！！！！\nめでたすぎる新年のお祝いをメゾクイと一緒にしましょう！🔥\n2027年のメゾクイもよろしくお願いいたします！！！！\n\n◾️2027年1月2日(土)\n◾️OPEN/START 9:30/10:00\n◾️「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th\n📍Spotify O-EAST\n🎫チケット販売は12/4(金)20:00から\n・優先エリア ¥10\,000 / 一般 ¥5\,000\nhttps://user.my-th.jp/tickets/event/EAST-0102\n\n◾️2027年1月3日(日)\n◾️OPEN/START 8:35/9:00\n◾️「アイドル甲子園 in Spotify O-WEST」-DAY2- supported by My-th\n📍Spotify O-WEST\n🎫チケット販売は12/4(金)21:00から\n・一般 ¥4\,000\n https://user.my-th.jp/tickets/event/WEST-0103\n\n◾️2027年1月4日(月)\n◾️OPEN/START 9:00/9:30\n◾️「アイドル甲子園 in Spotify O-nest」-DAY3- supported by My-th\n📍Spotify O-nest\n🎫チケット販売は12/4(金)22:00から\n・一般 ¥4\,000\n https://user.my-th.jp/tickets/event/nest-0104\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3112736161488875855
+SUMMARY:アイドル甲子園
+UID:615c6109-1293-4008-a551-8d7fc926e135@615c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+DESCRIPTION:⚡ SEOUL LIVE INFORMATION ⚡\n\n🇯🇵 MAISON DE QUEEN\nwith 4 KOREAN IDOL 🇰🇷\n\n📅 2026.10.11 SUN\n📍 신촌 일러스타스테이지\n（新村 イラスタステージ）\n\nOPEN 12:40\nSTART 13:00\n\n🎟 ADV・DOOR\n₩33\,000\n\n✦ LIVE TIMETABLE ✦\n\n13:00 - 13:20 CUSE HACKER\n@CUSEHACKER_OFCL\n\n13:20 - 13:40 YOiSHOi\n@YOiSHOi_OFCL\n\n13:40 - 14:00 A8Escape\n@A8Escape\n\n14:00 - 14:20 Mewro\n@Mewrofficial\n\n14:20 - 14:50 Maison de Queen\n@MaisondeQueen\n\n\n💫 特典会 / 특전회\n15:10 - 16:40\n\n━━━ 🎫 TICKET ━━━\n\nTICKET OPEN / 티켓 오픈\n2026.09.14 MON 18:00\n\n🔗 TICKET SITE\nhttps://bit.ly/4reoGWW\n\n🇯🇵 ━━━ MdQからの一言 ━━━\n\n韓国・SEOULで、\n4組のKOREAN IDOLと共にLIVE開催決定！🇰🇷🔥\n\n国境を越えて、音楽で繋がる最高の一日に。\n韓国のみんなにも、日本から来てくれるみんなにも、\nMAISON DE QUEENの今を全力で届けます。\n\nSEOULで一緒に熱い時間を作りましょう。\n会場で待ってます！⚡\n\n🇰🇷 ━━━ MdQ MESSAGE ━━━\n\n한국・SEOUL에서\n4팀의 KOREAN IDOL과 함께 LIVE 개최 결정! 🇰🇷🔥\n\n국경을 넘어 음악으로 하나 되는 최고의 하루.\n한국에서 기다려주시는 여러분에게도\,\n일본에서 함께 와주시는 여러분에게도\n지금의 MAISON DE QUEEN을 온 힘을 다해 보여드리겠습니다.\n\nSEOUL에서 함께 뜨거운 시간을 만들어요.\n공연장에서 기다리고 있을게요! ⚡\n\n#MaisondeQueen #メゾクイ #MDQ\n#SEOUL #KOREA\n\nhttps://timetr.ee/p/maisondequeencalendar/3061081251790107498
+SUMMARY:🇰🇷韓国遠征
+UID:e60ca33c-8454-44d4-9fd6-dadef688b798@e60c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+DESCRIPTION:◥◣🚨DERAX JAM出演決定！🚨◢◤\n\n👑Maison de Queen👑出演決定‼️\n\n2026年8月25日(火)26日(水)\n『DERAX JAM』\n◼︎OPEN / START TBA/TBA\n📍愛知県各所\n\nチケット出演日情報は後日解禁！\nお楽しみに！\n\n#MaisondeQueen\n#MDQ\n#メゾクイ \nhttps://timetr.ee/p/maisondequeencalendar/2982121832197304848
+SUMMARY:DERAX JAM
+UID:30df551d-167e-4e4e-9a63-9ee4f5d05c0d@30df.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年7月26日(日)\n『アイドル甲子園in KANDA SQUARE HALL」supported by My-th 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 KANDA SQUARE HALL\n◼︎OPEN / START 09:15 / 09:30\n\n🎤09:50-10:10\n📸10:30-11:50\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://user.my-th.jp/?redirect=/tickets/event/aikou_0726\n\n#MaisondeQueen\n#MDQ\n\n#メゾクイ\n#MaisondeQueen\n#MDQ\nhttps://timetr.ee/p/maisondequeencalendar/3010308385700492025
+SUMMARY:『アイドル甲子園in KANDA SQUARE HALL」supported by My-th 』
+UID:156fd46f-8780-485a-a202-95270081fae2@156f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+DESCRIPTION:📢LIVE情報‼️\n\n2026年8月21.22.23日\n『ドラゴンクイーンフェスティバル2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 国営木曽三川公園センター（岐阜県海津市海津町油島255-3）\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021056923266888410
+SUMMARY:『ドラゴンクイーンフェスティバル2026』
+UID:6e7649ae-46d8-406e-9576-125ccf752873@6e76.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月29日(火)\n『DAKENO IDOL VOL.03』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 代官山 SPACE ODD\n◼︎OPEN / START 17:30 / 18:00\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/dakeno3\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3036424187914662020
+SUMMARY:『DAKENO IDOL VOL.03』
+UID:965ea177-fa90-4ce9-a3f5-3567f1bef0df@965e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+DESCRIPTION:📢LIVE情報‼️\n\n2026年11月22日(日)\n『ともだちフェス2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎OPEN / START 13:30 / 14:00\n\n🎤20:15-20:40\n📸20:50-22:00 \n\n🎁 指名入場でLINEポイント1pt or 写メ券\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/tomodachifes2026\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090902288020217
+SUMMARY:『ともだちフェス2026』
+UID:f4ad26b8-a770-48d7-9e23-3aecaa13297e@f4ad.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月7日(水)\n『衛星とカラテアPresents\n「超 明星現象 2026」』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Shibuya LOVEZ / Spotify O-EAST / WOMBLIVE / Spotify O-nest / Spotify O-Crest / VIDENT / LIVE STAGE GUILTY / Studio Freedom / THE GAME / RING / CHELSEA HOTEL / Star lounge / TAKEOFF7 / CHIC HALL\n◼︎OPEN / START TBA / TBA\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/chomyojo_1007\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3030535531848970881
+SUMMARY:『衛星とカラテアPresents 「超 明星現象 2026」』
+UID:a66b319f-acb1-4985-b794-da2a34c8204c@a66b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359444510060937
+SUMMARY:LIVE予定
+UID:f4e33698-a6bf-44c2-9d60-fef8108c9ecf@f4e3.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月31日(土)\n『 Girl’sBomb!!  - Halloween🎃special - 』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Spotify O-EAST\n◼︎OPEN / START 11:00 / 11:30\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/GB_HalloweenSP\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061088065311125516
+SUMMARY:『 Girl’sBomb!!  - Halloween🎃special - 』
+UID:d904814d-0eb7-4b85-a849-82e0f51f16af@d904.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年7月23日(木)\n『RADIO! READY GO!』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 東京カルチャーカルチャー\n【1部】公開収録\n◼︎OPEN / START 15:30 / 16:00\n📻 16:00-16:20\n\n【2部】LIVE\n◼︎OPEN / START 18:30 / 19:00\n\n🎤 19:05-19:30\n📸 終演後\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n\n🎟️チケット販売\n https://tiget.net/events/497457\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121119132070530
+SUMMARY:『RADIO! READY GO!』
+UID:a1e7281c-9dae-47bd-9b67-16bcf135ade7@a1e7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+DESCRIPTION:📢TT情報‼️\n\n2026年10月17日(土)\n『GIGA•GIGA SONIC』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 ＠幕張メッセ国際展示場ホール7-8\n◼︎OPEN / START TBA\n\n👗GIGA･GIGA SONIC × MIN costumeランウェイ\nぁぃぁぃ出演！！💙\n📍ギガギガステージ\n👗16:20～16:35\n\n🎤18:15-18:40\n📸19:00-20:00 (7)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケットはこちらから\ntiget.net/events/522619\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061086630892712190
+SUMMARY:『GIGA•GIGA SONIC』
+UID:4c507e1b-59ec-48c3-b942-241c395f04ab@4c50.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+DESCRIPTION:9.22「後夜祭 Ver.2」＠ namco TOKYO \n🎫チケット\nhttps://livepocket.jp/e/76fgb\nhttps://timetr.ee/p/maisondequeencalendar/3050107075289854506
+SUMMARY:9.22「後夜祭 Ver.2」
+UID:faaade96-9a97-4360-95aa-e5b08d86dc10@faaa.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358274383131459
+SUMMARY:LIVE予定
+UID:35f6e470-122c-42c0-93a0-cfa8217b8482@35f6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+DESCRIPTION:🔥🔥 情報解禁！！ 🔥🔥\n👑EverLand MUSIC FESTIVAL👑\n⚡ ALL FULL BAND ⚡\n🇰🇷 韓国からRolling Quartz、来日決定！！\n韓国のガールズロックシーンを牽引する5人組ガールズバンド「Rolling Quartz」が、EverLandのヘッドライナーとして日本に降臨！\nそして、迎え撃つ日本の豪華アーティストたち。\n今回は、出演グループがフルバンドセットで集結！\n生演奏だからこそ生まれる圧倒的な音圧、ステージを震わせる熱量、そして国境を越えて響き合うロック。\nアイドルとバンドの境界線をぶち壊す。\nこの日、WWW Xを日韓ガールズロックの熱狂で埋め尽くす。\n**11月16日、東京・渋谷。\n音楽の力で、最高の景色を。**\n━━━━━━━━━━━━━━\n🎸 EverLand MUSIC FESTIVAL\n⚡ ALL FULL BAND\n📅 2026年11月16日（月）\n📍 SHIBUYA WWW X\n⏰ OPEN 16:45 / START 17:15\n【出演アーティスト】\n👑 HEADLINER 🇰🇷\nRolling Quartz\n\n🔥 JAPAN ACTS\nMaison de Queen【BAND SET】\nLADYBABY【BAND SET】\n魔法少女になり隊【BAND】\nバンドじゃないもん！MAXX NAKAYOSHI【BAND SET】\nジエメイ【BAND SET】\n━━━━━━━━━━━━━━\n🎫 ticket\nhttps://ticketdive.com/event/20261116shibuya\n\n前方チケット：¥8\,000\n一般チケット：¥6\,000\n当日券：各券種 ＋¥1\,000\n※別途1ドリンク代\n\nチケット販売スケジュール\n\n先行抽選受付 9/28（月）20:00〜10/4（日）23:59抽選日 10/5（月）12:00\n一般販売 10/5（月）20:00〜11/15（日）23:59\n※一般販売の終了日時は、公演前日の23:59として記載しています。正式な販売ページの日時をご確認ください。\n━━━━━━━━━━━━━━\n**NO BORDERS. NO LIMITS.\nALL FULL BAND.**\n11月16日、WWW Xで会おう。\n\n主催：EverBlue Entertainment\n#EverLand #RollingQuartz #MaisondeQueen #LADYBABY #魔法少女になり隊 #バンもん #ジエメイ #ALLFULLBAND\nhttps://timetr.ee/p/maisondequeencalendar/3061090628383192054
+SUMMARY:👑EverLand MUSIC FESTIVAL👑
+UID:4471096a-181a-4698-95b7-142f579c0e29@4471.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+DESCRIPTION:🎄🥐【クリスマス特別企画 開催決定】🥐🎄\n\nMaison de Queen Presents\n\n『もいちゃんのスペシャルぼったくりパン屋』\nBLACK CHRISTMAS BAKERY PARTY 2026\n\nメゾクイが1日限定のパン屋さんをOPEN！🍞\n\n🎅 12月6日(日)\n📍 PUZZLE 浅草橋\n⏰ 12:30〜17:00\n\n🎟 一般 ¥5\,000\n👑 VIP ¥12\,000（限定20-30名予定）\n\n🥐 もいちゃん手作り限定パン\n👥「他のメンバーも制作協力」\n❤️ 推しメンとパン装飾体験（VIP限定）\n🎁 クリスマスプレゼント抽選会\n📸 クリスマス衣装特典会\n🎄 限定ブロマイドプレゼント\n\nさらにVIPには豪華限定特典も！\n\nライブとは違う、メゾクイとの特別なクリスマスをお届けします🎅\n\n2026/12/6日夜🌉\nパン作り生配信予定🗓️\n\n🎫 チケットはこちら\n本日20:00に先着券売開始\n【販売URL】\nhttps://t-dv.com/maisondequeenfanevent\n\n#MaisondeQueen #メゾクイ #MDQ\nhttps://timetr.ee/p/maisondequeencalendar/3073866407642837853
+SUMMARY:『もいちゃんのスペシャルぼったくりパン屋』 BLACK CHRISTMAS BAKERY PARTY 2026
+UID:d73e5fd9-8570-4cac-8709-80e8584c65d9@d73e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982119455813710259
+SUMMARY:アジアツアー「scenario」
+UID:0625b4c2-e27e-4754-b5b2-cb95229eecd4@0625.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+DESCRIPTION:📢TT解禁‼️\n\n2026年8月30日(日)\n『IDO-LIVE!! at Music Club JANUS』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Music Club JANUS\n◼︎OPEN / START 11:00 / 11:30\n\n🎤14:15-14:50\n📸15:05-16:20 (B)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://eplus.jp/IDOLIVE\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982123175741928400
+SUMMARY:『IDO-LIVE!! at Music Club JANUS』
+UID:df0ddc19-47b8-446a-9017-d096f1666eb8@df0d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358620765533171
+SUMMARY:LIVE予定
+UID:b2eeae3a-22b1-4abc-b912-ab0f632f3763@b2ee.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+DESCRIPTION:⠀/／\n📢TT解禁🎃🎉\n\\＼\n\n10月30日(金)に開催される『 IDOL HALLOWEEN JAPAN 2026 Supported by Malymoon』にMaison de Queenの出演が決定いたしました👑\n\n特典会ではこの日限定のコスプレもしちゃいます💫普段とは違うメゾクイを是非見に来てください！\n\n🎫チケット好評発売中\nt-dv.com/IHJ2026 \n\n🎪開催日：10/30(金)-10/31(土)-11/1（日) \n🎪会場：埼玉スタジアム2002 野外特設ステージ  \n\n🎤 15:00〜15:20 (SPIDER STAGE)\n📸 15:40〜16:50 (17)\n\n🎃特典会はこの日限定のコスプレ✨\n\n公式HP：idolhalloweenjapan.com\n\n #IHJ2026 #アイドルハロウィンジャパン\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3081338637133983841
+SUMMARY:『 IDOL HALLOWEEN JAPAN 2026 Supported by Malymoon』
+UID:a0e83d74-6856-41d3-9e72-1d8bef74e859@a0e8.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359575548506276
+SUMMARY:LIVE予定
+UID:49ef6c08-54e7-4e23-ba96-865822c50b75@49ef.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120360165393477781
+SUMMARY:LIVE予定
+UID:14777e10-07c7-44ee-a712-02a17e02d08d@1477.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+DESCRIPTION:🍂◤◢◤◢◤◢◤◢◤◢◤◢◤◢🍂\n　\nTIF学園 「学園祭2026 秋」出演決定！\n　\n🍂◤◢◤◢◤◢◤◢◤◢◤◢◤◢🍂\n\n2026年11月14日(土)\n『TIF学園 「学園祭2026 秋』\n\n👑Maison de Queen👑出演決定‼️\n初出場となるTIF学園 「学園祭2026 秋」！\nメゾクイ指名入場特典でサインチェキ券1枚プレゼント！\nたくさんのご来場お待ちしております！\n\n📍  ベルサール渋谷ガーデン\n◼︎OPEN / START 9:30 / 10:00\n\n🎁 指名入場でLINEポイント1pt＋サインチェキ券\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketvillage.jp/events/13884\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073343015957213996
+SUMMARY:TIF学園 「学園祭2026 秋」
+UID:7a1b06e2-6bbe-438b-9abe-b2d2b480331a@7a1b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021057576940778351
+SUMMARY:comingsoon
+UID:9aa87a39-41b8-494e-97ef-abd3240398d2@9aa8.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月25日(金)\n『Oshi Fes in IKEBUKURO Christmas Night』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 池袋西口公園\n◼OPEN / START 13:00 / 13:15\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売　12/1(火)22時〜12/3(木)24時\n🎫 https://tiget.net/events/539782\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866858547294448
+SUMMARY:『Oshi Fes in IKEBUKURO Christmas Night』
+UID:2471f238-c305-4778-9b1e-f389876fa351@2471.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+DESCRIPTION:📢LIVE情報&TT公開‼️\n\n2026年7月29日(水)\n『IDOL “NEW AGE”FEVER EVER』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿LOFT\n◼︎ OPEN / START 17:00 / 17:30\n\n🎤 20:30〜20:55\n📸 21:00〜22:00\n\n\n🎟️チケット販売はコチラから\nhttps://ticketdive.com/event/idolnewagefeverever729\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121379531240378
+SUMMARY:『IDOL “NEW AGE”FEVER EVER』
+UID:2ab9f5ab-ddf4-493b-9435-2f05bfe282e9@2ab9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+DESCRIPTION:📢LIVE情報解禁‼️\n\n2026年11月23日(月祝)\n『吉祥寺WARP＆SHUFFLE\n武蔵野音楽祭 20th ANNIVERSARY\nMUSASHINO IDOL RIOT JAM』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 SHUFFLE\n◼︎OPEN / START 11:30 / 12:00\n\n🎤13:05-13:35\n📸13:45-14:45 (eos basement)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/531129\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061090949356499791
+SUMMARY:『吉祥寺WARP＆SHUFFLE 武蔵野音楽祭 20th ANNIVERSARY MUSASHINO IDOL RIOT JAM』
+UID:e55c4bad-3f23-4e72-93bc-ceac35e4cb16@e55c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122869356409304
+SUMMARY:アジアツアー「scenario」
+UID:4410918f-511b-4142-a374-d7f46e128d54@4410.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+DESCRIPTION:📢LIVE情報‼️\n\n2026年9月14日(月)\n『GIRLS BOX VOL.295』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 新宿ReNY\n◼︎OPEN / START 13:30 / 13:50\n\n🎤19:50-20:20\n📸20:55-21:55 (終演後)\n\n🎟️チケット\nhttps://t-dv.com/GuN25JLIIqVhNBeuFi5A\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3021058455320309790
+SUMMARY:『GIRLS BOX VOL.295』
+UID:df17b473-ade9-4901-8fd9-f180f32615be@df17.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3021055974230110476
+SUMMARY:アジアツアー「scenario」
+UID:1d0b1150-bdca-44a7-8ffb-efd5ad4d0c45@1d0b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+DESCRIPTION:📢LIVE情報‼️\n\n2026年7月26日(日)\n『Oshi Fes in IKEBUKURO Girls ver』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 池袋西口公園野外劇場\n◼︎OPEN / START 13:30 / 13:55\n\n🎤16:25-16:50\n📸17:00-18:20 (早めに終了する場合がございます)\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/499115\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120467320452072
+SUMMARY:『Oshi Fes in IKEBUKURO Girls ver』
+UID:ae0d5b88-37b9-4fb2-9aa6-a6b76bbfbe72@ae0d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358780635623983
+SUMMARY:LIVE予定
+UID:b4b2ea6a-395d-43fd-b09a-93ab30a5b197@b4b2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DESCRIPTION:🚨⚠️ 【緊急開催決定】 ⚠️🚨\n\n🔥 IDOL KINGDOM NAGOYA 11.30 🔥\n\n名古屋に激震が走る――。\n\nアイドル界の常識をぶち壊せ。\n\nジャンルの壁を越え、最強のアーティストたちが名古屋に集結！！\n\nさらに今回は、中国から「Misology」が参戦決定！🇨🇳\n\nそして、Maison de Queenをはじめ、個性と実力を兼ね備えた豪華ラインナップが一堂に集結！\n\n⚡ 一般後方エリア入場無料！！ ⚡\n\nこの日、この場所でしか味わえない熱狂。\n11月30日、名古屋を揺らす準備はできているか？\n\n━━━━━━━━━━━━━━\n\n👑 IDOL KINGDOM NAGOYA\n\n📅 2026年11月30日（月）\n\n📍 NAGOYA ReNY limited\n\n⏰ OPEN 15:00 / START 15:25\n\n🎫 チケット情報\n・最前方：¥4\,000\n・一般前半：¥2\,000\n・一般後半：FREE🔥\n・当日券：各券種＋¥1\,000\n※ドリンク代別途必要\n\nURL\nhttps://t-dv.com/1130nagoya\n先行抽選:\n2026年11⽉13⽇(⾦) 20:00 〜 \n2026年11⽉20⽇(⾦) 23:59\n\n⚔️ 出演アーティスト\n\nMaison de Queen / Misology（China）/ ぜろから☆すた→と / MAGMAZ / Y∀KIN / CosmoLay / HANIBANI / PLYDE / GLIM of GRAND / めっ！ / NO♡AF\n\n━━━━━━━━━━━━━━\n\n🔥 緊急開催だからこそ実現した、異色の豪華共演。\n\n11.30、名古屋が熱狂の王国になる。\n\n全員、現場で会おう。\n\n#IDOLKINGDOM #IDOLKINGDOMNAGOYA #MaisonDeQueen #メゾクイ #名古屋ライブ #アイドルフェス #ロックアイドル\nhttps://timetr.ee/p/maisondequeencalendar/3061091157050045108
+SUMMARY:DOL KINGDOM NAGOYA 11.30
+UID:eeb25a50-796a-447d-b17a-d273f126c342@eeb2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359070327812716
+SUMMARY:LIVE予定
+UID:6cd9d5c3-16a6-4f56-b480-9b402596c3a1@6cd9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n🎸バンドセット主催対バンTT情報🎸\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n2026年7月21日(火)に\nMaison de Queen主催対バン「MAKE THE QUEEN」開催決定‼️🔥\n\n⠀/／\n📢衝撃のバンドセットでの対バン公演⚡️\n\n\\＼\nMaison de Queen、ジエメイさん、Quubiさんはバンドセットでの出演🔥🔥🔥🔥\n7月1番の平日にする事をお約束します。\n\n📸 18:10-19:10 (前特典会)\n🎤 19:30-20:10\n📸 21:10-22:00(終演後にもございます！ )\n\n🎟️チケットはこちらから\nhttps://t-dv.com/MAKE_THE_QUEEN_VOL7\n\n#MaisondeQueen\n#MDQ\n\n#MTQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120250047115961
+SUMMARY:「MAKE THE QUEEN」🎸
+UID:257e3cd5-5a56-47d1-ae3b-d8d92140b2b8@257e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+DESCRIPTION:📢LIVE情報‼️\n\n2026年10月17日(土)\n『new story』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Braze gotanda\n◼︎OPEN / START 10:45 / 11:00\n\n🎤12:15-12:40\n📸13:00-14:20 (D)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://livepocket.jp/e/ns1017b\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\n\nhttps://timetr.ee/p/maisondequeencalendar/3061073551710663544
+SUMMARY:『new story』
+UID:476545e5-03cf-48b2-82ab-7c560aeeef8b@4765.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+DESCRIPTION:📢LIVE情報‼️\n\n2026年7月26日(日)\n『SELENE SUMMER FES」-DAY2』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 白金高輪SELENE B2\n◼︎OPEN / START  09:45 / 10:00\n\n🎤18:30-18:50\n📸19:30-20:50\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://livepocket.jp/e/ssf_0802\n\n#MaisondeQueen\n#MDQ\n#メゾクイ **\nhttps://timetr.ee/p/maisondequeencalendar/3016056646491091027
+SUMMARY:『SELENE SUMMER FES」-DAY2』
+UID:dfc1b84c-455c-489f-a5e2-1ff470454121@dfc1.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+DESCRIPTION:👑 Maison de Queen 出演決定 👑\n\n🔥 メゾクイ、渋谷LOVEZに参戦。 🔥\n\n10/8(木)開催\n「アイドル甲子園 in Shibuya LOVEZ」supported by My-th\nMaison de Queenの出演が決定しました！\n\n数々のアイドルが集結する「アイドル甲子園」。\n\n「Maison de Queenにしかできないライブを、全力で魅せます。」\n\nそして今回――\nメゾクイとして初の「チェキ入場特典」実施決定‼️ 📸✨\n\n🎁 ご新規様特典：チェキ券\n🎁 入場特典：サインチェキ券\n\nいつも来てくれるみんなにも、\n初めてMaison de Queenを観てくれるあなたにも。\nこの日だけの特典と、最高のライブを。\n\n📅 2026.10.08 THU\n⏰ OPEN 11:00 / START 12:00\n📍 Shibuya LOVEZ\n\n🎫 チケット先着販売\n9/18(金) 20:00 ～ 10/8(木) 10:59\nhttps://user.my-th.jp/tickets/event/aikou_1008\n\n※再入場可／再入場時ドリンク代なし\n\nメゾクイと一緒に、アイドル甲子園を熱くしよう。\n10月8日、渋谷で待ってます。👑🔥\n\n#メゾクイ #MDQ #MaisondeQueen\n\nhttps://timetr.ee/p/maisondequeencalendar/3061079017308205250
+SUMMARY:「アイドル甲子園 in Shibuya LOVEZ」supported by My-th
+UID:2b35aa6b-90d2-4df6-8920-5d9d9f6f2b2b@2b35.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+DESCRIPTION:💥 TIME TABLE解禁 💥\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣\n2026.10.03 SAT.\n「MEGA★ROCKS 2026」\n＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n👑 Maison de Queen 出演決定！\n\n⏰ 16:00〜\n📍 Space Zero\n\n仙台の街を舞台にしたサーキットフェス\nMEGA★ROCKS 2026へ。\n\nMaison de Queen、16:00からSpace Zeroを揺らします。\nこの日、この場所でしか生まれない熱を一緒に作りましょう🔥\n\n🎫 一般発売中\n販売期間：10/2(金) 23:59まで\n\n🔗 詳細・チケット\nMEGA★ROCKS 2026 公式サイト⁠\n\nタイムテーブルをチェックして、\n10/3は仙台・Space Zeroへ。\n\n拡散もよろしくお願いします🤝🔥\n\n#MaisondeQueen #メゾクイ\n#megarocks2026 #MEGAROCKS #仙台\nhttps://timetr.ee/p/maisondequeencalendar/3061078044472947288
+SUMMARY:「MEGA★ROCKS 2026」
+UID:bc2ab3f9-17f4-4d45-a1c3-dab9c83627a5@bc2a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+DESCRIPTION:◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　　\n🎄激アツすぎクリスマスがやってくる🎄\n　\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026年12月24日(木)に\nMaison de Queen主催対バン「IDOL KINGDOM Christmas」開催決定‼️🎅🏻✨\n\n⠀/／\n📢超超超豪華メンツがクリスマスイブのクワトロに参戦❗️❗️❗️❗️❗️\n\\＼\n\nメゾクイはこの日限定のコスプレで特典会に参戦💫Maison de Queenからの最大のクリスマスプレゼントを受け取ってくださいね！\n\n🎟️チケット抽選受付は本日より！\nhttps://t-dv.com/1224Christmas\n\n#IDOLKINGDOM\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3108017363145896265
+SUMMARY:「IDOL KINGDOM Christmas」
+UID:e92f2c15-48fe-4560-89c6-39f43f25a4b2@e92f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+DESCRIPTION:📢LIVE情報‼️\n\n2026年11月19日(木)\n『HATENO 1st Anniversary LIVE "THE FIRST KEY"』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 duo MUSIC EXCHANGE\n◼︎OPEN / START 15:50 / 16:35\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/hateno-1st\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3051850060880851866
+SUMMARY:『HATENO 1st Anniversary LIVE "THE FIRST KEY"』
+UID:8d3ed477-6448-4559-be02-97faa1482b9c@8d3e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+DESCRIPTION:📢LIVE＆TT解禁‼️\n\n2026年11月27日(金)\n『COMRIZED presents\n#レベルフォーマン vol.221』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 NAGOYA ReNY limited\n◼︎OPEN / START 11:30/12:00\n\n🎤17:35-18:00\n📸21:15-22:30\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://tiget.net/events/534697\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3061091001760133345
+SUMMARY:『COMRIZED presents #レベルフォーマン vol.221』
+UID:0d3ebe80-59ae-4420-a603-14e5177b4b7b@0d3e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120358392888996349
+SUMMARY:LIVE予定
+UID:c8d65e57-f5db-4066-bc62-2032672ffa8c@c8d6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+DESCRIPTION:◥◣📢 メゾクイinformation 📢◢◤\n\n⠀/／\nリリイベ追加情報解禁💿\n\\＼\nMajor 1st EP 「ORIGIN」発売を記念して\n全国のショッピングモールなどでリリースイベントを開催いたします🎊\n\n各会場によってレギュレーションや注意事項ございますので、\n今一度ご確認の程、よろしくお願いいたします！\n\n・2026年8月22日(土)\n📍テラスモール松戸 (千葉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/trnu38wjkx1f4ewb.html\n\n・2026年8月29日(土)\n📍あべのキューズモール (大阪府)\n▼詳細\nhttps://maisondequeen.com/news/public/_/tnueqw7b2vhthhxu.html\n\n・2026年9月5日(土)\n📍ステラタウン大宮 (埼玉県)\n▼詳細\nhttps://maisondequeen.com/news/public/_/kdkfxwdquw5cyize.html\n\n※特典会レギュレーション等、各店舗によって異なりますので予めご確認の上ご参加ください。\n\nお楽しみに✨\n\n#MaisondeQueen #メゾクイ #MDQ\n#MoooDRecords\nhttps://timetr.ee/p/maisondequeencalendar/3021056417542878079
+SUMMARY:リリイベテラスモール松戸 (千葉県)
+UID:ec907aa2-8a8a-4a9a-a152-7234f5049400@ec90.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+DESCRIPTION:📢LIVE情報‼️\n\n2026年7月25日＆26日(土)\n『GMOアリーナさいたま けやきひろば音楽祭 × #HNGSONIC2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 アリーナ施設内3会場\nけやきひろば野外ステージ\nアリーナ前特設野外ステージ\nTOIROステージ\n◼︎OPEN / START 09:30 / 10:00\n\n🎁 指名入場でLINEポイント1pt or写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売は後日\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982120388408815825
+SUMMARY:『GMOアリーナさいたま けやきひろば音楽祭 × #HNGSONIC2026』
+UID:53afa5ed-8dda-41b6-9d9d-39411adb9940@53af.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+DESCRIPTION:📢TT解禁‼️\n\n2026年9月27日(日)\n『TRIGGER→ support by #HNGSONIC2026』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 下北沢シャングリラ\n◼︎OPEN / START 13:00 / 13:30\n\n🎤19:00-19:25\n📸19:55-20:55 (近松C)\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/TRIGGER\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3055311383413305382
+SUMMARY:『TRIGGER→ support by #HNGSONIC2026』
+UID:ea3c7337-01ae-44b6-9f57-1b5bc2a9821e@ea3c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/3120359849830821923
+SUMMARY:LIVE予定(遠征)
+UID:75bec16e-b6b5-44f0-a336-4ff1eb82208c@75be.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+DESCRIPTION:⠀/／\n📢メゾクイ降臨決定‼️\n\\＼\n\n2026年7月28日(火)に開催される\nMAGMAZさんのツアー初日にゲスト出演決定🔥\n\n大阪でメゾクイぶちかまします🔥\n是非沢山のご来場お待ちしております！\n\n◼︎7月28日(火)\n📍大阪 心斎橋BIGCAT\n" INFERNO TOUR 2026 "\n◼︎OPEN 17:30 / START 18:00\n📢セキュリティ/セーフティエリア有り\n\nw/ JINKS / Maison de Queen / 鳴ル神 / lonlium\n\n🎫チケットはコチラ\nhttp://livepocket.jp/e/260728mg\n■6/30(火) 18:00-販売開始\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/2982121280285618882
+SUMMARY:" INFERNO TOUR 2026 "
+UID:268b78f0-6c74-43a4-9b04-f2beaa5fa8d7@268b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+DESCRIPTION:https://timetr.ee/p/maisondequeencalendar/2982122391558074655
+SUMMARY:アジアツアー「scenario」北海道編🐮
+UID:40a6a4a1-411f-4155-8f64-55324997b135@40a6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:【🔥LIVE情報解禁🔥】\n\n『LEADING PREMIUM 年末感謝祭’26』\nMaison de Queen 出演決定！！\n\n2026年の締めくくりを、メゾクイと一緒に盛り上がりましょう！\n\n📅 2026年12月27日(日)\n\n📍 Spotify O-nest \n\n⏰ OPEN / START 10:30 / 11:15\n\n🎤16:05-16:30\n📸17:10-18:25 (0-nest 6F 14)\n\n🎁 メゾクイ入場特典\n＼年末大感謝祭／\n年末メゾクイガラガラ1回プレゼント！\n\n🎫 TICKET\n優先エリアチケット：¥13\,000\n一般チケット：¥6\,500\n※別途1D代\n\n🔗チケットはこちら\nhttps://ticketvillage.jp/events/13925\n\n2026年もたくさんの応援をありがとうございます！\n年末もメゾクイと最高の思い出を作りましょう！\n\n#MaisondeQueen\n#メゾクイ\n#Leadi\nhttps://timetr.ee/p/maisondequeencalendar/3073867031679775499
+SUMMARY:『LEADING PREMIUM 年末感謝祭’26』
+UID:4ef52f38-e350-4585-89f5-f748a763b274@4ef5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+DESCRIPTION:📢LIVE情報‼️\n\n2026年12月26日(土)\n『Girl’Bomb!! -年末大感謝祭-』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 Zepp Haneda\n◼OPEN / START 10:00 / 10:30\n\n🎁 指名入場でLINEポイント1pt or 写メ券1枚\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://ticketdive.com/event/itLj0046gYmC7vmIiCdE\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866903753503740
+SUMMARY:『Girl’Bomb!! -年末大感謝祭-』
+UID:88805e77-a461-42f6-ac16-8ed181f341e2@8880.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DESCRIPTION:⠀/／\n📢RAD JAM-WINTER-に降臨❄️\n\\＼\n\n2026年12月19日(土)/20日(日)\n『RAD JAM-WINTER-』への出演が今年も決定いたしました！！🎉\n\n今年もMaison de QueenがRAD JAM -WINTER-でぶちカマします🔥🔥是非たくさんのご来場お待ちしております！\n\n◼︎2026年12月19日(土)/20日(日)\n📍名古屋複数会場\n\n🎫チケットはこちらから\nhttp://t-dv.com/radjam_w_2026\n\n#MaisondeQueen \n#MDQ \n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073866616502399785
+SUMMARY:『RAD JAM-WINTER-』
+UID:7c9816b1-693f-4662-b272-e7f209aa9f76@7c98.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+DESCRIPTION:【池袋Adm 2man series】\n\n十九代目梅雨将軍〜平和の将軍〜\n\nMaison de Queen ⚔️ Finally\n\n熱い戦いが繰り広げられること間違いなし❤️‍🔥\nメゾクイ軍の諸君❕お待ちしております✊🏻🎶\n\nイープラス販売URL\nhttps://eplus.jp/sf/word/0000087962\n\n一般発売\n4/25(土)10:00\n\n#メゾクイ #MDQ #MaisondeQueen\nhttps://timetr.ee/p/maisondequeencalendar/2982121004929560752
+SUMMARY:【池袋Adm 2man series】
+UID:e2a9860f-ba8d-441e-9267-4c58abc79572@e2a9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+DESCRIPTION:📢LIVE情報‼️\n\n2026年11月18日(水)\n『#ﾆｷﾌﾟﾚ『おGiG。』』\n\n👑Maison de Queen👑出演決定‼️\n\n📍 渋谷音楽堂\n◼︎OPEN / START 18:10 / 18:40\n\n🎁 指名入場でLINEポイント1pt\n📱公式LINEのご登録はこちら\nhttps://lin.ee/jRyYGvY\n\n🎟️チケット販売\nhttps://t-dv.com/20261118_nikipre\n\n#MaisondeQueen\n#MDQ\n#メゾクイ\nhttps://timetr.ee/p/maisondequeencalendar/3073865391639802862
+SUMMARY:『#ﾆｷﾌﾟﾚ『おGiG。』』
+UID:322dba23-dc7a-44b5-830b-6521b1204dcb@322d.org
 END:VEVENT
 END:VCALENDAR
